@@ -31,6 +31,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 from pathlib import Path
 
@@ -228,7 +229,6 @@ def extract_claims(client, eff: dict, article_text: str,
                 _cause = _ex.__cause__ or _ex
                 print(f"[claimcheck]   底层: {type(_cause).__name__}: {str(_cause)[:160]}")
                 try:
-                    import os as _os
                     import openai as _openai
                     _key = None
                     for _env in (_e.get("env_key", ""), "LLM_API_KEY", "OPENAI_API_KEY"):
