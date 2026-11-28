@@ -1,0 +1,129 @@
+{
+  "date": "2026-11-29",
+  "count": 4,
+  "plan": [
+    {
+      "type": "readout",
+      "cluster_key": "drug:bepirovirsen",
+      "lead_id": "e3f384e623eb79d8",
+      "title": "全球首个乙肝功能性治愈新药贝普若韦生国内获批上市，联合NAS开辟ASO治疗新路径",
+      "score": 8.8,
+      "channel": "china",
+      "member_ids": [
+        "e3f384e623eb79d8"
+      ],
+      "members": [
+        {
+          "title": "全球首个乙肝功能性治愈新药贝普若韦生国内获批上市，联合NAS开辟ASO治疗新路径",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_398847",
+          "score": 8.8,
+          "reasoning": "NMPA 批准贝普若韦生联合核苷（酸）类似物用于慢乙肝功能性治愈，依据 B-Well 1/2 两项 Ⅲ 期（共 1838 例），中国亚组给出分层功能性治愈率（≤1000 IU/mL 35%、≤500 IU/mL 44%、≤200 IU/mL 61%，对应安慰剂 0%）——有随机对照与对照组分母，属统计学结论而非单纯疗效数字，是本期分量最重的临床进展。'全球首个'表述与多国批准状态、以及功能性治愈定义需成稿前逐一核实。"
+        }
+      ],
+      "reasoning": "NMPA 批准贝普若韦生联合核苷（酸）类似物用于慢乙肝功能性治愈，依据 B-Well 1/2 两项 Ⅲ 期（共 1838 例），中国亚组给出分层功能性治愈率（≤1000 IU/mL 35%、≤500 IU/mL 44%、≤200 IU/mL 61%，对应安慰剂 0%）——有随机对照与对照组分母，属统计学结论而非单纯疗效数字，是本期分量最重的临床进展。'全球首个'表述与多国批准状态、以及功能性治愈定义需成稿前逐一核实。",
+      "verify_todo": [
+        "核实 B-Well 1/2 的主要终点定义、是否达到统计学显著及正式发表出处",
+        "核实'全球首个且唯一以功能性治愈为治疗目标获批'的表述是否准确（含 FDA/日本批准适应症措辞）",
+        "核实中国亚组分层治愈率的样本量与置信区间",
+        "核实该药是否附条件批准、是否需上市后确证性研究"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:deucravacitinib",
+      "lead_id": "726cd0e0ab2f9d32",
+      "title": "Bristol Myers reports one Phase 3 success, one failure in Sotyktu lupus trials",
+      "score": 7.5,
+      "channel": "global",
+      "member_ids": [
+        "726cd0e0ab2f9d32"
+      ],
+      "members": [
+        {
+          "title": "Bristol Myers reports one Phase 3 success, one failure in Sotyktu lupus trials",
+          "url": "https://endpoints.news/bristol-myers-reports-one-phase-3-success-one-failure-in-sotyktu-lupus-trials/",
+          "score": 7.5,
+          "reasoning": "BMS 口服 TYK2 抑制剂 Sotyktu 在系统性红斑狼疮两项 Ⅲ 期中一成一败——同一分子、同一适应症出现分裂结果，是本季度最值得复盘的免疫学读出，对 TYK2 机制在自免领域的可拓展性是关键信号。条目为顶线公告性质，具体终点定义与统计量需核实，故按'部分达到'计分而非满分。"
+        }
+      ],
+      "reasoning": "BMS 口服 TYK2 抑制剂 Sotyktu 在系统性红斑狼疮两项 Ⅲ 期中一成一败——同一分子、同一适应症出现分裂结果，是本季度最值得复盘的免疫学读出，对 TYK2 机制在自免领域的可拓展性是关键信号。条目为顶线公告性质，具体终点定义与统计量需核实，故按'部分达到'计分而非满分。",
+      "verify_todo": [
+        "核实两项 Ⅲ 期各自的主要终点（SRI-4 或 BICLA）达成情况及 p 值/CI",
+        "确认失败试验与成功试验在人群、背景治疗、地区构成上的差异",
+        "核实公司对后续注册路径的表述"
+      ],
+      "flags": [
+        "failed"
+      ],
+      "endpoint_verdict": "partial",
+      "_idx": 2
+    },
+    {
+      "type": "readout",
+      "cluster_key": "target:cd19-car-t",
+      "lead_id": "dc8263c8094d9b2c",
+      "title": "JAMA Neurol：CAR-T细胞疗法攻克罕见自身免疫性神经疾病，梅奥诊所多中心试验显示僵人综合征患者获得实质性临床改善",
+      "score": 6.5,
+      "channel": "global",
+      "member_ids": [
+        "dc8263c8094d9b2c"
+      ],
+      "members": [
+        {
+          "title": "JAMA Neurol：CAR-T细胞疗法攻克罕见自身免疫性神经疾病，梅奥诊所多中心试验显示僵人综合征患者获得实质性临床改善",
+          "url": "http://news.bioon.com/article/57b996632e07.html",
+          "score": 6.5,
+          "reasoning": "梅奥诊所多中心试验发表于 JAMA Neurology，报告 CAR-T 治疗僵人综合征的'实质性临床改善早期证据'——属疗效描述而非预设终点的统计结论；顶刊发表支撑数据可信度。样本量小、无对照，且发布时间未知，需按早期探索性研究定位。"
+        }
+      ],
+      "reasoning": "梅奥诊所多中心试验发表于 JAMA Neurology，报告 CAR-T 治疗僵人综合征的'实质性临床改善早期证据'——属疗效描述而非预设终点的统计结论；顶刊发表支撑数据可信度。样本量小、无对照，且发布时间未知，需按早期探索性研究定位。",
+      "verify_todo": [
+        "样本量、是否单臂、主要终点定义",
+        "改善程度的量化指标（如僵硬度评分、抗体滴度）与随访时长",
+        "发表具体日期与试验注册号"
+      ],
+      "flags": [
+        "single_arm",
+        "small_n",
+        "positive_data"
+      ],
+      "endpoint_verdict": "positive_data",
+      "_idx": 3
+    },
+    {
+      "type": "readout",
+      "cluster_key": "target:partial-breast-irradiation",
+      "lead_id": "d67cb8bfd272baad",
+      "title": "<![CDATA[Partial Breast Irradiation Misses Noninferiority in Phase 3 IRMA Trial]]>",
+      "score": 6.5,
+      "channel": "global",
+      "member_ids": [
+        "d67cb8bfd272baad"
+      ],
+      "members": [
+        {
+          "title": "<![CDATA[Partial Breast Irradiation Misses Noninferiority in Phase 3 IRMA Trial]]>",
+          "url": "https://www.targetedonc.com/view/partial-breast-irradiation-irma-trial-low-risk-breast-cancer",
+          "score": 6.5,
+          "reasoning": "Ⅲ 期 IRMA 研究未达到非劣效——这是明确的阴性结论，按规则失败不降权，终点项给高分；低风险乳腺癌部分乳腺照射属降阶梯治疗，影响面覆盖放疗实践与患者选择。但条目正文为空，无 HR/绝对差值与非劣界值，统计细节需回溯原始报告。"
+        }
+      ],
+      "reasoning": "Ⅲ 期 IRMA 研究未达到非劣效——这是明确的阴性结论，按规则失败不降权，终点项给高分；低风险乳腺癌部分乳腺照射属降阶梯治疗，影响面覆盖放疗实践与患者选择。但条目正文为空，无 HR/绝对差值与非劣界值，统计细节需回溯原始报告。",
+      "verify_todo": [
+        "核实 IRMA 的非劣界值、主要终点（同侧乳腺复发）事件数与实际 HR/CI",
+        "确认研究是否已正式发表或仅在会议公布",
+        "核实样本量与随访时长"
+      ],
+      "flags": [
+        "failed"
+      ],
+      "endpoint_verdict": "missed",
+      "_idx": 4
+    }
+  ]
+}
