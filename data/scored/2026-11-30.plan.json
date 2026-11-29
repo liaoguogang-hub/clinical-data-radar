@@ -1,0 +1,192 @@
+{
+  "date": "2026-11-30",
+  "count": 6,
+  "plan": [
+    {
+      "type": "landscape",
+      "cluster_key": "condition:hbv-functional-cure",
+      "lead_id": "da571a2d3bdcd423",
+      "title": "重磅获批：全球首个乙肝功能性治愈新药 正式登陆中国！",
+      "score": 7.4,
+      "channel": "china",
+      "member_ids": [
+        "da571a2d3bdcd423",
+        "df7c26da07e21b4c"
+      ],
+      "members": [
+        {
+          "title": "重磅获批：全球首个乙肝功能性治愈新药 正式登陆中国！",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_399836",
+          "score": 7.4,
+          "reasoning": "标题所述“中国获批”和“全球首个乙肝功能性治愈”同时对应高监管价值、较明确未满足需求及潜在首创性，具备较高深度报道价值。该判断依据是监管批准这一文本性进展信号，不是文章已披露关键试验的统计结论；发布日期未知，需核实具体药物、获批方案及功能性治愈终点。"
+        },
+        {
+          "title": "里程碑！全球首个乙肝功能性治愈新药在华获批",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_399844",
+          "score": 7.4,
+          "reasoning": "标题所述全球首个乙肝功能性治愈产品在华获批，涉及高未满足需求、潜在首创性及关键监管结果，值得围绕临床证据展开深度报道。该判断仅依据监管批准的文本性进展信号，并非文章已证明疗效达到统计终点；发布日期未知。"
+        }
+      ],
+      "reasoning": "标题所述“中国获批”和“全球首个乙肝功能性治愈”同时对应高监管价值、较明确未满足需求及潜在首创性，具备较高深度报道价值。该判断依据是监管批准这一文本性进展信号，不是文章已披露关键试验的统计结论；发布日期未知，需核实具体药物、获批方案及功能性治愈终点。",
+      "_idx": 1
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:sunvozertinib",
+      "lead_id": "b47979566ab8a214",
+      "title": "迪哲医药舒沃替尼一线治疗外显子插入型肺癌三期达标：324例入组，确认缓解率58.9%",
+      "score": 7.2,
+      "channel": "china",
+      "member_ids": [
+        "b47979566ab8a214"
+      ],
+      "members": [
+        {
+          "title": "迪哲医药舒沃替尼一线治疗外显子插入型肺癌三期达标：324例入组，确认缓解率58.9%",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_399920",
+          "score": 7.2,
+          "reasoning": "素材明确报告随机对照III期“达标”的统计结论，并给出324例规模及缓解率数字，属于高价值临床读出；依据是文字终点结论而非仅凭疗效数字，但现有信息仍需补充P值或置信区间，中国原研药物归入中国栏目。"
+        }
+      ],
+      "reasoning": "素材明确报告随机对照III期“达标”的统计结论，并给出324例规模及缓解率数字，属于高价值临床读出；依据是文字终点结论而非仅凭疗效数字，但现有信息仍需补充P值或置信区间，中国原研药物归入中国栏目。",
+      "verify_todo": [
+        "核实主要终点的正式定义及统计检验结果",
+        "核实缓解率数字、随访时间及各组样本量",
+        "核实该结果是否已有会议报告、论文或监管申报"
+      ],
+      "flags": [
+        "met",
+        "surrogate"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 2
+    },
+    {
+      "type": "milestone",
+      "cluster_key": "drug:yuanruida",
+      "lead_id": "3317a76cebfc0488",
+      "title": "拜耳拟投5亿欧元扩建北京供应中心；合源生物CAR-T源瑞达获批儿童白血病新适应症",
+      "score": 6.8,
+      "channel": "china",
+      "member_ids": [
+        "3317a76cebfc0488"
+      ],
+      "members": [
+        {
+          "title": "拜耳拟投5亿欧元扩建北京供应中心；合源生物CAR-T源瑞达获批儿童白血病新适应症",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/yytrz_399507",
+          "score": 6.8,
+          "reasoning": "标题包含国产CAR-T产品源瑞达新增儿童白血病适应症获批，这是比同条中的供应中心投资更值得报道的临床监管进展。该判断依据为适应症获批这一文本信号而非披露关键试验的统计结论，具体年龄范围、疗效和安全性需核实；发布日期未知。"
+        }
+      ],
+      "reasoning": "标题包含国产CAR-T产品源瑞达新增儿童白血病适应症获批，这是比同条中的供应中心投资更值得报道的临床监管进展。该判断依据为适应症获批这一文本信号而非披露关键试验的统计结论，具体年龄范围、疗效和安全性需核实；发布日期未知。",
+      "verify_todo": [
+        "核实源瑞达的通用名、细胞产品类型和儿童白血病具体适应证",
+        "核实获批年龄范围、关键试验设计、样本量及缓解持续时间",
+        "核实细胞因子释放综合征等安全性和主要统计结果",
+        "核实NMPA批准日期及官方公告",
+        "剔除或弱化与临床开发无关的供应中心投资内容"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 3
+    },
+    {
+      "type": "landscape",
+      "cluster_key": "drug:deucravacitinib",
+      "lead_id": "726cd0e0ab2f9d32",
+      "title": "Bristol Myers reports one Phase 3 success, one failure in Sotyktu lupus trials",
+      "score": 6.8,
+      "channel": "global",
+      "member_ids": [
+        "726cd0e0ab2f9d32"
+      ],
+      "members": [
+        {
+          "title": "Bristol Myers reports one Phase 3 success, one failure in Sotyktu lupus trials",
+          "url": "https://endpoints.news/bristol-myers-reports-one-phase-3-success-one-failure-in-sotyktu-lupus-trials/",
+          "score": 6.8,
+          "reasoning": "同一种药在两项III期狼疮研究中出现一项成功和一项失败，形成可直接比较的分化信号；依据是报道中的明确终点结论而非单纯疗效数字，但具体试验和统计值仍缺失。"
+        }
+      ],
+      "reasoning": "同一种药在两项III期狼疮研究中出现一项成功和一项失败，形成可直接比较的分化信号；依据是报道中的明确终点结论而非单纯疗效数字，但具体试验和统计值仍缺失。",
+      "verify_todo": [
+        "核实两项III期试验的注册编号、主要终点及各自结果",
+        "核实成功与失败研究所对应的不同人群或设计方案",
+        "补充各试验的样本量、效应值、置信区间和p值",
+        "确认失败试验是否停止开发或仅为方案差异"
+      ],
+      "flags": [
+        "met",
+        "missed"
+      ],
+      "endpoint_verdict": "partial",
+      "_idx": 4
+    },
+    {
+      "type": "milestone",
+      "cluster_key": null,
+      "lead_id": "048917236171d51d",
+      "title": "RNAi进军自免领域！再生元siRNA药物疗法获FDA批准上市",
+      "score": 7.1,
+      "channel": "global",
+      "member_ids": [
+        "048917236171d51d"
+      ],
+      "members": [
+        {
+          "title": "RNAi进军自免领域！再生元siRNA药物疗法获FDA批准上市",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_399842",
+          "score": 7.1,
+          "reasoning": "RNAi疗法进入自身免疫适应证并获得FDA批准，涉及新机制扩展和关键监管结果，兼具较高临床价值与首创性报道空间。该评分依据是FDA批准这一监管信号而非公开统计结论，具体药物、适应证和关键试验数据仍需核实；发布日期未知。"
+        }
+      ],
+      "reasoning": "RNAi疗法进入自身免疫适应证并获得FDA批准，涉及新机制扩展和关键监管结果，兼具较高临床价值与首创性报道空间。该评分依据是FDA批准这一监管信号而非公开统计结论，具体药物、适应证和关键试验数据仍需核实；发布日期未知。",
+      "verify_todo": [
+        "核实药物通用名、靶点、适应证及FDA批准日期",
+        "核实关键试验的样本量、对照方案、主要终点和统计结果",
+        "核实安全性、停药率及既往标准治疗背景",
+        "核实是否为首个获批的自身免疫领域siRNA疗法"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 5
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:lu-psma-617",
+      "lead_id": "a1ad0670157d9783",
+      "title": "[Correspondence] The PSMAddition trial in metastatic prostate cancer",
+      "score": 6.8,
+      "channel": "global",
+      "member_ids": [
+        "a1ad0670157d9783"
+      ],
+      "members": [
+        {
+          "title": "[Correspondence] The PSMAddition trial in metastatic prostate cancer",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02003-9/fulltext?rss=yes",
+          "score": 6.8,
+          "reasoning": "素材给出III期PSMAddition试验的影像学无进展生存期HR及95%置信区间，区间不跨1，具备明确统计结论，因此值得深度解读；不过当前证据基于替代终点，尚需核实总生存成熟度，海外试验归入全球栏目。"
+        }
+      ],
+      "reasoning": "素材给出III期PSMAddition试验的影像学无进展生存期HR及95%置信区间，区间不跨1，具备明确统计结论，因此值得深度解读；不过当前证据基于替代终点，尚需核实总生存成熟度，海外试验归入全球栏目。",
+      "verify_todo": [
+        "核实PSMAddition的注册号、主要终点定义和完整统计结果",
+        "核实总生存期随访状态及后续成熟时间",
+        "核实安全性、停药率和亚组结果",
+        "确认原始III期论文及Lancet来信发表信息"
+      ],
+      "flags": [
+        "met",
+        "surrogate"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 6
+    }
+  ]
+}
