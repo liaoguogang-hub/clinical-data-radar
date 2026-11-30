@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-01",
+  "count": 4,
+  "plan": [
+    {
+      "type": "readout",
+      "cluster_key": "drug:ADC189",
+      "lead_id": "c7e2c90a43232fb9",
+      "title": "先声药业/安帝康生物1类创新药氘玛巴洛沙韦片获批上市：PA抑制剂单次口服，覆盖12岁及以上流感人群",
+      "score": 7.1,
+      "channel": "china",
+      "member_ids": [
+        "c7e2c90a43232fb9"
+      ],
+      "members": [
+        {
+          "title": "先声药业/安帝康生物1类创新药氘玛巴洛沙韦片获批上市：PA抑制剂单次口服，覆盖12岁及以上流感人群",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_399951",
+          "score": 7.1,
+          "reasoning": "随机双盲II/III期研究不仅报告症状缓解时间缩短26.543%且差异具有统计学意义，还进入NMPA上市批准阶段，构成较强的临床与监管双重进展。数据来自公司及媒体材料，仍需核验正式审评和完整统计结果。"
+        }
+      ],
+      "reasoning": "随机双盲II/III期研究不仅报告症状缓解时间缩短26.543%且差异具有统计学意义，还进入NMPA上市批准阶段，构成较强的临床与监管双重进展。数据来自公司及媒体材料，仍需核验正式审评和完整统计结果。",
+      "verify_todo": [
+        "核实试验注册号、主要终点定义、样本量及完整统计结果",
+        "核实儿童剂型的临床证据与获批状态",
+        "核实获批日期、生产企业、适应症限制及监管审评结论"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:nivolumab",
+      "lead_id": "7e5f6ef9e4fd5c04",
+      "title": "<![CDATA[Beyond PFS: Lonardi on the CheckMate 8HW Survival Win]]>",
+      "score": 6.3,
+      "channel": "global",
+      "member_ids": [
+        "7e5f6ef9e4fd5c04"
+      ],
+      "members": [
+        {
+          "title": "<![CDATA[Beyond PFS: Lonardi on the CheckMate 8HW Survival Win]]>",
+          "url": "https://www.targetedonc.com/view/lonardi-final-checkmate-8hw-survival-msi-h-dmmr-mcrc",
+          "score": 6.3,
+          "reasoning": "标题明确称CheckMate 8HW取得生存获益，属于随机III期关键终点的明确阳性结论，值得评估其对MSI-H/dMMR转移性结直肠癌治疗路径的影响。现有材料未提供统计量，且主要依据专家访谈标题。"
+        }
+      ],
+      "reasoning": "标题明确称CheckMate 8HW取得生存获益，属于随机III期关键终点的明确阳性结论，值得评估其对MSI-H/dMMR转移性结直肠癌治疗路径的影响。现有材料未提供统计量，且主要依据专家访谈标题。",
+      "verify_todo": [
+        "核实总生存期的正式统计结果、风险比、置信区间和随访时间",
+        "核实该结果是否已形成完整会议报告或同行评议全文"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 2
+    },
+    {
+      "type": "halt",
+      "cluster_key": "target:partial-breast-irradiation",
+      "lead_id": "d67cb8bfd272baad",
+      "title": "<![CDATA[Partial Breast Irradiation Misses Noninferiority in Phase 3 IRMA Trial]]>",
+      "score": 6.3,
+      "channel": "global",
+      "member_ids": [
+        "d67cb8bfd272baad"
+      ],
+      "members": [
+        {
+          "title": "<![CDATA[Partial Breast Irradiation Misses Noninferiority in Phase 3 IRMA Trial]]>",
+          "url": "https://www.targetedonc.com/view/partial-breast-irradiation-irma-trial-low-risk-breast-cancer",
+          "score": 6.3,
+          "reasoning": "标题明确报告Ⅲ期IRMA试验未达到非劣效结论，属于应重点报道的注册性失败；依据是标题给出的非劣效统计结论，而非仅凭疗效数字推断。"
+        }
+      ],
+      "reasoning": "标题明确报告Ⅲ期IRMA试验未达到非劣效结论，属于应重点报道的注册性失败；依据是标题给出的非劣效统计结论，而非仅凭疗效数字推断。",
+      "verify_todo": [
+        "核实IRMA试验方案、主要非劣效界值和p值",
+        "核实入组人数、绝对事件率、随访时间及安全性",
+        "获取论文或会议报告原文"
+      ],
+      "flags": [
+        "failed"
+      ],
+      "endpoint_verdict": "missed",
+      "_idx": 3
+    },
+    {
+      "type": "halt",
+      "cluster_key": "drug:sotyktu",
+      "lead_id": "726cd0e0ab2f9d32",
+      "title": "Bristol Myers reports one Phase 3 success, one failure in Sotyktu lupus trials",
+      "score": 6.3,
+      "channel": "global",
+      "member_ids": [
+        "726cd0e0ab2f9d32"
+      ],
+      "members": [
+        {
+          "title": "Bristol Myers reports one Phase 3 success, one failure in Sotyktu lupus trials",
+          "url": "https://endpoints.news/bristol-myers-reports-one-phase-3-success-one-failure-in-sotyktu-lupus-trials/",
+          "score": 6.3,
+          "reasoning": "两项Ⅲ期研究出现一项成功、一项失败，是值得深度追踪的注册性开发分叉；依据是公司顶线报道中的明确成功或失败结论，但摘要未提供p值、效应量或各试验终点。"
+        }
+      ],
+      "reasoning": "两项Ⅲ期研究出现一项成功、一项失败，是值得深度追踪的注册性开发分叉；依据是公司顶线报道中的明确成功或失败结论，但摘要未提供p值、效应量或各试验终点。",
+      "verify_todo": [
+        "核实两项Ⅲ期研究名称、注册号和各自主要终点",
+        "核实成功与失败对应的具体试验及p值、置信区间",
+        "确认Sotyktu在狼疮领域的开发计划是否调整或终止"
+      ],
+      "flags": [
+        "met",
+        "failed"
+      ],
+      "endpoint_verdict": "partial",
+      "_idx": 4
+    }
+  ]
+}
