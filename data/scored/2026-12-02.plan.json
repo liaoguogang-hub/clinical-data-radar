@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-02",
+  "count": 6,
+  "plan": [
+    {
+      "type": "milestone",
+      "cluster_key": "drug:bepirovirsen",
+      "lead_id": "e600567c0eff1604",
+      "title": "全球首款乙肝「功能性治愈」药贝普若韦生钠注射液（商品名：贺舒可）在华获批",
+      "score": 7.2,
+      "channel": "china",
+      "member_ids": [
+        "e600567c0eff1604"
+      ],
+      "members": [
+        {
+          "title": "全球首款乙肝「功能性治愈」药贝普若韦生钠注射液（商品名：贺舒可）在华获批",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_400658",
+          "score": 7.2,
+          "reasoning": "标题提供的是监管获批结果，并明确以乙肝功能性治愈作为产品定位，属于重要临床转化节点；但未披露支持批准的统计结论、随访时间或原始数据，因此可信度仍需原始来源核验。"
+        }
+      ],
+      "reasoning": "标题提供的是监管获批结果，并明确以乙肝功能性治愈作为产品定位，属于重要临床转化节点；但未披露支持批准的统计结论、随访时间或原始数据，因此可信度仍需原始来源核验。",
+      "verify_todo": [
+        "核实NMPA批准日期、适用人群及说明书限制",
+        "核实支持批准的试验是否达到预设HBV DNA或功能性治愈终点",
+        "获取主要终点的统计检验、置信区间和随访数据",
+        "核实“全球首款”表述及比较范围"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    },
+    {
+      "type": "milestone",
+      "cluster_key": "drug:lisaftoclax",
+      "lead_id": "f7214b4804753872",
+      "title": "亚盛医药重磅新药利沙托克拉全球III期完成全部入组，国产首个Bcl-2抑制剂冲击AML一线治疗",
+      "score": 6.0,
+      "channel": "china",
+      "member_ids": [
+        "f7214b4804753872"
+      ],
+      "members": [
+        {
+          "title": "亚盛医药重磅新药利沙托克拉全球III期完成全部入组，国产首个Bcl-2抑制剂冲击AML一线治疗",
+          "url": "https://www.pharnexcloud.com/zixun/sx_400251",
+          "score": 6.0,
+          "reasoning": "全球注册Ⅲ期完成全部入组是关键开发里程碑，且适应症针对标准强化化疗选择有限的老年或 unfit AML；目前仅为进度节点，没有疗效或终点结论。"
+        }
+      ],
+      "reasoning": "全球注册Ⅲ期完成全部入组是关键开发里程碑，且适应症针对标准强化化疗选择有限的老年或 unfit AML；目前仅为进度节点，没有疗效或终点结论。",
+      "verify_todo": [
+        "核实GLORA-3登记状态和实际入组人数",
+        "核实主要终点及事件驱动时间表",
+        "核实中国与其他国家站点在试验中的参与情况"
+      ],
+      "flags": [],
+      "endpoint_verdict": "none",
+      "_idx": 2
+    },
+    {
+      "type": "milestone",
+      "cluster_key": "drug:xianlinda",
+      "lead_id": "27fd7aaa0fa93342",
+      "title": "从\"连服五天\"到\"全程一粒\"：国产1类抗流感新药先林达®获批",
+      "score": 6.0,
+      "channel": "china",
+      "member_ids": [
+        "27fd7aaa0fa93342"
+      ],
+      "members": [
+        {
+          "title": "从\"连服五天\"到\"全程一粒\"：国产1类抗流感新药先林达®获批",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_400661",
+          "score": 6.0,
+          "reasoning": "国产抗流感新药获批是有实际临床转化价值的后期开发结果，标题还突出给药便利性；但未提供支持批准的疗效终点、样本量及统计结论。"
+        }
+      ],
+      "reasoning": "国产抗流感新药获批是有实际临床转化价值的后期开发结果，标题还突出给药便利性；但未提供支持批准的疗效终点、样本量及统计结论。",
+      "verify_todo": [
+        "核实通用名、作用机制、批准日期及适应症",
+        "核实关键注册研究的疗效终点、样本量和统计结果",
+        "核实与现有抗流感药物的头对头比较数据"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 3
+    },
+    {
+      "type": "landscape",
+      "cluster_key": "drug:jnj-7528",
+      "lead_id": "28695407771403da",
+      "title": "强生双抗2b期结果积极；肺癌靶向口服组合获FDA优先审评……｜产业新闻",
+      "score": 6.4,
+      "channel": "global",
+      "member_ids": [
+        "28695407771403da",
+        "c8ca443a89f8d3d2"
+      ],
+      "members": [
+        {
+          "title": "强生双抗2b期结果积极；肺癌靶向口服组合获FDA优先审评……｜产业新闻",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_400670",
+          "score": 6.4,
+          "reasoning": "Ⅱb期达到主要终点的明确统计结论构成可报道的临床信号，并附有推进Ⅲ期的开发决策；需要补齐研究设计、效应量和安全性，以判断机制价值。"
+        },
+        {
+          "title": "强生：IL-13/TSLP双抗特应性皮炎2b期临床成功，将推进到三期临床",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_400668",
+          "score": 6.2,
+          "reasoning": "条目明确报告Ⅱb期达到主要终点并计划推进Ⅲ期，具备进一步验证双靶点机制和给药间隔价值的意义；尚缺具体效应量、样本量和安全性细节。"
+        }
+      ],
+      "reasoning": "Ⅱb期达到主要终点的明确统计结论构成可报道的临床信号，并附有推进Ⅲ期的开发决策；需要补齐研究设计、效应量和安全性，以判断机制价值。",
+      "_idx": 4
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:deucravacitinib",
+      "lead_id": "3ea12d595e5e3133",
+      "title": "同一个终点，两项Ⅲ期一成一败：百时美施贵宝的口服狼疮药走到哪一步？",
+      "score": 7.4,
+      "channel": "global",
+      "member_ids": [
+        "3ea12d595e5e3133"
+      ],
+      "members": [
+        {
+          "title": "同一个终点，两项Ⅲ期一成一败：百时美施贵宝的口服狼疮药走到哪一步？",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_400663",
+          "score": 7.4,
+          "reasoning": "条目给出两项Ⅲ期试验一项达到主要终点、一项未达到的明确统计结论， discord结果本身具有较强行业信息量；尚需核实各试验设计、效应量及监管沟通计划。"
+        }
+      ],
+      "reasoning": "条目给出两项Ⅲ期试验一项达到主要终点、一项未达到的明确统计结论， discord结果本身具有较强行业信息量；尚需核实各试验设计、效应量及监管沟通计划。",
+      "verify_todo": [
+        "核实药物名称及两项试验的设计和样本量",
+        "核实SRI-4统计结果及SLE-2失败原因",
+        "核实申报路径和监管机构反馈"
+      ],
+      "flags": [
+        "met",
+        "failed"
+      ],
+      "endpoint_verdict": "partial",
+      "_idx": 5
+    },
+    {
+      "type": "readout",
+      "cluster_key": "target:pd1-ctla4",
+      "lead_id": "7e5f6ef9e4fd5c04",
+      "title": "<![CDATA[Beyond PFS: Lonardi on the CheckMate 8HW Survival Win]]>",
+      "score": 7.4,
+      "channel": "global",
+      "member_ids": [
+        "7e5f6ef9e4fd5c04"
+      ],
+      "members": [
+        {
+          "title": "<![CDATA[Beyond PFS: Lonardi on the CheckMate 8HW Survival Win]]>",
+          "url": "https://www.targetedonc.com/view/lonardi-final-checkmate-8hw-survival-msi-h-dmmr-mcrc",
+          "score": 7.4,
+          "reasoning": "CheckMate 8HW的最终生存获益构成Ⅲ期关键统计结论，对免疫检查点联合策略具有重要参考价值；当前仅有标题，需核实OS效应量、成熟度及会议报告形式。"
+        }
+      ],
+      "reasoning": "CheckMate 8HW的最终生存获益构成Ⅲ期关键统计结论，对免疫检查点联合策略具有重要参考价值；当前仅有标题，需核实OS效应量、成熟度及会议报告形式。",
+      "verify_todo": [
+        "核实OS数据成熟度、效应量、置信区间和P值",
+        "核实试验设计、患者规模及主要终点",
+        "核实结果披露形式及既往亚组分析结果"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 6
+    }
+  ]
+}
