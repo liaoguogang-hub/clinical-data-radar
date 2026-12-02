@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-03",
+  "count": 3,
+  "plan": [
+    {
+      "type": "milestone",
+      "cluster_key": "drug:bezuclastinib",
+      "lead_id": "d049097ce6847258",
+      "title": "FDA approves bezuclastinib in combination with sunitinib for advanced gastrointestinal stromal tumours",
+      "score": 8.1,
+      "channel": "global",
+      "member_ids": [
+        "d049097ce6847258"
+      ],
+      "members": [
+        {
+          "title": "FDA approves bezuclastinib in combination with sunitinib for advanced gastrointestinal stromal tumours",
+          "url": "https://www.esmo.org/insights-by-esmo/all-news/fda-approves-bezuclastinib-in-combination-with-sunitinib-for-advanced-gastrointestinal-stromal-tumours",
+          "score": 8.1,
+          "reasoning": "FDA基于随机国际多中心PEAK研究批准联合方案，是有明确监管结论的Ⅲ期临床成功；现有摘要给出413例样本，但终点效应量和p值仍需补齐。该药物为美国企业主导，归入global。"
+        }
+      ],
+      "reasoning": "FDA基于随机国际多中心PEAK研究批准联合方案，是有明确监管结论的Ⅲ期临床成功；现有摘要给出413例样本，但终点效应量和p值仍需补齐。该药物为美国企业主导，归入global。",
+      "verify_todo": [
+        "核实PEAK研究的主要与次要终点结果",
+        "核实风险比、置信区间、p值及成熟随访时间",
+        "核实批准标签中的适用人群和安全性要求"
+      ],
+      "flags": [
+        "met",
+        "positive_data"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:nivolumab",
+      "lead_id": "7e5f6ef9e4fd5c04",
+      "title": "<![CDATA[Beyond PFS: Lonardi on the CheckMate 8HW Survival Win]]>",
+      "score": 7.8,
+      "channel": "global",
+      "member_ids": [
+        "7e5f6ef9e4fd5c04"
+      ],
+      "members": [
+        {
+          "title": "<![CDATA[Beyond PFS: Lonardi on the CheckMate 8HW Survival Win]]>",
+          "url": "https://www.targetedonc.com/view/lonardi-final-checkmate-8hw-survival-msi-h-dmmr-mcrc",
+          "score": 7.8,
+          "reasoning": "标题明确给出CheckMate 8HW的生存获益结论，属于终点层面的积极信号，但未展示风险比、p值或置信区间。该研究为全球注册性研究，归入global。"
+        }
+      ],
+      "reasoning": "标题明确给出CheckMate 8HW的生存获益结论，属于终点层面的积极信号，但未展示风险比、p值或置信区间。该研究为全球注册性研究，归入global。",
+      "verify_todo": [
+        "核实正式分析中的OS风险比、置信区间和p值",
+        "核实对照方案、样本量及预设分析计划",
+        "区分总生存与无进展生存结论",
+        "核实数据是否已在会议口头报告或正式发表"
+      ],
+      "flags": [
+        "met",
+        "positive_data"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 2
+    },
+    {
+      "type": "readout",
+      "cluster_key": null,
+      "lead_id": "e6f3728d2e1c2e61",
+      "title": "Lundbeck scores Phase 3 win for epilepsy drug from Longboard",
+      "score": 6.9,
+      "channel": "global",
+      "member_ids": [
+        "e6f3728d2e1c2e61"
+      ],
+      "members": [
+        {
+          "title": "Lundbeck scores Phase 3 win for epilepsy drug from Longboard",
+          "url": "https://endpoints.news/lundbeck-scores-phase-3-win-for-epilepsy-drug-from-longboard/",
+          "score": 6.9,
+          "reasoning": "标题给出Ⅲ期“win”的明确试验结论，而非仅罗列疗效数字，但未提供主要终点、p值或置信区间。该事件由非中国企业主导，归入global，值得核实具体药物和统计结果后报道。"
+        }
+      ],
+      "reasoning": "标题给出Ⅲ期“win”的明确试验结论，而非仅罗列疗效数字，但未提供主要终点、p值或置信区间。该事件由非中国企业主导，归入global，值得核实具体药物和统计结果后报道。",
+      "verify_todo": [
+        "核实候选药名称、试验编号、适应症和主要终点",
+        "核实样本量、统计结果及公司原始公告",
+        "核实是否已在学术会议或期刊正式报告"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 3
+    }
+  ]
+}
