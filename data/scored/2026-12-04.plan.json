@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-04",
+  "count": 5,
+  "plan": [
+    {
+      "type": "readout",
+      "cluster_key": "drug:edaravone-oral",
+      "lead_id": "4306a4e8cf33920ff",
+      "title": "",
+      "score": 8.0,
+      "channel": "china",
+      "member_ids": [
+        "4306a4e8cf33920ff"
+      ],
+      "members": [
+        {
+          "title": null,
+          "url": null,
+          "score": 8.0,
+          "reasoning": "FDA暂定批准构成重要监管结果，且口服渐冻症疗法具有一定首创性和未满足需求；但标题未提供支持批准的关键试验统计结论，仍需核验其终点、效应量及批准条件。发布日期未知。"
+        }
+      ],
+      "reasoning": "FDA暂定批准构成重要监管结果，且口服渐冻症疗法具有一定首创性和未满足需求；但标题未提供支持批准的关键试验统计结论，仍需核验其终点、效应量及批准条件。发布日期未知。",
+      "verify_todo": [
+        "核实FDA暂定批准的确切状态、日期和药品名称",
+        "核实支持申请的ALS关键试验、主要终点及统计结果",
+        "核实口服途径相对现有注射剂型的临床证据和监管依据",
+        "确认全球首个口服依达拉奉的表述范围"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:baloxavir-marboxil",
+      "lead_id": "d88dc53c376f8d5a",
+      "title": "突破！中国原研氘玛巴洛沙韦获批，流感“单次给药”再添新武器",
+      "score": 7.1,
+      "channel": "china",
+      "member_ids": [
+        "d88dc53c376f8d5a"
+      ],
+      "members": [
+        {
+          "title": "突破！中国原研氘玛巴洛沙韦获批，流感“单次给药”再添新武器",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_401599",
+          "score": 7.1,
+          "reasoning": "依据NMPA批准上市的明确监管结果，而非仅凭症状缓解或病毒清除数字；中国原研及单次给药方案具有报道价值，但底层试验统计结论需补证。"
+        }
+      ],
+      "reasoning": "依据NMPA批准上市的明确监管结果，而非仅凭症状缓解或病毒清除数字；中国原研及单次给药方案具有报道价值，但底层试验统计结论需补证。",
+      "verify_todo": [
+        "核实获批适应症、年龄范围及限制条件",
+        "核实支持批准的注册试验、主要终点和样本量",
+        "核实该药是否已有其他监管批准地区"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 2
+    },
+    {
+      "type": "landscape",
+      "cluster_key": "drug:tirabrutinib",
+      "lead_id": "28c7c084564c57e7",
+      "title": "Ono's Deciphera wins FDA's first approval for rare CNS cancer",
+      "score": 7.8,
+      "channel": "global",
+      "member_ids": [
+        "28c7c084564c57e7",
+        "e80a61e2222acbd9"
+      ],
+      "members": [
+        {
+          "title": "Ono's Deciphera wins FDA's first approval for rare CNS cancer",
+          "url": "https://endpoints.news/onos-deciphera-wins-fdas-first-approval-for-rare-cns-cancer/",
+          "score": 7.8,
+          "reasoning": "依据明确披露的FDA监管批准这一临床进展结果，而非仅有疗效数字；罕见中枢神经系统肿瘤的监管突破及首创性主张使其具有较高报道价值，具体“首个”范围仍需核实。"
+        },
+        {
+          "title": "<![CDATA[FDA Grants Accelerated Approval to Tirabrutinib for R/R PCNSL]]>",
+          "url": "https://www.targetedonc.com/view/fda-accelerated-approval-tirabrutinib-relapsed-refractory-pcnsl",
+          "score": 7.5,
+          "reasoning": "标题明确指向FDA加速批准，是监管层面的结果性进展，而非未经验证的疗效数字；适应症属于罕见病领域，但正文缺失使底层统计结论和试验规模无法判断。"
+        }
+      ],
+      "reasoning": "依据明确披露的FDA监管批准这一临床进展结果，而非仅有疗效数字；罕见中枢神经系统肿瘤的监管突破及首创性主张使其具有较高报道价值，具体“首个”范围仍需核实。",
+      "_idx": 3
+    },
+    {
+      "type": "landscape",
+      "cluster_key": "drug:litifilimab",
+      "lead_id": "9015963e8f9814c5",
+      "title": "Biogen reports two Phase 3 failures in systemic lupus, success in skin-targeting lupus",
+      "score": 7.5,
+      "channel": "global",
+      "member_ids": [
+        "9015963e8f9814c5",
+        "fa8d95c93f8ad4e6"
+      ],
+      "members": [
+        {
+          "title": "Biogen reports two Phase 3 failures in systemic lupus, success in skin-targeting lupus",
+          "url": "https://endpoints.news/biogen-reports-two-phase-3-failures-in-systemic-lupus-success-in-skin-targeting-lupus/",
+          "score": 7.5,
+          "reasoning": "依据公司明确披露的两项III期失败和另一项III期成功，这是终点层面的结论而非疗效数字；同一药物跨适应症出现分化结果，具备较高的机制和开发策略价值。"
+        },
+        {
+          "title": "又一款SLE候选大药，倒在III期",
+          "url": "https://bydrug.pharmcube.com/news/detail/33f4c1829d87233fc0667e9825a9575b",
+          "score": 7.1,
+          "reasoning": "依据标题明确给出的III期主要终点失败这一终点结论，而非疗效数字；III期失败应给予较高权重，但标题未披露药物名称和具体统计量。"
+        }
+      ],
+      "reasoning": "依据公司明确披露的两项III期失败和另一项III期成功，这是终点层面的结论而非疗效数字；同一药物跨适应症出现分化结果，具备较高的机制和开发策略价值。",
+      "_idx": 4
+    },
+    {
+      "type": "readout",
+      "cluster_key": null,
+      "lead_id": "e6f3728d2e1c2e61",
+      "title": "Lundbeck scores Phase 3 win for epilepsy drug from Longboard",
+      "score": 7.1,
+      "channel": "global",
+      "member_ids": [
+        "e6f3728d2e1c2e61"
+      ],
+      "members": [
+        {
+          "title": "Lundbeck scores Phase 3 win for epilepsy drug from Longboard",
+          "url": "https://endpoints.news/lundbeck-scores-phase-3-win-for-epilepsy-drug-from-longboard/",
+          "score": 7.1,
+          "reasoning": "材料明确称III期试验成功，属于试验成功结论而非疗效数字推断，但未提供主要终点、效应量或统计检验。癫痫治疗存在明确未满足需求，注册阶段失败或成功均具有较高临床报道价值。"
+        }
+      ],
+      "reasoning": "材料明确称III期试验成功，属于试验成功结论而非疗效数字推断，但未提供主要终点、效应量或统计检验。癫痫治疗存在明确未满足需求，注册阶段失败或成功均具有较高临床报道价值。",
+      "verify_todo": [
+        "核实候选药物名称、作用机制和具体癫痫适应症",
+        "核实主要终点、样本量、效应量及p值",
+        "查找公司原始顶线公告或注册库记录"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 5
+    }
+  ]
+}
