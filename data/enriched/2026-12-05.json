@@ -1,0 +1,2239 @@
+{
+  "c68a08d615fe687e": {
+    "id": "c68a08d615fe687e",
+    "title": "IROCAS研究同期见刊AOO，高危Ⅲ期结肠癌三药辅助强化治疗未能带来生存获益",
+    "score": 7.4,
+    "channel": "china",
+    "verdict": {
+      "textual": {
+        "verdict": "missed",
+        "basis": "textual",
+        "confidence": 0.6,
+        "evidence": [
+          "被否定的疗效表述:获益"
+        ]
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "missed",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "被否定的疗效表述:获益"
+      ],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：未达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：被否定的疗效表述:获益",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "acb2d144223f114c": {
+    "id": "acb2d144223f114c",
+    "title": "Incyte口服JAK1抑制剂povorcitinib在结节性痒疹III期临床中达标，向FDA提交申请【AI生成】",
+    "score": 7.3,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "met",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "达到表述:达到主要终点"
+        ]
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "met",
+      "basis": "textual",
+      "confidence": 0.75,
+      "evidence": [
+        "达到表述:达到主要终点"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.75\n证据：达到表述:达到主要终点",
+    "registry": {
+      "best": {
+        "nct": "NCT06516965",
+        "title": "A Study to Evaluate the Efficacy and Safety Study of Povorcitinib in Participants With Prurigo Nodularis (STOP-PN2)",
+        "official_title": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled, Efficacy and Safety Study of Povorcitinib in Participants With Prurigo Nodularis",
+        "acronym": "",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Incyte Corporation",
+        "conditions": [
+          "Prurigo Nodularis"
+        ],
+        "interventions": [
+          "Povorcitinib",
+          "Placebo"
+        ],
+        "primary_outcomes": [
+          "Proportion of participants achieving Itch NRS4 and IGA-CPG-S-TS at Week 24"
+        ],
+        "enrollment": 346,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2024-10-10",
+        "primary_completion": "2026-09-28",
+        "completion": "2027-05-03",
+        "last_update": "2026-11-13",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "United States",
+          "Australia",
+          "Belgium",
+          "Canada",
+          "Chile",
+          "Czechia",
+          "Germany",
+          "Japan",
+          "Poland",
+          "Spain",
+          "United Kingdom"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT06516965",
+          "title": "A Study to Evaluate the Efficacy and Safety Study of Povorcitinib in Participants With Prurigo Nodularis (STOP-PN2)",
+          "official_title": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled, Efficacy and Safety Study of Povorcitinib in Participants With Prurigo Nodularis",
+          "acronym": "",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Incyte Corporation",
+          "conditions": [
+            "Prurigo Nodularis"
+          ],
+          "interventions": [
+            "Povorcitinib",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Proportion of participants achieving Itch NRS4 and IGA-CPG-S-TS at Week 24"
+          ],
+          "enrollment": 346,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2024-10-10",
+          "primary_completion": "2026-09-28",
+          "completion": "2027-05-03",
+          "last_update": "2026-11-13",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Australia",
+            "Belgium",
+            "Canada",
+            "Chile",
+            "Czechia",
+            "Germany",
+            "Japan",
+            "Poland",
+            "Spain",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06855498",
+          "title": "Rollover Study for Participants Previously Enrolled in Clinical Trials of Povorcitinib",
+          "official_title": "A Phase 3b, Multicenter, Rollover Study for Participants Previously Enrolled in Clinical Trials of Povorcitinib",
+          "acronym": "STOP-LTR",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Incyte Corporation",
+          "conditions": [
+            "Hidradenitis Suppurativa (HS)"
+          ],
+          "interventions": [
+            "povorcitinib"
+          ],
+          "primary_outcomes": [
+            "Proportion of participants with Treatment-Emergent Adverse Events (TEAEs)"
+          ],
+          "enrollment": 600,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2025-02-28",
+          "primary_completion": "2028-02-28",
+          "completion": "2028-02-28",
+          "last_update": "2026-11-13",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Australia",
+            "Austria",
+            "Belgium",
+            "Bulgaria",
+            "Canada",
+            "Chile",
+            "Czechia",
+            "France",
+            "Germany",
+            "Greece"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT05851443",
+          "title": "A Study to Evaluate the Efficacy and Safety Study of Povorcitinib in Participants With Inadequately Controlled Moderate to Severe Asthma",
+          "official_title": "A Phase 2, Double-Blind, Randomized, Placebo-Controlled, Dose-Ranging, Efficacy and Safety Study of Povorcitinib in Participants With Inadequately Controlled Moderate to Severe Asthma",
+          "acronym": "",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Incyte Corporation",
+          "conditions": [
+            "Moderate to Severe Asthma"
+          ],
+          "interventions": [
+            "povorcitinib",
+            "placebo",
+            "ICS-LABA"
+          ],
+          "primary_outcomes": [
+            "Absolute change in pre-bronchodilator forced expiratory volume in the first 1 second (pre-BD FEV1)"
+          ],
+          "enrollment": 247,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2023-07-11",
+          "primary_completion": "2026-11-20",
+          "completion": "2027-07-05",
+          "last_update": "2026-07-07",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Canada",
+            "Germany",
+            "Japan",
+            "Poland",
+            "Spain"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "povorcitinib"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  },
+  "79190a0ecd16c131": {
+    "id": "79190a0ecd16c131",
+    "title": "Biogen公布BDCA2三期临床数据：CLE成功，SLE失败",
+    "score": 7.3,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "missed",
+        "basis": "textual",
+        "confidence": 0.65,
+        "evidence": [
+          "被否定的达到表述:达到主要终点"
+        ]
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "missed",
+      "basis": "textual",
+      "confidence": 0.65,
+      "evidence": [
+        "被否定的达到表述:达到主要终点"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.65\n证据：被否定的达到表述:达到主要终点",
+    "registry": {
+      "best": {
+        "nct": "NCT02847598",
+        "title": "Study to Evaluate BIIB059 (Litifilimab) in Cutaneous Lupus Erythematosus (CLE) With or Without Systemic Lupus Erythematosus (SLE)",
+        "official_title": "A 2-Part Phase 2 Randomized, Double-Blind, Placebo-Controlled Study Evaluating the Efficacy and Safety of BIIB059 in Subjects With Systemic Lupus Erythematosus and Active Skin Manifestations and in Subjects With Active Cutaneous Lupus Erythematosus With or Without Systemic Manifestations",
+        "acronym": "LILAC",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE2",
+        "sponsor": "Biogen",
+        "conditions": [
+          "Systemic Lupus Erythematosus",
+          "Active Cutaneous Lupus Erythematosus"
+        ],
+        "interventions": [
+          "BIIB059 (litifilimab)",
+          "Placebo"
+        ],
+        "primary_outcomes": [
+          "Part A: Change From Baseline in Active Joint Count (28-joint Assessment) to Week 24",
+          "Part B: Percent Change From Baseline in Cutaneous Lupus Erythematosus Disease Area and Severity Index Activity (CLASI-A) Score to Week 16"
+        ],
+        "enrollment": 264,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2016-10-20",
+        "primary_completion": "2019-08-28",
+        "completion": "2019-11-18",
+        "last_update": "2023-11-07",
+        "results_first_post": "2023-05-15",
+        "has_results": true,
+        "countries": [
+          "United States",
+          "Argentina",
+          "Bulgaria",
+          "Colombia",
+          "Israel",
+          "Mexico",
+          "Philippines",
+          "Poland",
+          "Serbia",
+          "South Korea",
+          "Taiwan",
+          "Thailand"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT02847598",
+          "title": "Study to Evaluate BIIB059 (Litifilimab) in Cutaneous Lupus Erythematosus (CLE) With or Without Systemic Lupus Erythematosus (SLE)",
+          "official_title": "A 2-Part Phase 2 Randomized, Double-Blind, Placebo-Controlled Study Evaluating the Efficacy and Safety of BIIB059 in Subjects With Systemic Lupus Erythematosus and Active Skin Manifestations and in Subjects With Active Cutaneous Lupus Erythematosus With or Without Systemic Manifestations",
+          "acronym": "LILAC",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Biogen",
+          "conditions": [
+            "Systemic Lupus Erythematosus",
+            "Active Cutaneous Lupus Erythematosus"
+          ],
+          "interventions": [
+            "BIIB059 (litifilimab)",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Part A: Change From Baseline in Active Joint Count (28-joint Assessment) to Week 24",
+            "Part B: Percent Change From Baseline in Cutaneous Lupus Erythematosus Disease Area and Severity Index Activity (CLASI-A) Score to Week 16"
+          ],
+          "enrollment": 264,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2016-10-20",
+          "primary_completion": "2019-08-28",
+          "completion": "2019-11-18",
+          "last_update": "2023-11-07",
+          "results_first_post": "2023-05-15",
+          "has_results": true,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Bulgaria",
+            "Colombia",
+            "Israel",
+            "Mexico",
+            "Philippines",
+            "Poland",
+            "Serbia",
+            "South Korea",
+            "Taiwan",
+            "Thailand"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT04961567",
+          "title": "A Study to Learn About the Safety of Litifilimab (BIIB059) Injections and Whether They Can Improve Symptoms of Adult Participants Who Have Systemic Lupus Erythematosus",
+          "official_title": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled, Phase 3 Study to Evaluate the Efficacy and Safety of Litifilimab (BIIB059) in Adult Participants With Active Systemic Lupus Erythematosus Receiving Background Nonbiologic Lupus Standard of Care",
+          "acronym": "TOPAZ-2",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Biogen",
+          "conditions": [
+            "Lupus Erythematosus, Systemic"
+          ],
+          "interventions": [
+            "Litifilimab",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Percentage of Participants Who Achieved a Systemic Lupus Erythematosus Responder Index of 4 (SRI-4) Response at Week 52"
+          ],
+          "enrollment": 562,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2021-07-16",
+          "primary_completion": "2026-09-27",
+          "completion": "2027-03-16",
+          "last_update": "2026-01-29",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Belgium",
+            "Canada",
+            "China",
+            "Colombia",
+            "Czechia",
+            "Germany",
+            "Hungary",
+            "Israel",
+            "Italy",
+            "Japan"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT04895241",
+          "title": "A Study to Learn About the Safety of Litifilimab (BIIB059) Injections and Whether They Can Improve Symptoms of Adult Participants Who Have Systemic Lupus Erythematosus",
+          "official_title": "A Multicenter, Randomized, Double-Blind, Placebo-Controlled, Phase 3 Study to Evaluate the Efficacy and Safety of Litifilimab (BIIB059) in Adult Participants With Active Systemic Lupus Erythematosus Receiving Background Nonbiologic Lupus Standard of Care",
+          "acronym": "TOPAZ-1",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Biogen",
+          "conditions": [
+            "Lupus Erythematosus, Systemic"
+          ],
+          "interventions": [
+            "Litifilimab",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Percentage of Participants Who Achieved a Systemic Lupus Erythematosus Responder Index of 4 (SRI-4) Response at Week 52"
+          ],
+          "enrollment": 548,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2021-05-25",
+          "primary_completion": "2026-09-30",
+          "completion": "2027-03-16",
+          "last_update": "2026-02-10",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Australia",
+            "Brazil",
+            "Bulgaria",
+            "Chile",
+            "France",
+            "Greece",
+            "Mexico",
+            "Peru",
+            "Philippines",
+            "Poland",
+            "South Korea"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "Litifilimab"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  },
+  "19b9b94e2d1b208e": {
+    "id": "19b9b94e2d1b208e",
+    "title": "First-line anlotinib plus benmelstobart improves survival in advanced squamous non-small cell lung cancer",
+    "score": 8.5,
+    "channel": "china",
+    "verdict": {
+      "textual": {
+        "verdict": "halted",
+        "basis": "textual",
+        "confidence": 0.7,
+        "evidence": [
+          "终止表述:discontinuation"
+        ]
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "halted",
+      "basis": "textual",
+      "confidence": 0.7,
+      "evidence": [
+        "终止表述:discontinuation"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：试验已终止/暂停\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.70\n证据：终止表述:discontinuation",
+    "registry": {
+      "best": {
+        "nct": "NCT03743129",
+        "title": "Anlotinib After Chemoradiotherapy in Stage III Non-Small-Cell Lung Cancer（ALTER-L029）",
+        "official_title": "A Randomised, Open, Blank-controlled, Multi-centre Study of Anlotinib as Sequential Therapy in Patients With Unresectable NSCLC(Stage III) Who Have Not Progressed Following Definitive, Platinum-based, Concurrent Chemoradiation Therapy",
+        "acronym": "ALTER-L029",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE2",
+        "sponsor": "Anhui Shi, MD",
+        "conditions": [
+          "Non-Small Cell Lung Cancer Stage III"
+        ],
+        "interventions": [
+          "Anlotinib"
+        ],
+        "primary_outcomes": [
+          "Progression Free Survival (PFS)"
+        ],
+        "enrollment": 90,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2019-04-12",
+        "primary_completion": "2021-11-11",
+        "completion": "2021-11-11",
+        "last_update": "2023-06-12",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "China"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT03743129",
+          "title": "Anlotinib After Chemoradiotherapy in Stage III Non-Small-Cell Lung Cancer（ALTER-L029）",
+          "official_title": "A Randomised, Open, Blank-controlled, Multi-centre Study of Anlotinib as Sequential Therapy in Patients With Unresectable NSCLC(Stage III) Who Have Not Progressed Following Definitive, Platinum-based, Concurrent Chemoradiation Therapy",
+          "acronym": "ALTER-L029",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Anhui Shi, MD",
+          "conditions": [
+            "Non-Small Cell Lung Cancer Stage III"
+          ],
+          "interventions": [
+            "Anlotinib"
+          ],
+          "primary_outcomes": [
+            "Progression Free Survival (PFS)"
+          ],
+          "enrollment": 90,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2019-04-12",
+          "primary_completion": "2021-11-11",
+          "completion": "2021-11-11",
+          "last_update": "2023-06-12",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07510594",
+          "title": "A Phase II Study of Benmelstobart + Anlotinib + Chemotherapy as First-Line Treatment for LCNEC and EP-NEC",
+          "official_title": "A Single-Center, Single-Arm, Phase II Study of Benmelstobart Combined With Anlotinib and Chemotherapy as First-Line Treatment for Large-Cell Neuroendocrine Carcinoma of the Lung and Extrapulmonary Neuroendocrine Carcinoma",
+          "acronym": "",
+          "status": "NOT_YET_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Tianjin Medical University Cancer Institute and Hospital",
+          "conditions": [
+            "Large-Cell Neuroendocrine Carcinoma of the Lung",
+            "Extrapulmonary Neuroendocrine Carcinoma"
+          ],
+          "interventions": [
+            "Benmelstobart+ Anlotinib+ Platinum + Etoposide"
+          ],
+          "primary_outcomes": [
+            "Objective Response Rate (ORR) (per RECIST Version 1.1)"
+          ],
+          "enrollment": 48,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2026-05-01",
+          "primary_completion": "2026-12-31",
+          "completion": "2027-12-31",
+          "last_update": "2026-04-03",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT04933175",
+          "title": "Fluzopalil in Combination With Anlotinib for Extensive Small-cell Lung Cancer",
+          "official_title": "Fluzopalil in Combination With Anlotinib for Extensive Small-cell Lung Cancer Following Failure of First-line Platinum-containing Chemotherapy: a Multicenter, Single-arm Prospective Phase II Clinical Study (STAMP Study)",
+          "acronym": "",
+          "status": "UNKNOWN",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Liu Zhenhua",
+          "conditions": [
+            "Extensive Stage Small Cell Lung Cancer"
+          ],
+          "interventions": [
+            "Fluzoparil",
+            "Anlotinib"
+          ],
+          "primary_outcomes": [
+            "Objective Overall Response Rate (ORR)"
+          ],
+          "enrollment": 50,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2021-06",
+          "primary_completion": "2022-06",
+          "completion": "2023-06",
+          "last_update": "2021-06-21",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "anlotinib",
+          "tislelizumab",
+          "pembrolizumab",
+          "TPS8664"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  },
+  "abc4e823a3d9898b": {
+    "id": "abc4e823a3d9898b",
+    "title": "19例死亡，54亿美元打水漂！FDA撤销辉瑞Oxbryta上市批准",
+    "score": 6.8,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "f64843777ac27201": {
+    "id": "f64843777ac27201",
+    "title": "多灶性运动神经病三期154例：argenx制药公司C2抑制剂非劣效IVIg",
+    "score": 8.0,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "met",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "达到表述:主要终点达到"
+        ]
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "met",
+      "basis": "textual",
+      "confidence": 0.75,
+      "evidence": [
+        "达到表述:主要终点达到"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.75\n证据：达到表述:主要终点达到",
+    "registry": {
+      "best": {
+        "nct": "NCT06742190",
+        "title": "A Study to Assess the Efficacy and Safety of Empasiprubart Versus IVIg in Adults With Multifocal Motor Neuropathy",
+        "official_title": "A Phase 3, Randomized, Double-Blinded, Double-Dummy Study Evaluating the Efficacy and Safety of Empasiprubart Versus Intravenous Immunoglobulin in Adults With Multifocal Motor Neuropathy",
+        "acronym": "Empassion",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "argenx",
+        "conditions": [
+          "Multifocal Motor Neuropathy (MMN)",
+          "MMN"
+        ],
+        "interventions": [
+          "Empasiprubart",
+          "IVIG (Intravenous Immunoglobulin)",
+          "Empasiprubart-placebo",
+          "IVIg-placebo"
+        ],
+        "primary_outcomes": [
+          "Change from baseline in grip strength (4-week average) in the most affected hand at week 24"
+        ],
+        "enrollment": 154,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2024-12-18",
+        "primary_completion": "2026-09",
+        "completion": "2029-12",
+        "last_update": "2026-09-22",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "United States",
+          "Australia",
+          "Austria",
+          "Belgium",
+          "Brazil",
+          "Canada",
+          "China",
+          "Czechia",
+          "Denmark",
+          "France",
+          "Germany",
+          "Greece"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT06742190",
+          "title": "A Study to Assess the Efficacy and Safety of Empasiprubart Versus IVIg in Adults With Multifocal Motor Neuropathy",
+          "official_title": "A Phase 3, Randomized, Double-Blinded, Double-Dummy Study Evaluating the Efficacy and Safety of Empasiprubart Versus Intravenous Immunoglobulin in Adults With Multifocal Motor Neuropathy",
+          "acronym": "Empassion",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "argenx",
+          "conditions": [
+            "Multifocal Motor Neuropathy (MMN)",
+            "MMN"
+          ],
+          "interventions": [
+            "Empasiprubart",
+            "IVIG (Intravenous Immunoglobulin)",
+            "Empasiprubart-placebo",
+            "IVIg-placebo"
+          ],
+          "primary_outcomes": [
+            "Change from baseline in grip strength (4-week average) in the most affected hand at week 24"
+          ],
+          "enrollment": 154,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2024-12-18",
+          "primary_completion": "2026-09",
+          "completion": "2029-12",
+          "last_update": "2026-09-22",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Australia",
+            "Austria",
+            "Belgium",
+            "Brazil",
+            "Canada",
+            "China",
+            "Czechia",
+            "Denmark",
+            "France",
+            "Germany",
+            "Greece"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07091630",
+          "title": "A Study to Assess the Efficacy and Safety of Empasiprubart in Adults With CIDP",
+          "official_title": "A Phase 3, Randomized, Double-Blinded, Placebo-Controlled Study Evaluating the Efficacy and Safety of Empasiprubart IV in Adults With Chronic Inflammatory Demyelinating Polyneuropathy",
+          "acronym": "emnergize",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "argenx",
+          "conditions": [
+            "Chronic Inflammatory Demyelinating Polyneuropathy",
+            "CIDP",
+            "Chronic Inflammatory Demyelinating Polyradiculoneuropathy"
+          ],
+          "interventions": [
+            "Empasiprubart IV",
+            "Placebo IV"
+          ],
+          "primary_outcomes": [
+            "Reduction of ≥1 point compared with baseline in aINCAT score at week 24"
+          ],
+          "enrollment": 160,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2025-09-16",
+          "primary_completion": "2027-10-07",
+          "completion": "2031-01-23",
+          "last_update": "2026-11-16",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Austria",
+            "Brazil",
+            "Bulgaria",
+            "China",
+            "Colombia",
+            "Czechia",
+            "Denmark",
+            "Estonia",
+            "France",
+            "Georgia"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07284420",
+          "title": "ADAPT Forward 1 - ISA1 - a Study to Evaluate Empasiprubart IV as add-on Therapy to Efgartigimod IV in Participants With AChR-Ab Seropositive Generalized Myasthenia Gravis With a Partial Clinical Response to Efgartigimod",
+          "official_title": "An ISA to Master Protocol ARGX-999-2-MG-2000 for an Exploratory, Phase 2a, Proof-of-Concept Study to Evaluate the Safety, Tolerability, and Efficacy of Empasiprubart IV as Add-On Therapy to Efgartigimod IV in Participants With AChR-Ab Seropositive Generalized Myasthenia Gravis With a Partial Clinical Response to Efgartigimod",
+          "acronym": "",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "argenx",
+          "conditions": [
+            "AChR-Ab Seropositive Generalized Myasthenia Gravis",
+            "Myasthenia Gravis",
+            "MG",
+            "gMG",
+            "Generalized Myasthenia Gravis",
+            "Generalized Myasthenia Gravis (gMG)"
+          ],
+          "interventions": [
+            "Efgartigimod IV",
+            "Empasiprubart IV"
+          ],
+          "primary_outcomes": [
+            "Incidence of adverse events and serious adverse events in parts A and B"
+          ],
+          "enrollment": 70,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2025-12-19",
+          "primary_completion": "2028-03-07",
+          "completion": "2028-03-07",
+          "last_update": "2026-09-24",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Belgium",
+            "Germany",
+            "Greece",
+            "Italy",
+            "Japan",
+            "Poland",
+            "Spain"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [
+          "NCT06742190"
+        ],
+        "drug": [
+          "empasiprubart"
+        ],
+        "sponsor": [
+          "元羿生物医药",
+          "Gyre Therapeutics",
+          "Annexon"
+        ],
+        "sponsor_en": [
+          "元羿生物医药",
+          "Gyre Therapeutics",
+          "Annexon"
+        ]
+      },
+      "note": ""
+    }
+  },
+  "9ac6fbde419e1ac0": {
+    "id": "9ac6fbde419e1ac0",
+    "title": "Argenx reports Phase 3 empasiprubart data in multifocal motor neuropathy",
+    "score": 6.6,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT06742190",
+        "title": "A Study to Assess the Efficacy and Safety of Empasiprubart Versus IVIg in Adults With Multifocal Motor Neuropathy",
+        "official_title": "A Phase 3, Randomized, Double-Blinded, Double-Dummy Study Evaluating the Efficacy and Safety of Empasiprubart Versus Intravenous Immunoglobulin in Adults With Multifocal Motor Neuropathy",
+        "acronym": "Empassion",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "argenx",
+        "conditions": [
+          "Multifocal Motor Neuropathy (MMN)",
+          "MMN"
+        ],
+        "interventions": [
+          "Empasiprubart",
+          "IVIG (Intravenous Immunoglobulin)",
+          "Empasiprubart-placebo",
+          "IVIg-placebo"
+        ],
+        "primary_outcomes": [
+          "Change from baseline in grip strength (4-week average) in the most affected hand at week 24"
+        ],
+        "enrollment": 154,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2024-12-18",
+        "primary_completion": "2026-09",
+        "completion": "2029-12",
+        "last_update": "2026-09-22",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "United States",
+          "Australia",
+          "Austria",
+          "Belgium",
+          "Brazil",
+          "Canada",
+          "China",
+          "Czechia",
+          "Denmark",
+          "France",
+          "Germany",
+          "Greece"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT06742190",
+          "title": "A Study to Assess the Efficacy and Safety of Empasiprubart Versus IVIg in Adults With Multifocal Motor Neuropathy",
+          "official_title": "A Phase 3, Randomized, Double-Blinded, Double-Dummy Study Evaluating the Efficacy and Safety of Empasiprubart Versus Intravenous Immunoglobulin in Adults With Multifocal Motor Neuropathy",
+          "acronym": "Empassion",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "argenx",
+          "conditions": [
+            "Multifocal Motor Neuropathy (MMN)",
+            "MMN"
+          ],
+          "interventions": [
+            "Empasiprubart",
+            "IVIG (Intravenous Immunoglobulin)",
+            "Empasiprubart-placebo",
+            "IVIg-placebo"
+          ],
+          "primary_outcomes": [
+            "Change from baseline in grip strength (4-week average) in the most affected hand at week 24"
+          ],
+          "enrollment": 154,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2024-12-18",
+          "primary_completion": "2026-09",
+          "completion": "2029-12",
+          "last_update": "2026-09-22",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Australia",
+            "Austria",
+            "Belgium",
+            "Brazil",
+            "Canada",
+            "China",
+            "Czechia",
+            "Denmark",
+            "France",
+            "Germany",
+            "Greece"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07091630",
+          "title": "A Study to Assess the Efficacy and Safety of Empasiprubart in Adults With CIDP",
+          "official_title": "A Phase 3, Randomized, Double-Blinded, Placebo-Controlled Study Evaluating the Efficacy and Safety of Empasiprubart IV in Adults With Chronic Inflammatory Demyelinating Polyneuropathy",
+          "acronym": "emnergize",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "argenx",
+          "conditions": [
+            "Chronic Inflammatory Demyelinating Polyneuropathy",
+            "CIDP",
+            "Chronic Inflammatory Demyelinating Polyradiculoneuropathy"
+          ],
+          "interventions": [
+            "Empasiprubart IV",
+            "Placebo IV"
+          ],
+          "primary_outcomes": [
+            "Reduction of ≥1 point compared with baseline in aINCAT score at week 24"
+          ],
+          "enrollment": 160,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2025-09-16",
+          "primary_completion": "2027-10-07",
+          "completion": "2031-01-23",
+          "last_update": "2026-11-16",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Austria",
+            "Brazil",
+            "Bulgaria",
+            "China",
+            "Colombia",
+            "Czechia",
+            "Denmark",
+            "Estonia",
+            "France",
+            "Georgia"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07284420",
+          "title": "ADAPT Forward 1 - ISA1 - a Study to Evaluate Empasiprubart IV as add-on Therapy to Efgartigimod IV in Participants With AChR-Ab Seropositive Generalized Myasthenia Gravis With a Partial Clinical Response to Efgartigimod",
+          "official_title": "An ISA to Master Protocol ARGX-999-2-MG-2000 for an Exploratory, Phase 2a, Proof-of-Concept Study to Evaluate the Safety, Tolerability, and Efficacy of Empasiprubart IV as Add-On Therapy to Efgartigimod IV in Participants With AChR-Ab Seropositive Generalized Myasthenia Gravis With a Partial Clinical Response to Efgartigimod",
+          "acronym": "",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "argenx",
+          "conditions": [
+            "AChR-Ab Seropositive Generalized Myasthenia Gravis",
+            "Myasthenia Gravis",
+            "MG",
+            "gMG",
+            "Generalized Myasthenia Gravis",
+            "Generalized Myasthenia Gravis (gMG)"
+          ],
+          "interventions": [
+            "Efgartigimod IV",
+            "Empasiprubart IV"
+          ],
+          "primary_outcomes": [
+            "Incidence of adverse events and serious adverse events in parts A and B"
+          ],
+          "enrollment": 70,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2025-12-19",
+          "primary_completion": "2028-03-07",
+          "completion": "2028-03-07",
+          "last_update": "2026-09-24",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Belgium",
+            "Germany",
+            "Greece",
+            "Italy",
+            "Japan",
+            "Poland",
+            "Spain"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "empasiprubart"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  },
+  "30b952a2a6acac4b": {
+    "id": "30b952a2a6acac4b",
+    "title": "荣登Lancet Oncol！全球首个获批CTIT适应症TPO-RA海曲泊帕Ⅲ期研究成果重磅见刊！",
+    "score": 6.4,
+    "channel": "china",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "e6f3728d2e1c2e61": {
+    "id": "e6f3728d2e1c2e61",
+    "title": "Lundbeck scores Phase 3 win for epilepsy drug from Longboard",
+    "score": 6.3,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "met",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "达到表述:win"
+        ]
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "met",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "达到表述:win"
+      ],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：达到表述:win",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "84fd53e1a8f19420": {
+    "id": "84fd53e1a8f19420",
+    "title": "康方生物依沃西单抗全球III期研究告捷：头对头帕博利珠单抗，非小细胞肺癌‌一线‌PFS延长4个月",
+    "score": 7.1,
+    "channel": "china",
+    "verdict": {
+      "textual": {
+        "verdict": "met",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "达到表述:取得积极结果"
+        ]
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "met",
+      "basis": "textual",
+      "confidence": 0.75,
+      "evidence": [
+        "达到表述:取得积极结果"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.75\n证据：达到表述:取得积极结果",
+    "registry": {
+      "best": {
+        "nct": "NCT04736823",
+        "title": "A Trial of AK112 (PD1/VEGF Bispecific) in Combination With Chemotherapy in Patients With NSCLC",
+        "official_title": "A Phase II Trial of AK112 (PD1/VEGF Bispecific) in Combination With Chemotherapy in Patients With NSCLC",
+        "acronym": "",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE2",
+        "sponsor": "Akeso",
+        "conditions": [
+          "NSCLC"
+        ],
+        "interventions": [
+          "AK112",
+          "Pemetrexed",
+          "Paclitaxel",
+          "Carboplatin",
+          "Docetaxel"
+        ],
+        "primary_outcomes": [
+          "ORR"
+        ],
+        "enrollment": 265,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2021-02-01",
+        "primary_completion": "2026-07",
+        "completion": "2026-12",
+        "last_update": "2026-03-02",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "China"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT04736823",
+          "title": "A Trial of AK112 (PD1/VEGF Bispecific) in Combination With Chemotherapy in Patients With NSCLC",
+          "official_title": "A Phase II Trial of AK112 (PD1/VEGF Bispecific) in Combination With Chemotherapy in Patients With NSCLC",
+          "acronym": "",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Akeso",
+          "conditions": [
+            "NSCLC"
+          ],
+          "interventions": [
+            "AK112",
+            "Pemetrexed",
+            "Paclitaxel",
+            "Carboplatin",
+            "Docetaxel"
+          ],
+          "primary_outcomes": [
+            "ORR"
+          ],
+          "enrollment": 265,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2021-02-01",
+          "primary_completion": "2026-07",
+          "completion": "2026-12",
+          "last_update": "2026-03-02",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT04982237",
+          "title": "A Study of AK104 Plus Platinum-containing Chemotherapy±Bevacizumab as First-line Treatment for Persistent, Recurrent, or Metastatic Cervical Cancer",
+          "official_title": "A Randomized, Double-blind, Placebo-controlled Phase III Study to Evaluate AK104 Plus Platinum-containing Chemotherapy With or Without Bevacizumab as First-line Treatment for Persistent, Recurrent, or Metastatic Cervical Cancer",
+          "acronym": "",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Akeso",
+          "conditions": [
+            "Cervical Cancer"
+          ],
+          "interventions": [
+            "AK104",
+            "paclitaxel",
+            "carboplatin",
+            "cisplatin",
+            "bevacizumab",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "progression-free survival (PFS) assessed by blinded independent central review (BICR) per RECIST v1.1",
+            "overall survival (OS)"
+          ],
+          "enrollment": 445,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2021-08-27",
+          "primary_completion": "2025-12-30",
+          "completion": "2025-12-30",
+          "last_update": "2025-11-19",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06341335",
+          "title": "A Study of AK104/Placebo Plus AK109/Placebo And Paclitaxel in Gastric or Gastroesophageal Junction Adenocarcinoma",
+          "official_title": "A Randomized, Double-blind, Phase 3 Study Of Cadonilimab (AK104) Plus Pulocimab (AK109) And Paclitaxel Versus Paclitaxel In Patients With Advanced Gastric Or Gastroesophageal Junction Adenocarcinoma Who Failed First-line Immunochemotherapy",
+          "acronym": "",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Akeso",
+          "conditions": [
+            "Gastric and Gastroesophageal Junction Adenocarcinoma"
+          ],
+          "interventions": [
+            "cadonilimab",
+            "pulocimab",
+            "paclitaxel",
+            "placebo"
+          ],
+          "primary_outcomes": [
+            "Progression-free survival (PFS) assessed by blinded independent central review (BICR)",
+            "Overall survival (OS)"
+          ],
+          "enrollment": 506,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2024-06-19",
+          "primary_completion": "2026-11",
+          "completion": "2027-07",
+          "last_update": "2024-06-24",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [
+          "康方生物",
+          "摩熵医药",
+          "抗是康方生物",
+          "入驻摩熵医药"
+        ],
+        "sponsor_en": [
+          "Akeso",
+          "摩熵医药",
+          "Akeso",
+          "入驻摩熵医药"
+        ]
+      },
+      "note": ""
+    }
+  },
+  "e80a61e2222acbd9": {
+    "id": "e80a61e2222acbd9",
+    "title": "<![CDATA[FDA Grants Accelerated Approval to Tirabrutinib for R/R PCNSL]]>",
+    "score": 6.6,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT03100942",
+        "title": "Study to Assess Safety and Efficacy of Filgotinib, Lanraplenib and Tirabrutinib in Adults With Active Sjogren's Syndrome",
+        "official_title": "A Randomized, Phase 2, Double-blind, Placebo-controlled Study to Assess the Safety and Efficacy of Filgotinib, GS-9876 and GS-4059 in Adult Subjects With Active Sjogren's Syndrome",
+        "acronym": "",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE2",
+        "sponsor": "Gilead Sciences",
+        "conditions": [
+          "Sjogren's Syndrome"
+        ],
+        "interventions": [
+          "Lanraplenib",
+          "Filgotinib",
+          "Tirabrutinib",
+          "Lanraplenib placebo",
+          "Filgotinib placebo",
+          "Tirabrutinib placebo"
+        ],
+        "primary_outcomes": [
+          "Percentage of Participants Fulfilling Protocol-Specified Response Criteria at Week 12, as Compared to Baseline"
+        ],
+        "enrollment": 152,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2017-05-01",
+        "primary_completion": "2019-01-10",
+        "completion": "2019-10-02",
+        "last_update": "2020-10-23",
+        "results_first_post": "2020-01-22",
+        "has_results": true,
+        "countries": [
+          "United States",
+          "Poland",
+          "Spain",
+          "United Kingdom"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT03100942",
+          "title": "Study to Assess Safety and Efficacy of Filgotinib, Lanraplenib and Tirabrutinib in Adults With Active Sjogren's Syndrome",
+          "official_title": "A Randomized, Phase 2, Double-blind, Placebo-controlled Study to Assess the Safety and Efficacy of Filgotinib, GS-9876 and GS-4059 in Adult Subjects With Active Sjogren's Syndrome",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Gilead Sciences",
+          "conditions": [
+            "Sjogren's Syndrome"
+          ],
+          "interventions": [
+            "Lanraplenib",
+            "Filgotinib",
+            "Tirabrutinib",
+            "Lanraplenib placebo",
+            "Filgotinib placebo",
+            "Tirabrutinib placebo"
+          ],
+          "primary_outcomes": [
+            "Percentage of Participants Fulfilling Protocol-Specified Response Criteria at Week 12, as Compared to Baseline"
+          ],
+          "enrollment": 152,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2017-05-01",
+          "primary_completion": "2019-01-10",
+          "completion": "2019-10-02",
+          "last_update": "2020-10-23",
+          "results_first_post": "2020-01-22",
+          "has_results": true,
+          "countries": [
+            "United States",
+            "Poland",
+            "Spain",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT02968563",
+          "title": "Study to Evaluate the Safety and Efficacy of the Combination of Tirabrutinib and Idelalisib With and Without Obinutuzumab in Adults With Relapsed or Refractory Chronic Lymphocytic Leukemia (CLL)",
+          "official_title": "A Prospective, Open-Label, Multicenter, Phase 2 Trial to Evaluate the Safety and Efficacy of the Combination of Tirabrutinib (GS-4059) and Idelalisib With and Without Obinutuzumab in Subjects With Chronic Lymphocytic Leukemia",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Gilead Sciences",
+          "conditions": [
+            "Chronic Lymphocytic Leukemia"
+          ],
+          "interventions": [
+            "Tirabrutinib",
+            "Idelalisib",
+            "Obinutuzumab"
+          ],
+          "primary_outcomes": [
+            "Rate of Complete Response/Complete Remission (CR), as Assessed by Investigator Using Modified International Workshop on Chronic Lymphocytic Leukemia (IWCLL) 2008 Criteria at Week 25"
+          ],
+          "enrollment": 35,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2016-12-13",
+          "primary_completion": "2019-06-17",
+          "completion": "2021-01-14",
+          "last_update": "2022-01-21",
+          "results_first_post": "2020-07-01",
+          "has_results": true,
+          "countries": [
+            "Germany"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT02457598",
+          "title": "Dose Escalation and Dose Expansion Study of Tirabrutinib in Combination With Other Targeted Anti-cancer Therapies in Adults With B-cell Malignancies",
+          "official_title": "A Phase 1b Dose Escalation and Dose Expansion Study of Tirabrutinib (ONO/GS-4059) in Combination With Other Targeted Anti-cancer Therapies in Subjects With B-cell Malignancies",
+          "acronym": "",
+          "status": "TERMINATED",
+          "why_stopped": "The goal of the study was to improve tolerability while maintaining or increasing efficacy. The results of this study showed no efficacy advantage although the combinations were well tolerated.",
+          "phase": "PHASE1",
+          "sponsor": "Gilead Sciences",
+          "conditions": [
+            "B-cell Malignancies"
+          ],
+          "interventions": [
+            "Tirabrutinib",
+            "Idelalisib",
+            "Entospletinib",
+            "Obinutuzumab"
+          ],
+          "primary_outcomes": [
+            "Percentage of Participants With Dose Limiting Toxicities (DLTs)",
+            "Objective Response Rate (ORR): Percentage of Participants With Complete Response (CR) or Partial Response (PR) at Week 12 in Participants With Non-Chronic Lymphocytic Leukemia (CLL) Type NHL",
+            "ORR: Percentage of Participants With CR or PR in Participants With CLL at Week 24",
+            "Percentage of Participants Experiencing Treatment-Emergent Adverse Events (TEAEs)"
+          ],
+          "enrollment": 203,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2015-06-16",
+          "primary_completion": "2024-09-25",
+          "completion": "2024-09-25",
+          "last_update": "2025-06-17",
+          "results_first_post": "2025-06-17",
+          "has_results": true,
+          "countries": [
+            "United States",
+            "France",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "Tirabrutinib"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  },
+  "f10a38ff8ff608e7": {
+    "id": "f10a38ff8ff608e7",
+    "title": "世界艾滋病日：全球4100万人感染HIV，吉利德双药单片复方Bixlenvo获批上市，国产创新药加速突围",
+    "score": 7.2,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT07047716",
+        "title": "Study of Lenacapavir as a Once-Yearly Injection for HIV Pre-exposure Prophylaxis (PrEP)",
+        "official_title": "A Phase 3, Single-Arm Study to Evaluate the Safety, Tolerability, and Pharmacokinetics of Once-Yearly Intramuscular Lenacapavir for HIV Pre-exposure Prophylaxis (PrEP) in People With an Indication for PrEP",
+        "acronym": "PURPOSE 365",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Gilead Sciences",
+        "conditions": [
+          "HIV Pre-exposure Prophylaxis"
+        ],
+        "interventions": [
+          "Lenacapavir Injection",
+          "Lenacapavir Tablet"
+        ],
+        "primary_outcomes": [
+          "Plasma LEN Ctrough at Week 52",
+          "Percentage of Participants Experiencing Treatment-emergent Adverse Event (TEAEs)",
+          "Percentage of Participants Experiencing Treatment-emergent Clinical Laboratory Abnormalities",
+          "Percentage of Participants With Discontinuation due to Adverse Event"
+        ],
+        "enrollment": 339,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2025-07-22",
+        "primary_completion": "2028-09",
+        "completion": "2028-09",
+        "last_update": "2026-08-28",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "United States"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT07047716",
+          "title": "Study of Lenacapavir as a Once-Yearly Injection for HIV Pre-exposure Prophylaxis (PrEP)",
+          "official_title": "A Phase 3, Single-Arm Study to Evaluate the Safety, Tolerability, and Pharmacokinetics of Once-Yearly Intramuscular Lenacapavir for HIV Pre-exposure Prophylaxis (PrEP) in People With an Indication for PrEP",
+          "acronym": "PURPOSE 365",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Gilead Sciences",
+          "conditions": [
+            "HIV Pre-exposure Prophylaxis"
+          ],
+          "interventions": [
+            "Lenacapavir Injection",
+            "Lenacapavir Tablet"
+          ],
+          "primary_outcomes": [
+            "Plasma LEN Ctrough at Week 52",
+            "Percentage of Participants Experiencing Treatment-emergent Adverse Event (TEAEs)",
+            "Percentage of Participants Experiencing Treatment-emergent Clinical Laboratory Abnormalities",
+            "Percentage of Participants With Discontinuation due to Adverse Event"
+          ],
+          "enrollment": 339,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2025-07-22",
+          "primary_completion": "2028-09",
+          "completion": "2028-09",
+          "last_update": "2026-08-28",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06532656",
+          "title": "Study of Bictegravir/Lenacapavir in Children and Adolescents With HIV-1",
+          "official_title": "A Phase 2/3, Open-Label Study to Evaluate the Pharmacokinetics, Safety, and Antiviral Activity of Bictegravir/Lenacapavir in Children and Adolescents With HIV-1",
+          "acronym": "",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2, PHASE3",
+          "sponsor": "Gilead Sciences",
+          "conditions": [
+            "HIV-1-infection"
+          ],
+          "interventions": [
+            "Lenacapavir",
+            "Bictegravir/Lenacapavir (BIC/LEN) FDC",
+            "Bictegravir/Lenacapavir"
+          ],
+          "primary_outcomes": [
+            "PK Parameter: Cmax of BIC and LEN at Steady State",
+            "PK Parameter: AUCtau of BIC and LEN at Steady State",
+            "PK Parameter: Ctrough of BIC and LEN at Steady State",
+            "Percentage of Participants Experiencing Treatment-Emergent Adverse Events (TEAEs) Through Week 24",
+            "Percentage of Participants Experiencing Treatment-Emergent Laboratory Abnormalities Through Week 24"
+          ],
+          "enrollment": 75,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2024-11-20",
+          "primary_completion": "2030-07",
+          "completion": "2030-12",
+          "last_update": "2026-09-29",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Italy",
+            "South Africa",
+            "Spain"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06101342",
+          "title": "Study of Lenacapavir and Emtricitabine/Tenofovir Disoproxil Fumarate (F/TDF) for Prevention of HIV in People Who Inject Drugs (HPTN 103)",
+          "official_title": "A Phase 2, Open-Label, Multicenter, Randomized Study to Evaluate the Pharmacokinetics and Safety of Twice Yearly Long-Acting Subcutaneous Lenacapavir for Pre-Exposure Prophylaxis in People Who Inject Drugs",
+          "acronym": "PURPOSE 4",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Gilead Sciences",
+          "conditions": [
+            "Pre-Exposure Prophylaxis of HIV Infection"
+          ],
+          "interventions": [
+            "Lenacapavir Injection",
+            "Lenacapavir Tablet",
+            "Emtricitabine/tenofovir disoproxil fumarate (F/TDF)"
+          ],
+          "primary_outcomes": [
+            "Pharmacokinetic (PK) Parameter: Ctrough for Lenacapavir (LEN): LEN Plasma concentration at the End of the Dosing Interval (Week 26)",
+            "PK Parameter: Ctrough for LEN: LEN Plasma concentration at the End of the Dosing Interval (Week 52)",
+            "Percentage of Participants Experiencing Treatment-emergent Adverse Events (TEAEs)",
+            "Percentage of Participants Experiencing Treatment-emergent Clinical Laboratory Abnormalities with LEN and F/TDF"
+          ],
+          "enrollment": 181,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2023-12-13",
+          "primary_completion": "2026-07-27",
+          "completion": "2028-01",
+          "last_update": "2026-08-13",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "Lenacapavir",
+          "Islatravir",
+          "ACC017",
+          "ADC118"
+        ],
+        "sponsor": [
+          "摩熵医药",
+          "剧摩熵医药",
+          "艾迪药业",
+          "江苏艾迪药业"
+        ],
+        "sponsor_en": [
+          "摩熵医药",
+          "剧摩熵医药",
+          "艾迪药业",
+          "江苏艾迪药业"
+        ]
+      },
+      "note": ""
+    }
+  },
+  "556e529481582715": {
+    "id": "556e529481582715",
+    "title": "双功能抗体obexelimab折戟系统性红斑狼疮II期临床，SunStone研究主要终点未达标",
+    "score": 6.1,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "missed",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "未达到表述:主要终点未达"
+        ]
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "missed",
+      "basis": "textual",
+      "confidence": 0.75,
+      "evidence": [
+        "未达到表述:主要终点未达"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.75\n证据：未达到表述:主要终点未达",
+    "registry": {
+      "best": {
+        "nct": "NCT05662241",
+        "title": "A Phase 3 Study of Obexelimab in Patients With IgG4-Related Disease",
+        "official_title": "A Phase 3, Multicenter, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Efficacy and Safety of Obexelimab in Patients With IgG4-Related Disease (INDIGO)",
+        "acronym": "INDIGO",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Zenas BioPharma (USA), LLC",
+        "conditions": [
+          "IgG4 Related Disease"
+        ],
+        "interventions": [
+          "Obexelimab",
+          "Placebo"
+        ],
+        "primary_outcomes": [
+          "Primary outcome measure"
+        ],
+        "enrollment": 194,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2023-01-09",
+        "primary_completion": "2025-11-13",
+        "completion": "2029-02-15",
+        "last_update": "2026-02-04",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "United States",
+          "Argentina",
+          "Canada",
+          "China",
+          "France",
+          "Germany",
+          "Italy",
+          "Japan",
+          "Mexico",
+          "Poland",
+          "South Korea",
+          "Spain"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT05662241",
+          "title": "A Phase 3 Study of Obexelimab in Patients With IgG4-Related Disease",
+          "official_title": "A Phase 3, Multicenter, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Efficacy and Safety of Obexelimab in Patients With IgG4-Related Disease (INDIGO)",
+          "acronym": "INDIGO",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Zenas BioPharma (USA), LLC",
+          "conditions": [
+            "IgG4 Related Disease"
+          ],
+          "interventions": [
+            "Obexelimab",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Primary outcome measure"
+          ],
+          "enrollment": 194,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2023-01-09",
+          "primary_completion": "2025-11-13",
+          "completion": "2029-02-15",
+          "last_update": "2026-02-04",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Canada",
+            "China",
+            "France",
+            "Germany",
+            "Italy",
+            "Japan",
+            "Mexico",
+            "Poland",
+            "South Korea",
+            "Spain"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT05786573",
+          "title": "A Study of Obexelimab in Patients With Warm Autoimmune Hemolytic Anemia (SApHiAre)",
+          "official_title": "A Phase 3, Multicenter, Randomized, Double-Blind, Placebo-Controlled Study With An Open Label Safety and Dose Confirmation Run-In Period, To Evaluate the Efficacy and Safety of Obexelimab in Patients With Warm Autoimmune Hemolytic Anemia (SApHiAre)",
+          "acronym": "",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Zenas BioPharma (USA), LLC",
+          "conditions": [
+            "Warm Autoimmune Hemolytic Anemia"
+          ],
+          "interventions": [
+            "Obexelimab",
+            "Obexelimab",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Safety and Dose Confirmation Run-in Period (SRP)",
+            "Randomized Control Period (RCP)"
+          ],
+          "enrollment": 134,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2023-09-25",
+          "primary_completion": "2026-06-30",
+          "completion": "2026-08-31",
+          "last_update": "2025-06-25",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "Italy",
+            "Poland",
+            "Spain",
+            "Taiwan",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06559163",
+          "title": "A Study of Obexelimab in Patients With Systemic Lupus Erythematosus",
+          "official_title": "A Phase 2, Multicenter, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Obexelimab in Patients With Systemic Lupus Erythematosus",
+          "acronym": "SunStone",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Zenas BioPharma (USA), LLC",
+          "conditions": [
+            "Systemic Lupus Erythematosus"
+          ],
+          "interventions": [
+            "Obexelimab",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Primary Outcome Measure"
+          ],
+          "enrollment": 190,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2024-09-17",
+          "primary_completion": "2026-09-23",
+          "completion": "2026-12",
+          "last_update": "2026-11-17",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Belgium",
+            "Bulgaria",
+            "Canada",
+            "China",
+            "Denmark",
+            "Germany",
+            "Greece",
+            "Italy",
+            "Japan",
+            "Mexico",
+            "Poland"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "obexelimab",
+          "Obexelimab"
+        ],
+        "sponsor": [
+          "在预设生物",
+          "摩熵医药",
+          "入驻摩熵医药",
+          "代表摩熵医药"
+        ],
+        "sponsor_en": [
+          "在预设生物",
+          "摩熵医药",
+          "入驻摩熵医药",
+          "代表摩熵医药"
+        ]
+      },
+      "note": ""
+    }
+  }
+}

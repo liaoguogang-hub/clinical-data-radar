@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-05",
+  "count": 6,
+  "plan": [
+    {
+      "type": "readout",
+      "cluster_key": "drug:anlotinib-benmelstobart",
+      "lead_id": "19b9b94e2d1b208e",
+      "title": "First-line anlotinib plus benmelstobart improves survival in advanced squamous non-small cell lung cancer",
+      "score": 8.5,
+      "channel": "china",
+      "member_ids": [
+        "19b9b94e2d1b208e"
+      ],
+      "members": [
+        {
+          "title": "First-line anlotinib plus benmelstobart improves survival in advanced squamous non-small cell lung cancer",
+          "url": "https://www.esmo.org/insights-by-esmo/all-news/first-line-anlotinib-plus-benmelstobart-improves-survival-in-advanced-squamous-non-small-cell-lung-cancer",
+          "score": 8.5,
+          "reasoning": "ESMO报道的随机双盲III期研究明确称PFS获得统计学显著改善，属于主要终点达成的统计结论；目前来源为会议摘要及官方新闻，尚非完整顶刊数据。"
+        }
+      ],
+      "reasoning": "ESMO报道的随机双盲III期研究明确称PFS获得统计学显著改善，属于主要终点达成的统计结论；目前来源为会议摘要及官方新闻，尚非完整顶刊数据。",
+      "verify_todo": [
+        "核实945O原始摘要中的p值、置信区间、成熟度和多重性控制",
+        "核实PFS是否为预设主要终点及后续OS结果",
+        "核实试验登记号、样本量和各组安全性数据"
+      ],
+      "flags": [
+        "met",
+        "positive_data"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    },
+    {
+      "type": "halt",
+      "cluster_key": "trial:irocas",
+      "lead_id": "c68a08d615fe687e",
+      "title": "IROCAS研究同期见刊AOO，高危Ⅲ期结肠癌三药辅助强化治疗未能带来生存获益",
+      "score": 7.4,
+      "channel": "china",
+      "member_ids": [
+        "c68a08d615fe687e"
+      ],
+      "members": [
+        {
+          "title": "IROCAS研究同期见刊AOO，高危Ⅲ期结肠癌三药辅助强化治疗未能带来生存获益",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_401884",
+          "score": 7.4,
+          "reasoning": "Ⅲ期辅助治疗试验明确报告未带来生存获益，且研究发表于Annals of Oncology，属于高价值失败读出；依据是标题对生存终点的明确结论，而非仅观察到的疗效数字。IROCAS为中国主导研究，按china归类。"
+        }
+      ],
+      "reasoning": "Ⅲ期辅助治疗试验明确报告未带来生存获益，且研究发表于Annals of Oncology，属于高价值失败读出；依据是标题对生存终点的明确结论，而非仅观察到的疗效数字。IROCAS为中国主导研究，按china归类。",
+      "verify_todo": [
+        "核实试验注册号、主要终点、样本量和统计分析计划",
+        "核实生存终点具体数值、p值及置信区间",
+        "核实论文正式发表日期和报道日期",
+        "确认三药强化方案的具体组成"
+      ],
+      "flags": [
+        "failed"
+      ],
+      "endpoint_verdict": "missed",
+      "_idx": 2
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:hetrombopag",
+      "lead_id": "30b952a2a6acac4b",
+      "title": "荣登Lancet Oncol！全球首个获批CTIT适应症TPO-RA海曲泊帕Ⅲ期研究成果重磅见刊！",
+      "score": 6.4,
+      "channel": "china",
+      "member_ids": [
+        "30b952a2a6acac4b"
+      ],
+      "members": [
+        {
+          "title": "荣登Lancet Oncol！全球首个获批CTIT适应症TPO-RA海曲泊帕Ⅲ期研究成果重磅见刊！",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_401881",
+          "score": 6.4,
+          "reasoning": "Ⅲ期研究发表于Lancet Oncology且涉及新的CTIT适应症，具备较高数据成熟度和选题价值；但标题未给出主要终点的统计结论或p值，不能仅凭“成果见刊”判定终点达到。按中国原研项目归入china。"
+        }
+      ],
+      "reasoning": "Ⅲ期研究发表于Lancet Oncology且涉及新的CTIT适应症，具备较高数据成熟度和选题价值；但标题未给出主要终点的统计结论或p值，不能仅凭“成果见刊”判定终点达到。按中国原研项目归入china。",
+      "verify_todo": [
+        "核实试验名称、注册号、样本量及主要终点定义",
+        "核实主要终点的p值、置信区间和预设统计假设",
+        "核实Lancet Oncology正式发表日期及报道发布日期",
+        "核实CTIT适应症获批的监管机构、批准日期和适应症措辞"
+      ],
+      "flags": [],
+      "endpoint_verdict": "unclear",
+      "_idx": 3
+    },
+    {
+      "type": "landscape",
+      "cluster_key": "drug:empasiprubart",
+      "lead_id": "f64843777ac27201",
+      "title": "多灶性运动神经病三期154例：argenx制药公司C2抑制剂非劣效IVIg",
+      "score": 8.0,
+      "channel": "global",
+      "member_ids": [
+        "f64843777ac27201",
+        "9ac6fbde419e1ac0"
+      ],
+      "members": [
+        {
+          "title": "多灶性运动神经病三期154例：argenx制药公司C2抑制剂非劣效IVIg",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_402029",
+          "score": 8.0,
+          "reasoning": "条目以公司顶线结果为依据，明确称随机双盲III期头对头研究达到主要终点非劣效且关键次要终点优效；这是统计结论而非仅有疗效数字。"
+        },
+        {
+          "title": "Argenx reports Phase 3 empasiprubart data in multifocal motor neuropathy",
+          "url": "https://endpoints.news/argenx-reports-phase-3-empasiprubart-data-in-multifocal-motor-neuropathy/",
+          "score": 6.6,
+          "reasoning": "标题明确称III期试验成功，若结论准确，这是罕见神经病领域具有注册意义的III期读出。现有条目未披露主要终点、效应量、p值或置信区间，因此依据是试验成功的文字结论而非可复核的统计结果。"
+        }
+      ],
+      "reasoning": "条目以公司顶线结果为依据，明确称随机双盲III期头对头研究达到主要终点非劣效且关键次要终点优效；这是统计结论而非仅有疗效数字。",
+      "_idx": 4
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:povorcitinib",
+      "lead_id": "acb2d144223f114c",
+      "title": "Incyte口服JAK1抑制剂povorcitinib在结节性痒疹III期临床中达标，向FDA提交申请【AI生成】",
+      "score": 7.3,
+      "channel": "global",
+      "member_ids": [
+        "acb2d144223f114c"
+      ],
+      "members": [
+        {
+          "title": "Incyte口服JAK1抑制剂povorcitinib在结节性痒疹III期临床中达标，向FDA提交申请【AI生成】",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/yfzczc_402128",
+          "score": 7.3,
+          "reasoning": "两项随机III期研究均被明确表述为达到主要终点，并提供优于安慰剂的疗效及次要终点信息；这是统计结论，但当前仅见二次整理的公司信息。"
+        }
+      ],
+      "reasoning": "两项随机III期研究均被明确表述为达到主要终点，并提供优于安慰剂的疗效及次要终点信息；这是统计结论，但当前仅见二次整理的公司信息。",
+      "verify_todo": [
+        "核实Incyte原始顶线公告及两项试验的样本量",
+        "核实各主要终点的p值、置信区间和预设统计假设",
+        "核实向FDA提交申请的实际受理状态及提交日期"
+      ],
+      "flags": [
+        "met",
+        "positive_data"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 5
+    },
+    {
+      "type": "readout",
+      "cluster_key": "target:bdca2",
+      "lead_id": "79190a0ecd16c131",
+      "title": "Biogen公布BDCA2三期临床数据：CLE成功，SLE失败",
+      "score": 7.3,
+      "channel": "global",
+      "member_ids": [
+        "79190a0ecd16c131"
+      ],
+      "members": [
+        {
+          "title": "Biogen公布BDCA2三期临床数据：CLE成功，SLE失败",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_402036",
+          "score": 7.3,
+          "reasoning": "条目明确报告两项SLE III期试验未达到主要终点，而另一项CLE III期试验达到主要疗效终点并给出p=0.0001；混合结论反映的是明确统计结果，而非仅凭疗效数字判断。"
+        }
+      ],
+      "reasoning": "条目明确报告两项SLE III期试验未达到主要终点，而另一项CLE III期试验达到主要疗效终点并给出p=0.0001；混合结论反映的是明确统计结果，而非仅凭疗效数字判断。",
+      "verify_todo": [
+        "核实TPPAZ-1、TOPAZ-2和AMETHYST的登记号、样本量及主要终点",
+        "核实SLE失败试验的效应量、置信区间及安全性数据",
+        "核实CLE试验的完整统计结果和后续监管计划"
+      ],
+      "flags": [
+        "met",
+        "failed"
+      ],
+      "endpoint_verdict": "partial",
+      "_idx": 6
+    }
+  ]
+}
