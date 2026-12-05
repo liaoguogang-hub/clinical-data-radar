@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-06",
+  "count": 5,
+  "plan": [
+    {
+      "type": "readout",
+      "cluster_key": "drug:海曲泊帕",
+      "lead_id": "30b952a2a6acac4b",
+      "title": "荣登Lancet Oncol！全球首个获批CTIT适应症TPO-RA海曲泊帕Ⅲ期研究成果重磅见刊！",
+      "score": 7.4,
+      "channel": "china",
+      "member_ids": [
+        "30b952a2a6acac4b"
+      ],
+      "members": [
+        {
+          "title": "荣登Lancet Oncol！全球首个获批CTIT适应症TPO-RA海曲泊帕Ⅲ期研究成果重磅见刊！",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_401881",
+          "score": 7.4,
+          "reasoning": "Ⅲ期研究发表于Lancet Oncology，研究成熟度和潜在临床影响较高；标题未明确说明主要终点及统计检验结论，目前仅能按获批适应症相关疗效数据评价。发布日期未知，无法判断时效性。"
+        }
+      ],
+      "reasoning": "Ⅲ期研究发表于Lancet Oncology，研究成熟度和潜在临床影响较高；标题未明确说明主要终点及统计检验结论，目前仅能按获批适应症相关疗效数据评价。发布日期未知，无法判断时效性。",
+      "verify_todo": [
+        "核实Ⅲ期试验的主要终点、统计结果及是否达到预设阈值",
+        "核实Lancet Oncology正式论文题名、发表日期及样本量",
+        "核实“全球首个获批CTIT适应症”的具体监管范围与药物归属"
+      ],
+      "flags": [
+        "positive_data"
+      ],
+      "endpoint_verdict": "positive_data",
+      "_idx": 1
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:ivonescimab",
+      "lead_id": "84fd53e1a8f19420",
+      "title": "康方生物依沃西单抗全球III期研究告捷：头对头帕博利珠单抗，非小细胞肺癌‌一线‌PFS延长4个月",
+      "score": 6.8,
+      "channel": "china",
+      "member_ids": [
+        "84fd53e1a8f19420"
+      ],
+      "members": [
+        {
+          "title": "康方生物依沃西单抗全球III期研究告捷：头对头帕博利珠单抗，非小细胞肺癌‌一线‌PFS延长4个月",
+          "url": "https://www.pharnexcloud.com/zixun/sx_400838",
+          "score": 6.8,
+          "reasoning": "中国原研药物在头对头全球III期研究中获得鳞状NSCLC队列PFS的明确统计学阳性结果，HR为0.70，属于高价值临床信号。OS仍无最终结论且多组织学队列的完整统计层级尚未交代，因此整体终点结论宜暂定为部分达到而非全部主要终点均已满足。"
+        }
+      ],
+      "reasoning": "中国原研药物在头对头全球III期研究中获得鳞状NSCLC队列PFS的明确统计学阳性结果，HR为0.70，属于高价值临床信号。OS仍无最终结论且多组织学队列的完整统计层级尚未交代，因此整体终点结论宜暂定为部分达到而非全部主要终点均已满足。",
+      "verify_todo": [
+        "核实PFS与OS是否共同构成主要终点及各组织学队列的统计层级",
+        "核实HR的置信区间、p值、预设alpha消耗和成熟度",
+        "核实非鳞状NSCLC队列结果及后续OS分析计划"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "partial",
+      "_idx": 2
+    },
+    {
+      "type": "readout",
+      "cluster_key": null,
+      "lead_id": "e6f3728d2e1c2e61",
+      "title": "Lundbeck scores Phase 3 win for epilepsy drug from Longboard",
+      "score": 7.8,
+      "channel": "global",
+      "member_ids": [
+        "e6f3728d2e1c2e61"
+      ],
+      "members": [
+        {
+          "title": "Lundbeck scores Phase 3 win for epilepsy drug from Longboard",
+          "url": "https://endpoints.news/lundbeck-scores-phase-3-win-for-epilepsy-drug-from-longboard/",
+          "score": 7.8,
+          "reasoning": "公司宣布候选药物在多种癫痫适应证的III期研究取得成功，属于明确的高影响后期临床事件。现有摘要未提供具体药物、主要终点、效应量或统计检验，因此结论依据是公司文字声明而非完整疗效数字或统计参数。"
+        }
+      ],
+      "reasoning": "公司宣布候选药物在多种癫痫适应证的III期研究取得成功，属于明确的高影响后期临床事件。现有摘要未提供具体药物、主要终点、效应量或统计检验，因此结论依据是公司文字声明而非完整疗效数字或统计参数。",
+      "verify_todo": [
+        "核实候选药物名称、靶点、试验名称及涉及的癫痫适应证",
+        "核实主要终点、样本量、效应量、p值和置信区间",
+        "核实安全性结果及申报时间表"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 3
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:capivasertib",
+      "lead_id": "6b2a747d354e12d8",
+      "title": "美国FDA批准capivasertib联合治疗去势抵抗性前列腺癌",
+      "score": 7.6,
+      "channel": "global",
+      "member_ids": [
+        "6b2a747d354e12d8"
+      ],
+      "members": [
+        {
+          "title": "美国FDA批准capivasertib联合治疗去势抵抗性前列腺癌",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/yfzczc_346440",
+          "score": 7.6,
+          "reasoning": "监管批准构成临床结果落地，且素材明确援引随机对照试验的显著无进展生存期获益，属于统计结论而非单纯疗效数字。值得报道，但目前主要依据媒体整理稿，需核实FDA原始批准文件及试验统计结果。"
+        }
+      ],
+      "reasoning": "监管批准构成临床结果落地，且素材明确援引随机对照试验的显著无进展生存期获益，属于统计结论而非单纯疗效数字。值得报道，但目前主要依据媒体整理稿，需核实FDA原始批准文件及试验统计结果。",
+      "verify_todo": [
+        "核实FDA批准日期、适应症措辞及伴随诊断要求",
+        "从CAPItello-281原始报告或FDA标签核实rPFS的统计结果和主要终点结论",
+        "核对素材所称批准日期与发布日期之间的不一致"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 4
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:teplizumab",
+      "lead_id": "c4660238a2d1bd6e",
+      "title": "FDA批准Tzield注射剂延缓1型糖尿病儿童胰岛素生产减少",
+      "score": 7.6,
+      "channel": "global",
+      "member_ids": [
+        "c4660238a2d1bd6e"
+      ],
+      "members": [
+        {
+          "title": "FDA批准Tzield注射剂延缓1型糖尿病儿童胰岛素生产减少",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/yfzczc_346435",
+          "score": 7.6,
+          "reasoning": "FDA基于随机、双盲、安慰剂对照试验作出批准决定，素材明确描述β细胞功能下降差异具有统计学意义，因此依据是统计结论。该进展拓展了青少年1型糖尿病的疾病修饰治疗场景，值得核实加速批准的后续确证性要求。"
+        }
+      ],
+      "reasoning": "FDA基于随机、双盲、安慰剂对照试验作出批准决定，素材明确描述β细胞功能下降差异具有统计学意义，因此依据是统计结论。该进展拓展了青少年1型糖尿病的疾病修饰治疗场景，值得核实加速批准的后续确证性要求。",
+      "verify_todo": [
+        "核实FDA批准函及适应症年龄范围",
+        "核实PROTECT试验预设主要终点、效应量、置信区间及缺失数据处理",
+        "确认加速批准所附的上市后确证性试验要求"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 5
+    }
+  ]
+}
