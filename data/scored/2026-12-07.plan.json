@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-07",
+  "count": 5,
+  "plan": [
+    {
+      "type": "readout",
+      "cluster_key": "target:ttfields",
+      "lead_id": "9e12346acffa8d68",
+      "title": "泰煜投资Portfolio| 海莱新创全球首个以总生存期为主要终点的肿瘤电场治疗产品获批上市",
+      "score": 8.0,
+      "channel": "china",
+      "member_ids": [
+        "9e12346acffa8d68"
+      ],
+      "members": [
+        {
+          "title": "泰煜投资Portfolio| 海莱新创全球首个以总生存期为主要终点的肿瘤电场治疗产品获批上市",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/yytrz_402515",
+          "score": 8.0,
+          "reasoning": "以总生存期为主要终点的肿瘤电场产品获批属于高价值监管结果，并具有较强的首创性报道角度，但标题仍缺少关键试验的效应量、p值和安全性信息；发布日期未知。"
+        }
+      ],
+      "reasoning": "以总生存期为主要终点的肿瘤电场产品获批属于高价值监管结果，并具有较强的首创性报道角度，但标题仍缺少关键试验的效应量、p值和安全性信息；发布日期未知。",
+      "verify_todo": [
+        "核实产品完整名称、申办方、批准机构及批准日期",
+        "核实以OS为主要终点的关键试验名称和样本量",
+        "核实OS组间结果、置信区间及安全性数据",
+        "核实“全球首个”对应的产品类别和适用范围",
+        "确认发布日期"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:orelabrutinib",
+      "lead_id": "04ab691ff64bb7ff",
+      "title": "康可期®联合免疫化疗在中国获批用于套细胞淋巴瘤一线治疗，成为国内首个且唯一*获批一线治疗套细胞淋巴瘤的BTK抑制剂联合方案",
+      "score": 7.4,
+      "channel": "china",
+      "member_ids": [
+        "04ab691ff64bb7ff"
+      ],
+      "members": [
+        {
+          "title": "康可期®联合免疫化疗在中国获批用于套细胞淋巴瘤一线治疗，成为国内首个且唯一*获批一线治疗套细胞淋巴瘤的BTK抑制剂联合方案",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_402493",
+          "score": 7.4,
+          "reasoning": "中国监管批准带来新的套细胞淋巴瘤一线治疗方案，属于临床路径中的重要节点，可围绕适用人群和现有治疗空间展开；标题未披露支持批准的试验统计量，发布日期未知。"
+        }
+      ],
+      "reasoning": "中国监管批准带来新的套细胞淋巴瘤一线治疗方案，属于临床路径中的重要节点，可围绕适用人群和现有治疗空间展开；标题未披露支持批准的试验统计量，发布日期未知。",
+      "verify_todo": [
+        "核实获批药物完整通用名、申办方和监管批准日期",
+        "核实获批方案的联合用药、线次及患者纳入标准",
+        "核实支持批准的注册试验名称、样本量、主要终点和p值",
+        "核实“国内首个且唯一”声明的比较范围",
+        "确认发布日期"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 2
+    },
+    {
+      "type": "readout",
+      "cluster_key": null,
+      "lead_id": "f1f1f14238372513",
+      "title": "盘前大涨16%！这款罕见病在研新药三期数据达到终点",
+      "score": 7.2,
+      "channel": "global",
+      "member_ids": [
+        "f1f1f14238372513"
+      ],
+      "members": [
+        {
+          "title": "盘前大涨16%！这款罕见病在研新药三期数据达到终点",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_402034",
+          "score": 7.2,
+          "reasoning": "罕见病III期明确达到终点属于高价值注册性读出，适合展开候选药、适应症及未满足需求分析，但标题未提供p值、置信区间或效应量；发布日期未知。"
+        }
+      ],
+      "reasoning": "罕见病III期明确达到终点属于高价值注册性读出，适合展开候选药、适应症及未满足需求分析，但标题未提供p值、置信区间或效应量；发布日期未知。",
+      "verify_todo": [
+        "核实候选药名称、靶点、申办方和罕见病适应症",
+        "核实试验名称、样本量、主要终点和完整统计结果",
+        "核实监管机构及后续申报计划",
+        "核实安全性结果和停药情况",
+        "确认发布日期"
+      ],
+      "flags": [
+        "met",
+        "positive_data"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 3
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:bixlenvo",
+      "lead_id": "f10a38ff8ff608e7",
+      "title": "世界艾滋病日：全球4100万人感染HIV，吉利德双药单片复方Bixlenvo获批上市，国产创新药加速突围",
+      "score": 6.9,
+      "channel": "global",
+      "member_ids": [
+        "f10a38ff8ff608e7"
+      ],
+      "members": [
+        {
+          "title": "世界艾滋病日：全球4100万人感染HIV，吉利德双药单片复方Bixlenvo获批上市，国产创新药加速突围",
+          "url": "https://www.pharnexcloud.com/zixun/sx_400840",
+          "score": 6.9,
+          "reasoning": "Bixlenvo获得FDA批准且摘要称两项III期研究显示接近99%的病毒学抑制率，属于重要注册性监管结果；批准依据是文字性结论，但具体试验终点和统计检验尚需原始资料核实。"
+        }
+      ],
+      "reasoning": "Bixlenvo获得FDA批准且摘要称两项III期研究显示接近99%的病毒学抑制率，属于重要注册性监管结果；批准依据是文字性结论，但具体试验终点和统计检验尚需原始资料核实。",
+      "verify_todo": [
+        "核实FDA批准日期、完整适应症和处方信息",
+        "核实两项III期试验名称、主要终点、统计阈值及非劣效设计",
+        "确认99%抑制率的随访时点和分析人群"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 4
+    },
+    {
+      "type": "readout",
+      "cluster_key": null,
+      "lead_id": "e6f3728d2e1c2e61",
+      "title": "Lundbeck scores Phase 3 win for epilepsy drug from Longboard",
+      "score": 6.9,
+      "channel": "global",
+      "member_ids": [
+        "e6f3728d2e1c2e61"
+      ],
+      "members": [
+        {
+          "title": "Lundbeck scores Phase 3 win for epilepsy drug from Longboard",
+          "url": "https://endpoints.news/lundbeck-scores-phase-3-win-for-epilepsy-drug-from-longboard/",
+          "score": 6.9,
+          "reasoning": "标题明确报告癫痫适应证III期成功，属于值得关注的注册性阳性结论；目前依据仅为媒体对企业结果的转述，具体药物、主要终点和统计量尚不明确。"
+        }
+      ],
+      "reasoning": "标题明确报告癫痫适应证III期成功，属于值得关注的注册性阳性结论；目前依据仅为媒体对企业结果的转述，具体药物、主要终点和统计量尚不明确。",
+      "verify_todo": [
+        "核实候选药物名称、靶点和作用机制",
+        "获取完整顶线公告及主要终点p值或置信区间",
+        "核实涉及的癫痫适应证、样本量和安全性"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 5
+    }
+  ]
+}
