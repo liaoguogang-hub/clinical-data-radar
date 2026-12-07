@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-08",
+  "count": 5,
+  "plan": [
+    {
+      "type": "readout",
+      "cluster_key": "drug:pxt3003",
+      "lead_id": "8d10866f5b23ba50",
+      "title": "全球首个CMT1A治疗药物PXT3003获批，天士力纳曲芬醇口服液登陆国内市场！",
+      "score": 9.2,
+      "channel": "china",
+      "member_ids": [
+        "8d10866f5b23ba50"
+      ],
+      "members": [
+        {
+          "title": "全球首个CMT1A治疗药物PXT3003获批，天士力纳曲芬醇口服液登陆国内市场！",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_402621",
+          "score": 9.2,
+          "reasoning": "NMPA上市批准构成关键临床结果，且报道给出随机III期主要终点组间差异及P=0.0257，明确属于统计结论；CMT1A疾病修饰治疗稀缺和全球首创属性进一步提高报道价值。"
+        }
+      ],
+      "reasoning": "NMPA上市批准构成关键临床结果，且报道给出随机III期主要终点组间差异及P=0.0257，明确属于统计结论；CMT1A疾病修饰治疗稀缺和全球首创属性进一步提高报道价值。",
+      "verify_todo": [
+        "核实NMPA批准日期、完整适应症和说明书限制",
+        "核实III期试验名称、注册号、随机与盲法设计",
+        "核实ONLS终点计算、敏感性分析结果及是否存在安全性限制"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:9mw2821",
+      "lead_id": "bbe193eaaf4d7723",
+      "title": "迈威生物临床III期，达到主要终点",
+      "score": 6.4,
+      "channel": "china",
+      "member_ids": [
+        "bbe193eaaf4d7723"
+      ],
+      "members": [
+        {
+          "title": "迈威生物临床III期，达到主要终点",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_402940",
+          "score": 6.4,
+          "reasoning": "标题明确声称III期达到主要终点，若核实可形成较强中国原研ADC进展报道；但正文实际展示的是Ib/II期60例的ORR数字，阶段与读出内容明显不一致，ORR数字本身不能证明终点达到。"
+        }
+      ],
+      "reasoning": "标题明确声称III期达到主要终点，若核实可形成较强中国原研ADC进展报道；但正文实际展示的是Ib/II期60例的ORR数字，阶段与读出内容明显不一致，ORR数字本身不能证明终点达到。",
+      "verify_todo": [
+        "核实标题所称III期试验名称、主要终点和统计结论",
+        "核实正文Ib/II期数据是否属于另一项研究",
+        "核实ORR 76.7%的分母、置信区间、随访及安全性数据"
+      ],
+      "flags": [
+        "met",
+        "positive_data"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 2
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:osimertinib",
+      "lead_id": "9d3762e0107ecfe0",
+      "title": "<![CDATA[Osimertinib Plus Chemotherapy Sustains OS Benefit at 5 Years in EGFR-Mutated Advanced NSCLC]]>",
+      "score": 7.3,
+      "channel": "global",
+      "member_ids": [
+        "9d3762e0107ecfe0"
+      ],
+      "members": [
+        {
+          "title": "<![CDATA[Osimertinib Plus Chemotherapy Sustains OS Benefit at 5 Years in EGFR-Mutated Advanced NSCLC]]>",
+          "url": "https://www.onclive.com/view/osimertinib-plus-chemotherapy-sustains-os-benefit-at-5-years-in-egfr-mutated-advanced-nsclc",
+          "score": 7.3,
+          "reasoning": "标题明确表述OS获益在5年时仍持续，属于总生存获益的统计性结论而非单纯替代终点数字；III期长期随访对EGFR突变晚期NSCLC治疗路径具有较高报道价值，但仍需核实原始数据和是否属于预设或探索性分析。"
+        }
+      ],
+      "reasoning": "标题明确表述OS获益在5年时仍持续，属于总生存获益的统计性结论而非单纯替代终点数字；III期长期随访对EGFR突变晚期NSCLC治疗路径具有较高报道价值，但仍需核实原始数据和是否属于预设或探索性分析。",
+      "verify_todo": [
+        "核实原始III期研究名称、5年分析是否预设及样本量",
+        "核实OS曲线、HR、置信区间和交叉治疗影响",
+        "确认数据是否已在会议或全文发表"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 3
+    },
+    {
+      "type": "halt",
+      "cluster_key": "drug:olaparib",
+      "lead_id": "eead5935d23da2c1",
+      "title": "Neuro-Oncology报道西地尼布联合奥拉帕利治疗复发胶质母细胞瘤未优于贝伐珠单抗-基于2期临床试验 | 协和神经肿瘤专栏",
+      "score": 6.8,
+      "channel": "global",
+      "member_ids": [
+        "eead5935d23da2c1"
+      ],
+      "members": [
+        {
+          "title": "Neuro-Oncology报道西地尼布联合奥拉帕利治疗复发胶质母细胞瘤未优于贝伐珠单抗-基于2期临床试验 | 协和神经肿瘤专栏",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_402935",
+          "score": 6.8,
+          "reasoning": "标题明确给出随机II期研究未优于对照治疗的结论，属于主要比较终点未达到而非仅有疗效数字；胶质母细胞瘤未满足需求较高，因此失败本身具有较强行业报道价值。"
+        }
+      ],
+      "reasoning": "标题明确给出随机II期研究未优于对照治疗的结论，属于主要比较终点未达到而非仅有疗效数字；胶质母细胞瘤未满足需求较高，因此失败本身具有较强行业报道价值。",
+      "verify_todo": [
+        "核实试验名称、NCT编号、样本量及主要终点定义",
+        "核实组间效应量、HR、置信区间和预设统计假设",
+        "核实是否为正式会议报告或论文，以及后续开发是否终止"
+      ],
+      "flags": [
+        "failed"
+      ],
+      "endpoint_verdict": "missed",
+      "_idx": 4
+    },
+    {
+      "type": "milestone",
+      "cluster_key": "drug:bezuclastinib",
+      "lead_id": "b7fa8d2313e0258b",
+      "title": "<![CDATA[Dr Wagner on Bezuclastinib’s FDA Approval in Second-Line GIST]]>",
+      "score": 6.1,
+      "channel": "global",
+      "member_ids": [
+        "b7fa8d2313e0258b"
+      ],
+      "members": [
+        {
+          "title": "<![CDATA[Dr Wagner on Bezuclastinib’s FDA Approval in Second-Line GIST]]>",
+          "url": "https://www.targetedonc.com/view/dr-wagner-bezuclastinib-sunitinib-second-line-gist",
+          "score": 6.1,
+          "reasoning": "FDA批准构成注册性临床开发的最终监管节点，对后线GIST这一未满足需求较高的适应症值得报道；条目未提供批准所依据的终点统计值，因此评分主要来自监管结果而非原始疗效数字。"
+        }
+      ],
+      "reasoning": "FDA批准构成注册性临床开发的最终监管节点，对后线GIST这一未满足需求较高的适应症值得报道；条目未提供批准所依据的终点统计值，因此评分主要来自监管结果而非原始疗效数字。",
+      "verify_todo": [
+        "核实FDA批准日期、完整适应症及监管标签",
+        "核实关键注册试验、主要终点、样本量和统计结果",
+        "核实批准是否附带加速批准或额外研究要求"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 5
+    }
+  ]
+}

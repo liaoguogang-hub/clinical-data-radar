@@ -1,0 +1,805 @@
+{
+  "bbe193eaaf4d7723": {
+    "id": "bbe193eaaf4d7723",
+    "title": "迈威生物临床III期，达到主要终点",
+    "score": 6.4,
+    "channel": "china",
+    "verdict": {
+      "textual": {
+        "verdict": "met",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "达到表述:达到主要终点"
+        ]
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "met",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "达到表述:达到主要终点"
+      ],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：达到表述:达到主要终点",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [
+          "迈威生物",
+          "是迈威生物",
+          "生物科技股份"
+        ],
+        "sponsor_en": [
+          "迈威生物",
+          "是迈威生物",
+          "生物科技股份"
+        ]
+      },
+      "note": "注册库无法定位：抽到的检索词只有未映射的中文主体（迈威生物、是迈威生物、生物科技股份）。CT.gov 不收录中文公司名，需要补映射表或改用中国注册库。"
+    }
+  },
+  "eead5935d23da2c1": {
+    "id": "eead5935d23da2c1",
+    "title": "Neuro-Oncology报道西地尼布联合奥拉帕利治疗复发胶质母细胞瘤未优于贝伐珠单抗-基于2期临床试验 | 协和神经肿瘤专栏",
+    "score": 6.8,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [
+          "信达生物制药",
+          "江苏恒瑞医药",
+          "复宏汉霖生物",
+          "技术股份"
+        ],
+        "sponsor_en": [
+          "Innovent",
+          "Hengrui",
+          "复宏汉霖生物",
+          "技术股份"
+        ]
+      },
+      "note": "注册库未找到相关度足够的试验"
+    }
+  },
+  "9d3762e0107ecfe0": {
+    "id": "9d3762e0107ecfe0",
+    "title": "<![CDATA[Osimertinib Plus Chemotherapy Sustains OS Benefit at 5 Years in EGFR-Mutated Advanced NSCLC]]>",
+    "score": 7.3,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "positive_data",
+        "basis": "textual",
+        "confidence": 0.5,
+        "evidence": [
+          "疗效数据表述:Benefit"
+        ],
+        "caveat": "标题只给出疗效数据，未明确表述是否达到主要终点；两者不可混为一谈"
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "positive_data",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "疗效数据表述:Benefit"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：疗效数据积极（未明确是否达到终点）\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：疗效数据表述:Benefit",
+    "registry": {
+      "best": {
+        "nct": "NCT03133546",
+        "title": "Osimertinib and Bevacizumab Versus Osimertinib Alone as Second-line Treatment in Stage IIIb-IVb NSCLC With Confirmed EGFRm and T790M",
+        "official_title": "A Randomised Phase II Trial of Osimertinib and Bevacizumab Versus Osimertinib Alone as Second-line Treatment in Stage IIIb-IVb NSCLC With Confirmed EGFRm and T790M",
+        "acronym": "BOOSTER",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE2",
+        "sponsor": "ETOP IBCSG Partners Foundation",
+        "conditions": [
+          "Non Small Cell Lung Cancer Metastatic"
+        ],
+        "interventions": [
+          "Osimertinib",
+          "Bevacizumab"
+        ],
+        "primary_outcomes": [
+          "Progression Free Survival (PFS)"
+        ],
+        "enrollment": 155,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2017-05-31",
+        "primary_completion": "2021-02-22",
+        "completion": "2024-02-29",
+        "last_update": "2026-08-26",
+        "results_first_post": "2025-01-14",
+        "has_results": true,
+        "countries": [
+          "Ireland",
+          "Netherlands",
+          "Singapore",
+          "South Korea",
+          "Spain",
+          "Switzerland"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT03133546",
+          "title": "Osimertinib and Bevacizumab Versus Osimertinib Alone as Second-line Treatment in Stage IIIb-IVb NSCLC With Confirmed EGFRm and T790M",
+          "official_title": "A Randomised Phase II Trial of Osimertinib and Bevacizumab Versus Osimertinib Alone as Second-line Treatment in Stage IIIb-IVb NSCLC With Confirmed EGFRm and T790M",
+          "acronym": "BOOSTER",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "ETOP IBCSG Partners Foundation",
+          "conditions": [
+            "Non Small Cell Lung Cancer Metastatic"
+          ],
+          "interventions": [
+            "Osimertinib",
+            "Bevacizumab"
+          ],
+          "primary_outcomes": [
+            "Progression Free Survival (PFS)"
+          ],
+          "enrollment": 155,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2017-05-31",
+          "primary_completion": "2021-02-22",
+          "completion": "2024-02-29",
+          "last_update": "2026-08-26",
+          "results_first_post": "2025-01-14",
+          "has_results": true,
+          "countries": [
+            "Ireland",
+            "Netherlands",
+            "Singapore",
+            "South Korea",
+            "Spain",
+            "Switzerland"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT03410043",
+          "title": "Osimertinib, Surgery, and Radiation Therapy in Treating Patients With Stage IIIB or IV Non-small Cell Lung Cancer With EGFR Mutations, NORTHSTAR Study",
+          "official_title": "Randomized Phase II Trial of Osimertinib With or Without Local Consolidation Therapy (LCT) for Patients With EGFR-Mutant Metastatic NSCLC (NORTHSTAR)",
+          "acronym": "",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "M.D. Anderson Cancer Center",
+          "conditions": [
+            "Lung Non-Small Cell Carcinoma",
+            "Recurrent Lung Non-Small Cell Carcinoma",
+            "Stage IIIB Lung Cancer AJCC v8",
+            "Stage IV Lung Cancer AJCC v8",
+            "Stage IVA Lung Cancer AJCC v8",
+            "Stage IVB Lung Cancer AJCC v8"
+          ],
+          "interventions": [
+            "Osimertinib",
+            "Radiation Therapy",
+            "Therapeutic Conventional Surgery"
+          ],
+          "primary_outcomes": [
+            "Progression free survival (PFS)"
+          ],
+          "enrollment": 173,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2018-01-17",
+          "primary_completion": "2027-04-01",
+          "completion": "2027-04-01",
+          "last_update": "2026-09-18",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT03191149",
+          "title": "Testing Osimertinib as a Treatment for Lung Cancers With an EGFR Exon 20 Change",
+          "official_title": "Phase II Study of Osimertinib (AZD9291) in Advanced NSCLC Patients With Exon 20 Insertion Mutations in EGFR",
+          "acronym": "",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "National Cancer Institute (NCI)",
+          "conditions": [
+            "Advanced Lung Non-Small Cell Carcinoma",
+            "Recurrent Lung Non-Small Cell Carcinoma",
+            "Stage IIIB Lung Non-Small Cell Cancer AJCC v7",
+            "Stage IV Lung Non-Small Cell Cancer AJCC v7"
+          ],
+          "interventions": [
+            "Biospecimen Collection",
+            "Computed Tomography with Contrast",
+            "Echocardiography Test",
+            "Magnetic Resonance Imaging",
+            "Multigated Acquisition Scan",
+            "Osimertinib"
+          ],
+          "primary_outcomes": [
+            "Best objective response"
+          ],
+          "enrollment": 46,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2018-04-25",
+          "primary_completion": "2027-06-30",
+          "completion": "2027-06-30",
+          "last_update": "2026-11-30",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "Osimertinib"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  },
+  "8d10866f5b23ba50": {
+    "id": "8d10866f5b23ba50",
+    "title": "全球首个CMT1A治疗药物PXT3003获批，天士力纳曲芬醇口服液登陆国内市场！",
+    "score": 9.2,
+    "channel": "china",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT02579759",
+        "title": "Phase III Trial Assessing the Efficacy and Safety of PXT3003 in CMT1A Patients (PLEO-CMT)",
+        "official_title": "International, Multi-center, Randomized, Double-blind, Placebo-controlled Phase III Study Assessing in Parallel Groups the Efficacy and Safety of 2 Doses of PXT3003 in Patients With Charcot-Marie-Tooth Disease Type 1A Treated 15 Months",
+        "acronym": "PLEO-CMT",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Pharnext S.C.A.",
+        "conditions": [
+          "Charcot-Marie-Tooth Disease Type 1A"
+        ],
+        "interventions": [
+          "PXT3003 dose 1",
+          "PXT3003 dose 2",
+          "placebo"
+        ],
+        "primary_outcomes": [
+          "Overall Neuropathy Limitation Scale (ONLS) Total Score"
+        ],
+        "enrollment": 323,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2015-12",
+        "primary_completion": "2018-03",
+        "completion": "2018-08",
+        "last_update": "2020-02-27",
+        "results_first_post": "2020-02-27",
+        "has_results": true,
+        "countries": [
+          "United States",
+          "Belgium",
+          "Canada",
+          "France",
+          "Germany",
+          "Netherlands",
+          "Spain",
+          "United Kingdom"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT02579759",
+          "title": "Phase III Trial Assessing the Efficacy and Safety of PXT3003 in CMT1A Patients (PLEO-CMT)",
+          "official_title": "International, Multi-center, Randomized, Double-blind, Placebo-controlled Phase III Study Assessing in Parallel Groups the Efficacy and Safety of 2 Doses of PXT3003 in Patients With Charcot-Marie-Tooth Disease Type 1A Treated 15 Months",
+          "acronym": "PLEO-CMT",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Pharnext S.C.A.",
+          "conditions": [
+            "Charcot-Marie-Tooth Disease Type 1A"
+          ],
+          "interventions": [
+            "PXT3003 dose 1",
+            "PXT3003 dose 2",
+            "placebo"
+          ],
+          "primary_outcomes": [
+            "Overall Neuropathy Limitation Scale (ONLS) Total Score"
+          ],
+          "enrollment": 323,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2015-12",
+          "primary_completion": "2018-03",
+          "completion": "2018-08",
+          "last_update": "2020-02-27",
+          "results_first_post": "2020-02-27",
+          "has_results": true,
+          "countries": [
+            "United States",
+            "Belgium",
+            "Canada",
+            "France",
+            "Germany",
+            "Netherlands",
+            "Spain",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT01401257",
+          "title": "Phase II, Randomized, Placebo-controlled Trial in Patients With Charcot-marie-tooth Disease Type 1A",
+          "official_title": "A Phase II, Randomized, Placebo-controlled Trial of the Safety, Efficacy, Pharmacodynamics and Pharmacokinetics of PXT3003 in Patients With Charcot-Marie-Tooth Disease Type 1A.",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Pharnext S.C.A.",
+          "conditions": [
+            "Charcot-Marie-Tooth Disease",
+            "Hereditary Neuropathy With Liability to Pressure Palsies",
+            "Genetic Disorders"
+          ],
+          "interventions": [
+            "PXT3003 Low dose",
+            "PXT3003 Intermediate Dose",
+            "PXT3003 High Dose",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Safety and Tolerability of PXT3003"
+          ],
+          "enrollment": 80,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2010-12",
+          "primary_completion": "2011-10",
+          "completion": "2012-12",
+          "last_update": "2017-11-22",
+          "results_first_post": "2017-02-16",
+          "has_results": true,
+          "countries": [
+            "France"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT05092841",
+          "title": "A Study to Assess the Efficacy and Safety of PXT3003 in Charcot-Marie-Tooth Type 1A",
+          "official_title": "A Multi-Center, Randomized, Double-Blind, Placebo-Controlled Phase III Study to Assess the Efficacy and Safety of PXT3003 in Charcot-Marie-Tooth Type 1A (CMT1A) Treated 15 Months",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Tasly GeneNet Pharmaceuticals Co., Ltd",
+          "conditions": [
+            "Charcot-Marie-Tooth Type 1A"
+          ],
+          "interventions": [
+            "PXT3003",
+            "PXT3003 placebo"
+          ],
+          "primary_outcomes": [
+            "Overall Neuropathy Limitation Scale (ONLS) score"
+          ],
+          "enrollment": 176,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2021-09-28",
+          "primary_completion": "2024-03-18",
+          "completion": "2024-03-18",
+          "last_update": "2025-01-09",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "PXT3003",
+          "rexlemestrocel"
+        ],
+        "sponsor": [
+          "摩熵医药",
+          "天士力医药",
+          "集团股份",
+          "入驻摩熵医药"
+        ],
+        "sponsor_en": [
+          "摩熵医药",
+          "天士力医药",
+          "集团股份",
+          "入驻摩熵医药"
+        ]
+      },
+      "note": ""
+    }
+  },
+  "b7fa8d2313e0258b": {
+    "id": "b7fa8d2313e0258b",
+    "title": "<![CDATA[Dr Wagner on Bezuclastinib’s FDA Approval in Second-Line GIST]]>",
+    "score": 6.1,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT05208047",
+        "title": "(Peak) A Phase 3 Randomized Trial of Bezuclastinib (CGT9486)+Sunitinib vs. Sunitinib in Participants With Gastrointestinal Stromal Tumors",
+        "official_title": "A Phase 3 Randomized, Open-Label, Multicenter Clinical Study of CGT9486+Sunitinib vs. Sunitinib in Subjects With Locally Advanced, Unresectable, or Metastatic Gastrointestinal Stromal Tumors",
+        "acronym": "",
+        "status": "RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Cogent Biosciences, Inc.",
+        "conditions": [
+          "Advanced Gastrointestinal Stromal Tumors",
+          "Metastatic Cancer"
+        ],
+        "interventions": [
+          "Bezuclastinib",
+          "Bezuclastinib",
+          "Sunitinib",
+          "Sunitinib",
+          "Midazolam",
+          "Bezuclastinib",
+          "Sunitinib",
+          "Bezuclastinib",
+          "Sunitinib"
+        ],
+        "primary_outcomes": [
+          "Part 1a - pharmacokinetics - Cmax",
+          "Part 1a - pharmacokinetics - AUC",
+          "Part 1b - pharmacokinetics - Cmax",
+          "Part 1b - pharmacokinetics - AUC",
+          "Part 1b - pharmacokinetics - Tmax",
+          "Part 2 - Progression Free Survival (PFS)",
+          "DDI Substudy - pharmacokinetics - AUC",
+          "DDI Substudy - pharmacokinetics - Cmax"
+        ],
+        "enrollment": 482,
+        "enrollment_type": "ESTIMATED",
+        "start_date": "2022-04-14",
+        "primary_completion": "2025-09-30",
+        "completion": "2030-01",
+        "last_update": "2026-11-19",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "United States",
+          "Argentina",
+          "Australia",
+          "Brazil",
+          "Canada",
+          "Chile",
+          "Czechia",
+          "Denmark",
+          "France",
+          "Germany",
+          "Hong Kong",
+          "Hungary"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT05208047",
+          "title": "(Peak) A Phase 3 Randomized Trial of Bezuclastinib (CGT9486)+Sunitinib vs. Sunitinib in Participants With Gastrointestinal Stromal Tumors",
+          "official_title": "A Phase 3 Randomized, Open-Label, Multicenter Clinical Study of CGT9486+Sunitinib vs. Sunitinib in Subjects With Locally Advanced, Unresectable, or Metastatic Gastrointestinal Stromal Tumors",
+          "acronym": "",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Cogent Biosciences, Inc.",
+          "conditions": [
+            "Advanced Gastrointestinal Stromal Tumors",
+            "Metastatic Cancer"
+          ],
+          "interventions": [
+            "Bezuclastinib",
+            "Bezuclastinib",
+            "Sunitinib",
+            "Sunitinib",
+            "Midazolam",
+            "Bezuclastinib",
+            "Sunitinib",
+            "Bezuclastinib",
+            "Sunitinib"
+          ],
+          "primary_outcomes": [
+            "Part 1a - pharmacokinetics - Cmax",
+            "Part 1a - pharmacokinetics - AUC",
+            "Part 1b - pharmacokinetics - Cmax",
+            "Part 1b - pharmacokinetics - AUC",
+            "Part 1b - pharmacokinetics - Tmax",
+            "Part 2 - Progression Free Survival (PFS)",
+            "DDI Substudy - pharmacokinetics - AUC",
+            "DDI Substudy - pharmacokinetics - Cmax"
+          ],
+          "enrollment": 482,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2022-04-14",
+          "primary_completion": "2025-09-30",
+          "completion": "2030-01",
+          "last_update": "2026-11-19",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Australia",
+            "Brazil",
+            "Canada",
+            "Chile",
+            "Czechia",
+            "Denmark",
+            "France",
+            "Germany",
+            "Hong Kong",
+            "Hungary"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT05186753",
+          "title": "(Summit) A Study to Evaluate the Efficacy and Safety of CGT9486 Versus Placebo in Patients With Indolent or Smoldering Systemic Mastocytosis",
+          "official_title": "A Multi-Part, Randomized, Double-Blind, Placebo-Controlled Phase 2 Clinical Study of The Safety and Efficacy of CGT9486 in Subjects With Nonadvanced Systemic Mastocytosis",
+          "acronym": "",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Cogent Biosciences, Inc.",
+          "conditions": [
+            "SSM",
+            "Mastocytosis, Indolent",
+            "Mastocytosis, Systemic",
+            "Mastocytosis",
+            "ISM",
+            "BMM",
+            "Smoldering Systemic Mastocytosis",
+            "Bone Marrow Mastocytosis"
+          ],
+          "interventions": [
+            "Bezuclastinib Tablets (Formulation A)",
+            "Bezuclastinib Tablets (Formulation B)",
+            "Placebo Tablets"
+          ],
+          "primary_outcomes": [
+            "Part 1: Determine recommended dose of bezuclastinib (CGT9486) in subjects with NonAdvSM",
+            "Part 2: Efficacy of bezuclastinib at the selected dose versus placebo",
+            "Part 3: Safety and tolerability of bezuclastinib as assessed by number of adverse events"
+          ],
+          "enrollment": 237,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2022-06-27",
+          "primary_completion": "2025-05-22",
+          "completion": "2030-01",
+          "last_update": "2026-10-22",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Australia",
+            "Belgium",
+            "Canada",
+            "Czechia",
+            "France",
+            "Germany",
+            "Ireland",
+            "Italy",
+            "Netherlands",
+            "Norway",
+            "Poland"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06208748",
+          "title": "SARC044: A Phase II Trial of Bezuclastinib in Combination With Sunitinib in Patients With GIST",
+          "official_title": "A Phase II Trial of Bezuclastinib in Combination With Sunitinib in Patients With GIST Who Progressed on Sunitinib Monotherapy",
+          "acronym": "",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Sarcoma Alliance for Research through Collaboration",
+          "conditions": [
+            "Gastrointestinal Stromal Tumors",
+            "GIST"
+          ],
+          "interventions": [
+            "Bezuclastinib in combination with sunitinib"
+          ],
+          "primary_outcomes": [
+            "To estimate the median progression free survival (mPFS)"
+          ],
+          "enrollment": 40,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2024-08-01",
+          "primary_completion": "2026-06",
+          "completion": "2027-06",
+          "last_update": "2025-10-31",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "Bezuclastinib"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  }
+}
