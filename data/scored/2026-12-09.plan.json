@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-09",
+  "count": 4,
+  "plan": [
+    {
+      "type": "milestone",
+      "cluster_key": "drug:ibi354",
+      "lead_id": "1cabec38aae4c5fc",
+      "title": "信达生物HER2 ADC药物IBI354拟纳入优先审评，用于铂耐药卵巢癌、输卵管癌或原发性腹膜癌治疗",
+      "score": 6.2,
+      "channel": "china",
+      "member_ids": [
+        "1cabec38aae4c5fc"
+      ],
+      "members": [
+        {
+          "title": "信达生物HER2 ADC药物IBI354拟纳入优先审评，用于铂耐药卵巢癌、输卵管癌或原发性腹膜癌治疗",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_403022",
+          "score": 6.2,
+          "reasoning": "HER2 ADC获得优先审评资格是重要监管进展，且既往Ⅰ期数据提供了早期疗效信号；当前疗效依据是ORR等裸数字和较小样本，并非主要终点统计结论，需核实监管状态及完整数据。"
+        }
+      ],
+      "reasoning": "HER2 ADC获得优先审评资格是重要监管进展，且既往Ⅰ期数据提供了早期疗效信号；当前疗效依据是ORR等裸数字和较小样本，并非主要终点统计结论，需核实监管状态及完整数据。",
+      "verify_todo": [
+        "核实CDE优先审评是否已正式纳入及对应申请状态",
+        "核实Ⅰ期试验编号、剂量队列和可评估患者数",
+        "核实ORR、PFS和OS的统计检验及随访成熟度",
+        "核实HER2表达标准和HER2 ADC在卵巢癌中的同类项目",
+        "核实3级以上不良事件、ILD和停药率"
+      ],
+      "flags": [
+        "positive_data",
+        "small_n"
+      ],
+      "endpoint_verdict": "positive_data",
+      "_idx": 1
+    },
+    {
+      "type": "landscape",
+      "cluster_key": "drug:retatrutide",
+      "lead_id": "243bafa96a10235e",
+      "title": "减重药迎来新王！礼来三靶点减重药正面击败替尔泊肽！平均减重28.9%",
+      "score": 8.3,
+      "channel": "global",
+      "member_ids": [
+        "243bafa96a10235e",
+        "e44885e3f9427861"
+      ],
+      "members": [
+        {
+          "title": "减重药迎来新王！礼来三靶点减重药正面击败替尔泊肽！平均减重28.9%",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_403416",
+          "score": 8.3,
+          "reasoning": "头对头随机Ⅲ期研究被明确描述为达到主要终点和关键次要终点，且提供整体及糖尿病分层减重数字，属于高价值临床读出；当前主要依据是公司顶线信息，仍需核实p值、置信区间和预设统计层级。"
+        },
+        {
+          "title": "首次出现！三期头对头打败替尔泊肽！来自礼来的三重受体激动剂",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_403421",
+          "score": 7.8,
+          "reasoning": "标题声称头对头Ⅲ期研究优于替尔泊肽，属于显著临床竞争格局事件；目前依据为媒体转述的终点结论而非可见的统计量，应与更完整来源交叉验证。"
+        }
+      ],
+      "reasoning": "头对头随机Ⅲ期研究被明确描述为达到主要终点和关键次要终点，且提供整体及糖尿病分层减重数字，属于高价值临床读出；当前主要依据是公司顶线信息，仍需核实p值、置信区间和预设统计层级。",
+      "_idx": 2
+    },
+    {
+      "type": "milestone",
+      "cluster_key": "drug:bezuclastinib",
+      "lead_id": "b7fa8d2313e0258b",
+      "title": "<![CDATA[Dr Wagner on Bezuclastinib’s FDA Approval in Second-Line GIST]]>",
+      "score": 7.1,
+      "channel": "global",
+      "member_ids": [
+        "b7fa8d2313e0258b"
+      ],
+      "members": [
+        {
+          "title": "<![CDATA[Dr Wagner on Bezuclastinib’s FDA Approval in Second-Line GIST]]>",
+          "url": "https://www.targetedonc.com/view/dr-wagner-bezuclastinib-sunitinib-second-line-gist",
+          "score": 7.1,
+          "reasoning": "标题明确披露二线GIST适应证的FDA批准，属于重要的监管性临床结果，值得跟踪其获批依据及与现有治疗的差异。素材未提供关键试验的p值、置信区间或效应量，因此依据的是监管批准措辞而非完整统计读出。"
+        }
+      ],
+      "reasoning": "标题明确披露二线GIST适应证的FDA批准，属于重要的监管性临床结果，值得跟踪其获批依据及与现有治疗的差异。素材未提供关键试验的p值、置信区间或效应量，因此依据的是监管批准措辞而非完整统计读出。",
+      "verify_todo": [
+        "核实批准日期、具体适应症和监管标签",
+        "核实支持批准的关键试验名称、阶段、主要终点及统计结果",
+        "核实与舒尼替尼等现有二线治疗比较时的疗效和安全性数据"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 3
+    },
+    {
+      "type": "readout",
+      "cluster_key": "target:cereblon-modulator",
+      "lead_id": "37d051a0d448462d",
+      "title": "首个CELMoD获FDA加速批准：MRD阴性CR如何改变骨髓瘤新药评价",
+      "score": 7.1,
+      "channel": "global",
+      "member_ids": [
+        "37d051a0d448462d"
+      ],
+      "members": [
+        {
+          "title": "首个CELMoD获FDA加速批准：MRD阴性CR如何改变骨髓瘤新药评价",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_403408",
+          "score": 7.1,
+          "reasoning": "标题明确给出FDA加速批准，属于基于监管审评的结论而非单项疗效数字，且首个CELMoD具有较强的机制首创性。发布日期未知，具体药物、适应证及加速批准所依据的统计结果仍需确认。"
+        }
+      ],
+      "reasoning": "标题明确给出FDA加速批准，属于基于监管审评的结论而非单项疗效数字，且首个CELMoD具有较强的机制首创性。发布日期未知，具体药物、适应证及加速批准所依据的统计结果仍需确认。",
+      "verify_todo": [
+        "核实获批的具体CELMoD药物、适应证和批准日期",
+        "核实支持批准的注册试验名称、阶段和主要终点",
+        "核实MRD阴性CR数据的样本量、随访时间及p值或置信区间",
+        "核实加速批准对应的确证性试验要求"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 4
+    }
+  ]
+}
