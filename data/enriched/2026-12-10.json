@@ -1,0 +1,1316 @@
+{
+  "503e9fa1764ac79d": {
+    "id": "503e9fa1764ac79d",
+    "title": "<![CDATA[Local Consolidation Fails to Extend PFS in Oligometastatic NSCLC]]>",
+    "score": 6.6,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "d01387b4c93ee5d5": {
+    "id": "d01387b4c93ee5d5",
+    "title": "免疫协同 生存进阶 | 特瑞普利单抗联合化疗显著延长临界可切除或局部晚期胰腺癌EFS",
+    "score": 7.2,
+    "channel": "china",
+    "verdict": {
+      "textual": {
+        "verdict": "met",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "达到表述:显著延长"
+        ]
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "met",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "达到表述:显著延长"
+      ],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：达到表述:显著延长",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [
+          "旨在满足医疗",
+          "君实生物"
+        ],
+        "sponsor_en": [
+          "旨在满足医疗",
+          "Junshi"
+        ]
+      },
+      "note": "注册库未找到相关度足够的试验"
+    }
+  },
+  "cc4549c15bd23608": {
+    "id": "cc4549c15bd23608",
+    "title": "迈威生物靶向 Nectin-4 ADC 9MW2821 两项 III 期试验期中分析达到主要终点！",
+    "score": 8.4,
+    "channel": "china",
+    "verdict": {
+      "textual": {
+        "verdict": "met",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "达到表述:达到主要终点"
+        ]
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "met",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "达到表述:达到主要终点"
+      ],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：达到表述:达到主要终点",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "CP301",
+          "CP304",
+          "CP302"
+        ],
+        "sponsor": [
+          "迈威生物",
+          "的创新型生物",
+          "由迈威生物",
+          "关于迈威生物"
+        ],
+        "sponsor_en": [
+          "迈威生物",
+          "的创新型生物",
+          "由迈威生物",
+          "关于迈威生物"
+        ]
+      },
+      "note": "注册库未找到相关度足够的试验"
+    }
+  },
+  "404267742ea07724": {
+    "id": "404267742ea07724",
+    "title": "Giredestrant improves invasive disease-free survival compared with standard endocrine therapy in ER-positive early breast cancer",
+    "score": 7.8,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "halted",
+        "basis": "textual",
+        "confidence": 0.7,
+        "evidence": [
+          "终止表述:discontinuation"
+        ]
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "halted",
+      "basis": "textual",
+      "confidence": 0.7,
+      "evidence": [
+        "终止表述:discontinuation"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：试验已终止/暂停\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.70\n证据：终止表述:discontinuation",
+    "registry": {
+      "best": {
+        "nct": "NCT06380751",
+        "title": "Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant in HR-Positive, HER2-Negative (IHC 0, 1+, 2+/ ISH Non-amplified), BRCA1, BRCA2, or PALB2m Advanced Breast Cancer",
+        "official_title": "A Randomised, Open-Label, Phase III Study of Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With Physician's Choice CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant for the First-Line Treatment of Patients With BRCA1, BRCA2, or PALB2 Mutations and Hormone Receptor Positive, HER2-Negative (IHC 0, 1+, 2+/ ISH Non-amplified) Advanced Breast Cancer (EvoPAR-Breast01)",
+        "acronym": "EvoPAR-BR01",
+        "status": "RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "AstraZeneca",
+        "conditions": [
+          "Advanced Breast Cancer"
+        ],
+        "interventions": [
+          "Saruparib (AZD5305)",
+          "Camizestrant",
+          "Abemaciclib",
+          "Ribociclib",
+          "Palbociclib",
+          "Fulvestrant",
+          "Letrozole",
+          "Anastrozole",
+          "Exemestane"
+        ],
+        "primary_outcomes": [
+          "Progression-Free Survival (Arm 1 vs arm 2)"
+        ],
+        "enrollment": 788,
+        "enrollment_type": "ESTIMATED",
+        "start_date": "2024-08-01",
+        "primary_completion": "2029-12-18",
+        "completion": "2031-12-30",
+        "last_update": "2026-11-30",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "United States",
+          "Argentina",
+          "Australia",
+          "Austria",
+          "Brazil",
+          "Bulgaria",
+          "Canada",
+          "Chile",
+          "China",
+          "Czechia",
+          "France",
+          "Germany"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT06380751",
+          "title": "Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant in HR-Positive, HER2-Negative (IHC 0, 1+, 2+/ ISH Non-amplified), BRCA1, BRCA2, or PALB2m Advanced Breast Cancer",
+          "official_title": "A Randomised, Open-Label, Phase III Study of Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With Physician's Choice CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant for the First-Line Treatment of Patients With BRCA1, BRCA2, or PALB2 Mutations and Hormone Receptor Positive, HER2-Negative (IHC 0, 1+, 2+/ ISH Non-amplified) Advanced Breast Cancer (EvoPAR-Breast01)",
+          "acronym": "EvoPAR-BR01",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "AstraZeneca",
+          "conditions": [
+            "Advanced Breast Cancer"
+          ],
+          "interventions": [
+            "Saruparib (AZD5305)",
+            "Camizestrant",
+            "Abemaciclib",
+            "Ribociclib",
+            "Palbociclib",
+            "Fulvestrant",
+            "Letrozole",
+            "Anastrozole",
+            "Exemestane"
+          ],
+          "primary_outcomes": [
+            "Progression-Free Survival (Arm 1 vs arm 2)"
+          ],
+          "enrollment": 788,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2024-08-01",
+          "primary_completion": "2029-12-18",
+          "completion": "2031-12-30",
+          "last_update": "2026-11-30",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Australia",
+            "Austria",
+            "Brazil",
+            "Bulgaria",
+            "Canada",
+            "Chile",
+            "China",
+            "Czechia",
+            "France",
+            "Germany"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT02791334",
+          "title": "A Study of Anti-PD-L1 Checkpoint Antibody (LY3300054) Alone and in Combination in Participants With Advanced Refractory Solid Tumors",
+          "official_title": "A Phase 1a/1b Study of a Novel Anti-PD-L1 Checkpoint Antibody (LY3300054) Administered Alone or in Combination With Other Agents in Advanced Refractory Solid Tumors (Phase 1a/1b Anti-PD-L1 Combinations in Tumors-PACT)",
+          "acronym": "PACT",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE1",
+          "sponsor": "Eli Lilly and Company",
+          "conditions": [
+            "Solid Tumor",
+            "Microsatellite Instability-High (MSI-H) Solid Tumors",
+            "Cutaneous Melanoma",
+            "Pancreatic Cancer",
+            "Breast Cancer (HR+HER2-)"
+          ],
+          "interventions": [
+            "LY3300054",
+            "Ramucirumab",
+            "Abemaciclib",
+            "Merestinib",
+            "LY3321367"
+          ],
+          "primary_outcomes": [
+            "Number of Participants with LY3300054 Dose Limiting Toxicities (DLTs)"
+          ],
+          "enrollment": 164,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2016-06-29",
+          "primary_completion": "2020-05-22",
+          "completion": "2024-06-27",
+          "last_update": "2024-09-27",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Belgium",
+            "Canada",
+            "France",
+            "South Korea",
+            "Spain",
+            "Taiwan"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT03846583",
+          "title": "Tucatinib + Abemaciclib + Herceptin for HER2+ MBC",
+          "official_title": "Phase Ib Trial of Tucatinib in Combination With Abemaciclib and Trastuzumab for Patients With HER2-Positive Metastatic Breast Cancer",
+          "acronym": "",
+          "status": "WITHDRAWN",
+          "why_stopped": "Study halted prematurely, prior to enrollment of first participant.",
+          "phase": "PHASE1",
+          "sponsor": "Dana-Farber Cancer Institute",
+          "conditions": [
+            "Breast Cancer"
+          ],
+          "interventions": [
+            "Tucatinib",
+            "Abemaciclib",
+            "Trastuzumab",
+            "Aromatase Inhibitor"
+          ],
+          "primary_outcomes": [
+            "The Maximum Tolerated Dose"
+          ],
+          "enrollment": 0,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2020-06-28",
+          "primary_completion": "2020-09-22",
+          "completion": "2020-09-22",
+          "last_update": "2020-10-23",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "abemaciclib",
+          "ribociclib",
+          "Abemaciclib"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  },
+  "805f6a7503855477": {
+    "id": "805f6a7503855477",
+    "title": "<![CDATA[ASCENT-07 Update Shows Numerical OS Trend With Sacituzumab Govitecan in HR+/HER2– Breast Cancer After Endocrine Therapy]]>",
+    "score": 6.6,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT04448886",
+        "title": "Sacituzumab Govitecan +/- Pembrolizumab In HR+ / HER2 - MBC",
+        "official_title": "Saci-IO HR+: Randomized Phase II Study of Sacituzumab Govitecan With or Without Pembrolizumab in Hormone Receptor-positive (HR+) / HER2- Metastatic Breast Cancer (MBC)",
+        "acronym": "",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE2",
+        "sponsor": "Ana C Garrido-Castro, MD",
+        "conditions": [
+          "Invasive Breast Cancer",
+          "Metastatic Breast Cancer",
+          "HR-Positive Breast Cancer",
+          "HER2-negative Breast Cancer"
+        ],
+        "interventions": [
+          "Pembrolizumab",
+          "Sacituzumab Govitecan"
+        ],
+        "primary_outcomes": [
+          "Progression Free Survival"
+        ],
+        "enrollment": 110,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2020-09-23",
+        "primary_completion": "2024-03-09",
+        "completion": "2027-06-01",
+        "last_update": "2026-01-15",
+        "results_first_post": "2025-05-30",
+        "has_results": true,
+        "countries": [
+          "United States"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT04448886",
+          "title": "Sacituzumab Govitecan +/- Pembrolizumab In HR+ / HER2 - MBC",
+          "official_title": "Saci-IO HR+: Randomized Phase II Study of Sacituzumab Govitecan With or Without Pembrolizumab in Hormone Receptor-positive (HR+) / HER2- Metastatic Breast Cancer (MBC)",
+          "acronym": "",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Ana C Garrido-Castro, MD",
+          "conditions": [
+            "Invasive Breast Cancer",
+            "Metastatic Breast Cancer",
+            "HR-Positive Breast Cancer",
+            "HER2-negative Breast Cancer"
+          ],
+          "interventions": [
+            "Pembrolizumab",
+            "Sacituzumab Govitecan"
+          ],
+          "primary_outcomes": [
+            "Progression Free Survival"
+          ],
+          "enrollment": 110,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2020-09-23",
+          "primary_completion": "2024-03-09",
+          "completion": "2027-06-01",
+          "last_update": "2026-01-15",
+          "results_first_post": "2025-05-30",
+          "has_results": true,
+          "countries": [
+            "United States"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT03606967",
+          "title": "Testing the Addition of an Individualized Vaccine to Durvalumab and Tremelimumab and Chemotherapy in Patients With Metastatic Triple Negative Breast Cancer",
+          "official_title": "Randomized Phase 2 Clinical Trial of Nab-Paclitaxel + Durvalumab (MEDI4736) + Tremelimumab + Neoantigen Vaccine vs. Nab-Paclitaxel + Durvalumab (MEDI4736) + Tremelimumab in Patients With Metastatic Triple Negative Breast Cancer",
+          "acronym": "",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "National Cancer Institute (NCI)",
+          "conditions": [
+            "Anatomic Stage IV Breast Cancer AJCC v8",
+            "Invasive Breast Carcinoma",
+            "Metastatic Triple-Negative Breast Carcinoma"
+          ],
+          "interventions": [
+            "Biopsy Procedure",
+            "Biospecimen Collection",
+            "Carboplatin",
+            "Computed Tomography",
+            "Durvalumab",
+            "Gemcitabine Hydrochloride",
+            "Magnetic Resonance Imaging",
+            "Nab-paclitaxel",
+            "Personalized Synthetic Long Peptide Vaccine",
+            "Poly ICLC",
+            "Sacituzumab Govitecan",
+            "Tremelimumab"
+          ],
+          "primary_outcomes": [
+            "Progression-free survival (PFS)"
+          ],
+          "enrollment": 86,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2021-04-13",
+          "primary_completion": "2026-12-30",
+          "completion": "2026-12-30",
+          "last_update": "2026-11-18",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06328387",
+          "title": "HCQ+ADC vs ADC in the Treatment of Advanced Breast Cancer",
+          "official_title": "Open, Controlled, Multicenter Phase I/II Clinical Study of Hydroxychloroquine in Combination With Antibody-drug Conjugate Versus Antibody-drug Conjugate for Advanced Breast Cancer.",
+          "acronym": "",
+          "status": "UNKNOWN",
+          "why_stopped": "",
+          "phase": "PHASE1, PHASE2",
+          "sponsor": "Sun Yat-Sen Memorial Hospital of Sun Yat-Sen University",
+          "conditions": [
+            "Advanced Breast Cancer",
+            "Metastatic Breast Cancer"
+          ],
+          "interventions": [
+            "Hydroxychloroquine",
+            "Sacituzumab Govitecan",
+            "Trastuzumab Deruxtecan"
+          ],
+          "primary_outcomes": [
+            "Dose Limiting Toxicity, DLT",
+            "Adverse event, AE",
+            "Objective Response Rate, ORR"
+          ],
+          "enrollment": 120,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2024-01-29",
+          "primary_completion": "2026-02-01",
+          "completion": "2026-03-01",
+          "last_update": "2024-03-25",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "Sacituzumab"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  },
+  "e5aa392436777bfd": {
+    "id": "e5aa392436777bfd",
+    "title": "三靶点减重药首次头对头胜出：礼来瑞他鲁肽80周减重25.7%，超越替尔泊肽！",
+    "score": 6.4,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "met",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "达到表述:疗效显著"
+        ]
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "met",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "达到表述:疗效显著"
+      ],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：达到表述:疗效显著",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [
+          "NCT06662383"
+        ],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "注册库未找到相关度足够的试验"
+    }
+  },
+  "3a5098ae8c753a69": {
+    "id": "3a5098ae8c753a69",
+    "title": "这款药物关键性临床研究达到终点，计划2027年提交上市许可申请",
+    "score": 6.1,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "met",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "达到表述:达到终点"
+        ]
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "met",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "达到表述:达到终点"
+      ],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：达到表述:达到终点",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "zafinofusp",
+          "DNL126"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "注册库未找到相关度足够的试验"
+    }
+  },
+  "326f9af8ed344754": {
+    "id": "326f9af8ed344754",
+    "title": "礼来公司三靶点减重新药头对头胜替尔泊肽：863例肥胖成人，入组患者减重25.7%",
+    "score": 6.4,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT06859268",
+        "title": "A Study of Retatrutide (LY3437943) in the Maintenance of Weight Reduction in Individuals With Obesity",
+        "official_title": "A Phase 3b, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate Retatrutide Treatment in the Maintenance of Weight Reduction in Individuals With Obesity",
+        "acronym": "TRIUMPH-6",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Eli Lilly and Company",
+        "conditions": [
+          "Obesity"
+        ],
+        "interventions": [
+          "Retatrutide",
+          "Placebo"
+        ],
+        "primary_outcomes": [
+          "Percent Change from Baseline in Body Weight"
+        ],
+        "enrollment": 643,
+        "enrollment_type": "ESTIMATED",
+        "start_date": "2025-03-05",
+        "primary_completion": "2028-04",
+        "completion": "2028-04",
+        "last_update": "2026-03-03",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "United States",
+          "Canada",
+          "United Kingdom"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT06859268",
+          "title": "A Study of Retatrutide (LY3437943) in the Maintenance of Weight Reduction in Individuals With Obesity",
+          "official_title": "A Phase 3b, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate Retatrutide Treatment in the Maintenance of Weight Reduction in Individuals With Obesity",
+          "acronym": "TRIUMPH-6",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Eli Lilly and Company",
+          "conditions": [
+            "Obesity"
+          ],
+          "interventions": [
+            "Retatrutide",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Percent Change from Baseline in Body Weight"
+          ],
+          "enrollment": 643,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2025-03-05",
+          "primary_completion": "2028-04",
+          "completion": "2028-04",
+          "last_update": "2026-03-03",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Canada",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06260722",
+          "title": "Effect of Retatrutide Compared With Semaglutide in Adult Participants With Type 2 Diabetes and Inadequate Glycemic Control With Metformin With or Without SGLT2 Inhibitor (TRANSCEND-T2D-2)",
+          "official_title": "A Phase 3, Randomized, Multicenter, Open-label Study to Investigate the Efficacy and Safety of Retatrutide Once Weekly Compared With Semaglutide Once Weekly in Adult Participants With Type 2 Diabetes and Inadequate Glycemic Control With Metformin With or Without SGLT2 Inhibitor (TRANSCEND-T2D-2)",
+          "acronym": "",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Eli Lilly and Company",
+          "conditions": [
+            "Diabetes Mellitus, Type 2"
+          ],
+          "interventions": [
+            "Retatrutide",
+            "Semaglutide"
+          ],
+          "primary_outcomes": [
+            "Change from Baseline in Hemoglobin A1c (HbA1c) (%)"
+          ],
+          "enrollment": 1250,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2024-02-21",
+          "primary_completion": "2026-08-27",
+          "completion": "2027-02",
+          "last_update": "2026-09-28",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Canada",
+            "Mexico",
+            "Puerto Rico"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07165028",
+          "title": "A Master Protocol of Multiple Agents in Adults With Metabolic Dysfunction-Associated Steatotic Liver Disease (SYNERGY-Outcomes)",
+          "official_title": "A Master Protocol for a Randomized, Controlled, Clinical Trial of Multiple Pharmacologic Agents in Adult Participants With Metabolic Dysfunction-Associated Steatotic Liver Disease Who Are at Increased Risk of Developing Major Adverse Liver Outcomes",
+          "acronym": "",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Eli Lilly and Company",
+          "conditions": [
+            "Metabolic Dysfunction-Associated Steatotic Liver Disease"
+          ],
+          "interventions": [
+            "Tirzepatide",
+            "Retatrutide",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Time to First Occurrence of Any Component of the Composite Endpoint for Major Adverse Liver Outcomes (MALO)"
+          ],
+          "enrollment": 4500,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2025-10-15",
+          "primary_completion": "2030-08",
+          "completion": "2032-08",
+          "last_update": "2026-12-09",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Australia",
+            "Austria",
+            "Belgium",
+            "Brazil",
+            "Bulgaria",
+            "Canada",
+            "China",
+            "Czechia",
+            "France",
+            "Germany"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "retatrutide"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  },
+  "6c8661ed25578232": {
+    "id": "6c8661ed25578232",
+    "title": "甘李药业GZR4注射液拟纳入优先审评：超长效基础胰岛素瞄准2型糖尿病，国产周制剂加速追赶",
+    "score": 6.0,
+    "channel": "china",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT07913061",
+        "title": "A Study Comparing SHR-3167 With Insulin Degludec in Adults With Type 2 Diabetes Currently Treated With Basal Insulin",
+        "official_title": "A Multicenter, Randomized, Open-Label, Parallel-Group, Phase III Clinical Trial to Evaluate the Efficacy and Safety of Once-Weekly SHR-3167 Compared With Once-Daily Insulin Degludec in Adults With Type 2 Diabetes Currently Treated With Basal Insulin, With or Without Non-Insulin Antidiabetic Drugs",
+        "acronym": "",
+        "status": "NOT_YET_RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Jiangsu HengRui Medicine Co., Ltd.",
+        "conditions": [
+          "Diabetes Mellitus, Type 2"
+        ],
+        "interventions": [
+          "SHR-3167",
+          "insulin degludec"
+        ],
+        "primary_outcomes": [
+          "Change in Glycated Hemoglobin A1c (HbA1c) (Non-inferiority)"
+        ],
+        "enrollment": 680,
+        "enrollment_type": "ESTIMATED",
+        "start_date": "2026-11",
+        "primary_completion": "2028-01",
+        "completion": "2028-02",
+        "last_update": "2026-11-03",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "China"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT07913061",
+          "title": "A Study Comparing SHR-3167 With Insulin Degludec in Adults With Type 2 Diabetes Currently Treated With Basal Insulin",
+          "official_title": "A Multicenter, Randomized, Open-Label, Parallel-Group, Phase III Clinical Trial to Evaluate the Efficacy and Safety of Once-Weekly SHR-3167 Compared With Once-Daily Insulin Degludec in Adults With Type 2 Diabetes Currently Treated With Basal Insulin, With or Without Non-Insulin Antidiabetic Drugs",
+          "acronym": "",
+          "status": "NOT_YET_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Jiangsu HengRui Medicine Co., Ltd.",
+          "conditions": [
+            "Diabetes Mellitus, Type 2"
+          ],
+          "interventions": [
+            "SHR-3167",
+            "insulin degludec"
+          ],
+          "primary_outcomes": [
+            "Change in Glycated Hemoglobin A1c (HbA1c) (Non-inferiority)"
+          ],
+          "enrollment": 680,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2026-11",
+          "primary_completion": "2028-01",
+          "completion": "2028-02",
+          "last_update": "2026-11-03",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07920939",
+          "title": "Efficacy and Safety of Once-Weekly SHR-3167 Compared With Once-Daily Insulin Glargine in Adults With Insulin-Naive Type 2 Diabetes",
+          "official_title": "A Phase III, Multicenter, Randomized, Open-Label, Parallel-Controlled Clinical Trial to Evaluate the Efficacy and Safety of Once-Weekly SHR-3167 Compared With Once-Daily Insulin Glargine in Adults With Insulin-Naive Type 2 Diabetes",
+          "acronym": "",
+          "status": "NOT_YET_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Jiangsu HengRui Medicine Co., Ltd.",
+          "conditions": [
+            "Type 2 Diabetes"
+          ],
+          "interventions": [
+            "SHR-3167 Injection",
+            "Insulin glargine (IGlar)"
+          ],
+          "primary_outcomes": [
+            "Change in HbA1c from baseline to week 26 (non-inferiority test)"
+          ],
+          "enrollment": 450,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2026-11",
+          "primary_completion": "2027-10",
+          "completion": "2028-07",
+          "last_update": "2026-11-06",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06688123",
+          "title": "Efficacy and Safety of SHR-3167 and Insulin Glargine in Type 2 Diabetes Subjects",
+          "official_title": "A Randomized, Open-label, Treat-to-target, Parallel-controlled, Phase II Clinical Study to Evaluate the Efficacy and Safety of SHR-3167 and Insulin Glargine in Patients With Type 2 Diabetes Mellitus With Metformin Alone or in Combination With SGLT2 Inhibitors",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Jiangsu HengRui Medicine Co., Ltd.",
+          "conditions": [
+            "Type 2 Diabetes"
+          ],
+          "interventions": [
+            "SHR-3167",
+            "SHR-3167",
+            "Insulin glargine"
+          ],
+          "primary_outcomes": [
+            "Change from baseline to week 20 in HbA1c (HemoglobinA1c)"
+          ],
+          "enrollment": 275,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2025-01-08",
+          "primary_completion": "2026-04-22",
+          "completion": "2026-04-22",
+          "last_update": "2026-06-04",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "SHR-3167",
+          "GZR102",
+          "GZR101"
+        ],
+        "sponsor": [
+          "甘李药业",
+          "据摩熵医药",
+          "和恒瑞医药",
+          "摩熵医药"
+        ],
+        "sponsor_en": [
+          "甘李药业",
+          "据摩熵医药",
+          "Hengrui",
+          "摩熵医药"
+        ]
+      },
+      "note": ""
+    }
+  },
+  "bfb38f84fd5eecfe": {
+    "id": "bfb38f84fd5eecfe",
+    "title": "<![CDATA[Dr Le on SOHO-01 Data Supporting the Frontline Approval of Sevabertinib in HER2 TKD–Mutant Nonsquamous NSCLC]]>",
+    "score": 6.2,
+    "channel": "china",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT06452277",
+        "title": "A Study to Learn More About How Well Sevabertinib Works and How Safe it is Compared With Standard Treatment, in Participants Who Have Advanced Non-small Cell Lung Cancer (NSCLC) With Mutations of the Human Epidermal Growth Factor Receptor 2 (HER2)",
+        "official_title": "A Phase 3 Open-label, Randomized, Active-controlled, Multicenter Trial to Evaluate the Efficacy and Safety of Orally Administered BAY 2927088 Compared With Standard of Care as a First-line Therapy in Patients With Locally Advanced or Metastatic Non-small Cell Lung Cancer (NSCLC) With HER2-activating Mutations",
+        "acronym": "SOHO-02",
+        "status": "RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Bayer",
+        "conditions": [
+          "Advanced Non-small Cell Lung Cancer, HER2 Mutation"
+        ],
+        "interventions": [
+          "Sevabertinib",
+          "Pembrolizumab",
+          "Cisplatin",
+          "Carboplatin",
+          "Pemetrexed"
+        ],
+        "primary_outcomes": [
+          "Progression free survival (PFS) per RECIST 1.1 as assessed by BICR"
+        ],
+        "enrollment": 444,
+        "enrollment_type": "ESTIMATED",
+        "start_date": "2024-08-28",
+        "primary_completion": "2027-10-28",
+        "completion": "2029-06-27",
+        "last_update": "2026-11-30",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "United States",
+          "Argentina",
+          "Australia",
+          "Austria",
+          "Belgium",
+          "Brazil",
+          "Bulgaria",
+          "Canada",
+          "China",
+          "Czechia",
+          "Denmark",
+          "Finland"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT06452277",
+          "title": "A Study to Learn More About How Well Sevabertinib Works and How Safe it is Compared With Standard Treatment, in Participants Who Have Advanced Non-small Cell Lung Cancer (NSCLC) With Mutations of the Human Epidermal Growth Factor Receptor 2 (HER2)",
+          "official_title": "A Phase 3 Open-label, Randomized, Active-controlled, Multicenter Trial to Evaluate the Efficacy and Safety of Orally Administered BAY 2927088 Compared With Standard of Care as a First-line Therapy in Patients With Locally Advanced or Metastatic Non-small Cell Lung Cancer (NSCLC) With HER2-activating Mutations",
+          "acronym": "SOHO-02",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Bayer",
+          "conditions": [
+            "Advanced Non-small Cell Lung Cancer, HER2 Mutation"
+          ],
+          "interventions": [
+            "Sevabertinib",
+            "Pembrolizumab",
+            "Cisplatin",
+            "Carboplatin",
+            "Pemetrexed"
+          ],
+          "primary_outcomes": [
+            "Progression free survival (PFS) per RECIST 1.1 as assessed by BICR"
+          ],
+          "enrollment": 444,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2024-08-28",
+          "primary_completion": "2027-10-28",
+          "completion": "2029-06-27",
+          "last_update": "2026-11-30",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Australia",
+            "Austria",
+            "Belgium",
+            "Brazil",
+            "Bulgaria",
+            "Canada",
+            "China",
+            "Czechia",
+            "Denmark",
+            "Finland"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07880353",
+          "title": "Real-World Outcomes of Sevabertinib in HER2-Mutant Advanced NSCLC: A Bidirectional Cohort Study",
+          "official_title": "Real-World Efficacy and Safety of Sevabertinib as Second-Line or Later-Line Therapy in Patients With HER2-Mutant Advanced Non-Small Cell Lung Cancer: An Observational, Bidirectional Cohort Study",
+          "acronym": "",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "",
+          "sponsor": "Ruijin Hospital",
+          "conditions": [
+            "HER2-mutant Advanced Non-Small Cell Lung Cancer"
+          ],
+          "interventions": [
+            "Sevabertinib"
+          ],
+          "primary_outcomes": [
+            "Real-World Progression-Free Survival (rwPFS)"
+          ],
+          "enrollment": 16,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2026-10-20",
+          "primary_completion": "2028-09-30",
+          "completion": "2028-09-30",
+          "last_update": "2026-11-05",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06761976",
+          "title": "Expanded Access to Provide Sevabertinib (BAY 2927088) for the Treatment of Locally Advanced or Metastatic NSCLC With HER2 Mutation",
+          "official_title": "An Expanded Access Program to Provide Oral Sevabertinib (BAY 2927088) in Adult Participants With Locally Advanced or Metastatic Non-Small Cell Lung Cancer (NSCLC) Harboring an HER2 (Human Epidermal Growth Factor Receptor 2) Activating Mutation",
+          "acronym": "",
+          "status": "AVAILABLE",
+          "why_stopped": "",
+          "phase": "",
+          "sponsor": "Bayer",
+          "conditions": [
+            "Advanced Non-small Cell Lung Cancer",
+            "Cancer"
+          ],
+          "interventions": [
+            "Sevabertinib"
+          ],
+          "primary_outcomes": [],
+          "enrollment": null,
+          "enrollment_type": "",
+          "start_date": "",
+          "primary_completion": "",
+          "completion": "",
+          "last_update": "2026-07-07",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "Sevabertinib"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-10",
+  "count": 6,
+  "plan": [
+    {
+      "type": "readout",
+      "cluster_key": "drug:toripalimab",
+      "lead_id": "d01387b4c93ee5d5",
+      "title": "免疫协同 生存进阶 | 特瑞普利单抗联合化疗显著延长临界可切除或局部晚期胰腺癌EFS",
+      "score": 7.2,
+      "channel": "china",
+      "member_ids": [
+        "d01387b4c93ee5d5"
+      ],
+      "members": [
+        {
+          "title": "免疫协同 生存进阶 | 特瑞普利单抗联合化疗显著延长临界可切除或局部晚期胰腺癌EFS",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_403887",
+          "score": 7.2,
+          "reasoning": "标题明确以“显著延长EFS”表述随机Ⅲ期阳性结果，涉及高未满足需求的胰腺癌人群，值得优先深度报道；现有材料仍是媒体转述，需补齐效应量、置信区间和预设统计假设。"
+        }
+      ],
+      "reasoning": "标题明确以“显著延长EFS”表述随机Ⅲ期阳性结果，涉及高未满足需求的胰腺癌人群，值得优先深度报道；现有材料仍是媒体转述，需补齐效应量、置信区间和预设统计假设。",
+      "verify_todo": [
+        "核实试验名称、NCT编号、样本量和分期",
+        "确认EFS为优效性主要终点及HR、置信区间、p值",
+        "核实OS成熟度、成熟随访期和3级以上不良事件"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:sevabertinib",
+      "lead_id": "bfb38f84fd5eecfe",
+      "title": "<![CDATA[Dr Le on SOHO-01 Data Supporting the Frontline Approval of Sevabertinib in HER2 TKD–Mutant Nonsquamous NSCLC]]>",
+      "score": 6.2,
+      "channel": "china",
+      "member_ids": [
+        "bfb38f84fd5eecfe"
+      ],
+      "members": [
+        {
+          "title": "<![CDATA[Dr Le on SOHO-01 Data Supporting the Frontline Approval of Sevabertinib in HER2 TKD–Mutant Nonsquamous NSCLC]]>",
+          "url": "https://www.onclive.com/view/dr-le-on-soho-01-data-supporting-the-frontline-approval-of-sevabertinib-in-her2-tkd-mutant-nonsquamous-nsclc",
+          "score": 6.2,
+          "reasoning": "SOHO-01一线HER2 TKI数据及其对监管审评的价值值得跟踪，且针对靶向药选择仍有限的突变型肺癌人群；但标题未给出主要终点的统计量或明确表述优效性检验成功，现阶段依据的是疗效与审评关联表述。"
+        }
+      ],
+      "reasoning": "SOHO-01一线HER2 TKI数据及其对监管审评的价值值得跟踪，且针对靶向药选择仍有限的突变型肺癌人群；但标题未给出主要终点的统计量或明确表述优效性检验成功，现阶段依据的是疗效与审评关联表述。",
+      "verify_todo": [
+        "确认SOHO-01的样本量、PFS结果、HR、置信区间和p值",
+        "核实一线适应证的监管申请、审评状态及获批范围",
+        "确认报道中的临床机构与申办方信息"
+      ],
+      "flags": [
+        "positive_data"
+      ],
+      "endpoint_verdict": "positive_data",
+      "_idx": 2
+    },
+    {
+      "type": "milestone",
+      "cluster_key": "drug:gzr4",
+      "lead_id": "6c8661ed25578232",
+      "title": "甘李药业GZR4注射液拟纳入优先审评：超长效基础胰岛素瞄准2型糖尿病，国产周制剂加速追赶",
+      "score": 6.0,
+      "channel": "china",
+      "member_ids": [
+        "6c8661ed25578232"
+      ],
+      "members": [
+        {
+          "title": "甘李药业GZR4注射液拟纳入优先审评：超长效基础胰岛素瞄准2型糖尿病，国产周制剂加速追赶",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_403495",
+          "score": 6.0,
+          "reasoning": "已完成Ⅲ期并进入优先审评，是国产周制剂胰岛素的重要监管与临床节点；文章对疗效仅给出比较性裸数值，未提供统计量，因此尚不能确认主要终点达到。"
+        }
+      ],
+      "reasoning": "已完成Ⅲ期并进入优先审评，是国产周制剂胰岛素的重要监管与临床节点；文章对疗效仅给出比较性裸数值，未提供统计量，因此尚不能确认主要终点达到。",
+      "verify_todo": [
+        "核实Ⅲ期试验设计、样本量、主要和关键次要终点",
+        "补充HbA1c非劣效或优效结论的估计值、置信区间和p值",
+        "确认CDE优先审评公示状态及完整申报资料"
+      ],
+      "flags": [
+        "positive_data"
+      ],
+      "endpoint_verdict": "positive_data",
+      "_idx": 3
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:giredestrant",
+      "lead_id": "404267742ea07724",
+      "title": "Giredestrant improves invasive disease-free survival compared with standard endocrine therapy in ER-positive early breast cancer",
+      "score": 7.8,
+      "channel": "global",
+      "member_ids": [
+        "404267742ea07724"
+      ],
+      "members": [
+        {
+          "title": "Giredestrant improves invasive disease-free survival compared with standard endocrine therapy in ER-positive early breast cancer",
+          "url": "https://www.esmo.org/insights-by-esmo/all-news/giredestrant-improves-invasive-disease-free-survival-compared-with-standard-endocrine-therapy-in-er-positive-early-breast-cancer",
+          "score": 7.8,
+          "reasoning": "材料明确报告预设中期分析中Ⅲ期lidERA试验的优效性iDFS结果达到主要终点，并由NEJM正式发表，兼具高临床决策价值和最高级别数据成熟度。"
+        }
+      ],
+      "reasoning": "材料明确报告预设中期分析中Ⅲ期lidERA试验的优效性iDFS结果达到主要终点，并由NEJM正式发表，兼具高临床决策价值和最高级别数据成熟度。",
+      "verify_todo": [
+        "补充iDFS事件数、HR、置信区间和p值",
+        "核实预设中期分析边界及α消耗方案",
+        "核实成熟OS、停药率和安全性结果"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 4
+    },
+    {
+      "type": "halt",
+      "cluster_key": null,
+      "lead_id": "503e9fa1764ac79d",
+      "title": "<![CDATA[Local Consolidation Fails to Extend PFS in Oligometastatic NSCLC]]>",
+      "score": 6.6,
+      "channel": "global",
+      "member_ids": [
+        "503e9fa1764ac79d"
+      ],
+      "members": [
+        {
+          "title": "<![CDATA[Local Consolidation Fails to Extend PFS in Oligometastatic NSCLC]]>",
+          "url": "https://www.targetedonc.com/view/nrg-lu002-local-consolidative-therapy-oligometastatic-nsclc",
+          "score": 6.6,
+          "reasoning": "标题明确报告局部巩固治疗未能延长PFS，属于有决策价值的随机Ⅲ期失败信号，应给予较高权重；现有材料是媒体措辞，仍需核对主要终点的效应量、置信区间和预设统计假设。"
+        }
+      ],
+      "reasoning": "标题明确报告局部巩固治疗未能延长PFS，属于有决策价值的随机Ⅲ期失败信号，应给予较高权重；现有材料是媒体措辞，仍需核对主要终点的效应量、置信区间和预设统计假设。",
+      "verify_todo": [
+        "确认NRG-LU002的样本量、随机分组和主要终点定义",
+        "核实PFS差异、HR、置信区间及p值",
+        "确认OS、毒性和患者报告结局的次要分析"
+      ],
+      "flags": [
+        "failed"
+      ],
+      "endpoint_verdict": "missed",
+      "_idx": 5
+    },
+    {
+      "type": "halt",
+      "cluster_key": "drug:sacituzumab-govitecan",
+      "lead_id": "805f6a7503855477",
+      "title": "<![CDATA[ASCENT-07 Update Shows Numerical OS Trend With Sacituzumab Govitecan in HR+/HER2– Breast Cancer After Endocrine Therapy]]>",
+      "score": 6.6,
+      "channel": "global",
+      "member_ids": [
+        "805f6a7503855477"
+      ],
+      "members": [
+        {
+          "title": "<![CDATA[ASCENT-07 Update Shows Numerical OS Trend With Sacituzumab Govitecan in HR+/HER2– Breast Cancer After Endocrine Therapy]]>",
+          "url": "https://www.onclive.com/view/ascent-07-update-shows-numerical-os-trend-with-sacituzumab-govitecan-in-hr-her2-breast-cancer-after-endocrine-therapy",
+          "score": 6.6,
+          "reasoning": "更新仅呈现实数OS趋势而未形成明确获益表述，具有Ⅲ期关键终点未获统计学确认的报道价值；不过标题未提供p值或置信区间，失败结论仍需依据预设检验方案核实。"
+        }
+      ],
+      "reasoning": "更新仅呈现实数OS趋势而未形成明确获益表述，具有Ⅲ期关键终点未获统计学确认的报道价值；不过标题未提供p值或置信区间，失败结论仍需依据预设检验方案核实。",
+      "verify_todo": [
+        "确认OS是否为预设主要终点",
+        "核实OS的HR、置信区间、p值及统计层级",
+        "确认PFS、后续治疗和安全性结果"
+      ],
+      "flags": [
+        "failed"
+      ],
+      "endpoint_verdict": "missed",
+      "_idx": 6
+    }
+  ]
+}
