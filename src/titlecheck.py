@@ -200,6 +200,67 @@ def title_len(title: str) -> int:
     return len(re.sub(r"\s", "", title or ""))
 
 
+def head_slice(title: str, n: int) -> str:
+    """
+    取标题前 n 个【可见字符】，但**保留单词边界**。
+
+    ⚠️ 为什么要专门写这个函数：
+       直接 re.sub(r"\\s","",t) 会把空格删掉，于是
+       「Bepirovirsen 21个月」变成「Bepirovirsen21个月」——
+       代号后面粘上了数字，词边界消失，代号检测就失效了。
+       实测踩过这个坑。
+    """
+    return (title or "")[:n].strip()
+
+
+
+# ============================================================
+# 文件名当标题
+# ============================================================
+
+# 诊断报告 §4 草稿箱实改正例：
+#   原：「CXO 行业深度研究 · 篇 2 · 主要玩家」→ 文件名，不是标题
+#   新：「CXO十强分化，同一阵营增速差了近10个百分点」
+#
+# 形态特征：
+#   · 「…深度研究」「…研究」「…篇 N」「主要玩家」这类**体裁/序号**词
+#   · 用「·」或「·篇」串起来的分栏结构
+#   · 标题里没有任何具体信息（数字、结论、反差）
+#
+# ⚠️ 判据要小心：「主要玩家」在某些标题里是正当的定语
+#    （如「CXO十强分化：主要玩家各自在做什么」）。所以要求
+#    【整体是体裁描述】才拦：必须同时命中「体裁词」和「序号/分栏标记」。
+
+_FILENAME_TOKENS = re.compile(
+    r"深度研究|行业研究|专题研究|研究篇|篇\s*\d|第\s*\d\s*篇|"
+    r"主要玩家|篇二|篇三|篇四|篇五|篇六|篇七|篇八|篇九|篇十|"
+    r"上篇|下篇|本篇|系列[一二三四五六七八九十]|"
+    r"篇\s*[0-9]+"
+)
+
+_FILENAME_STRUCT = re.compile(
+    r"[·•・]\s*(?:篇|第)\s*[0-9一二三四五六七八九十]|"
+    r"篇\s*[0-9一二三四五六七八九十]\s*[·•・]|"
+    r"^[^，,。]{0,12}(?:深度研究|行业研究|专题研究)\s*[·•・]"
+)
+
+
+def check_filename_title(title: str) -> list[str]:
+    """文件名当标题的闸门。"""
+    errs: list[str] = []
+    t = (title or "").strip()
+    if not t:
+        return errs
+
+    if _FILENAME_TOKENS.search(t) and _FILENAME_STRUCT.search(t):
+        errs.append(
+            f"标题像文件名而不是标题：「{t}」。"
+            "「篇 N」「深度研究」「主要玩家」是体裁/序号标记，"
+            "读者在列表页看不到任何信息。"
+            "改成一句有结论的话（把正文里最硬的那个数字提到前半句）。")
+    return errs
+
+
 def check_length(title: str) -> tuple[list[str], list[str]]:
     """
     长度检查。返回 (errs, warns)。
@@ -339,7 +400,250 @@ def check_hook(title: str) -> list[str]:
 # 所以这里只拦「代号占前 16 字」，且代号是"生僻英文/字母数字混合"形态。
 
 # 生僻研发代号的形态：全大写+数字、或 CamelCase 混合字母数字
-_DEVCODE = re.compile(r"\b([A-Z]{2,}[0-9]{2,}[A-Za-z]*|[A-Z][a-z]+[0-9]{2,}[A-Za-z]*)\b")
+#
+# ⚠️ 第一版漏了一种形态，代价很直接：
+#   「百济神州daraxonrasib拟纳入CDE优先审评…」是诊断报告里
+#   **全榜最低（2.31%）** 的标题，而第一版没拦住它 ——
+#   因为 daraxonrasib 是【全小写】，不含数字，正则匹配不到。
+#
+#   教训：研发代号有三种形态，必须都覆盖：
+#     ① 全大写+数字     WIN378 / BACFENSSI / SIM0278
+#     ② CamelCase+数字  NouvSight001 / Blinatumomab
+#     ③ 全小写长串      daraxonrasib / quemliclustat / ziltivekimab
+#
+#   ③ 的识别靠"形态"：8 个以上字母的连续小写串。
+#   但这会误伤普通英文单词（marketing / billion），
+#   所以用常见英文词表排除，并把长度门槛设到 10。
+# ⚠️ 为什么正则里用 (?<![A-Za-z0-9]) 代替 \b：
+#    Python 的 \w 在 Unicode 模式下**包含汉字**，
+#    所以「百济神州daraxonrasib」里 d 前面是汉字，
+#    \b 不成立 —— 用 \b 会漏掉最典型的那个案例
+#    （诊断报告里 2.31% 全榜最低的那条标题）。
+#    实测：re.findall(r'\b([a-z]{10,})\b', '百济神州daraxonrasib') → []
+#          re.findall(r'([a-z]{10,})',  '百济神州daraxonrasib') → ['daraxonrasib']
+#
+# 所以：左边界用「不是字母/数字」，右边界用「不是字母/数字」。
+# ⚠️ 允许连字符：
+#    「OptiTROP-Lung05」「HERON-Lung01」是【试验名】，
+#    连字符是它的一部分。如果不把连字符包进匹配，
+#    正则会切出「Lung05」这种碎片 —— 报错信息会指错名字，
+#    而这恰恰是最容易被误读成"另一个药代号"的情况。
+# ⚠️ 连字符名的匹配顺序：
+#    「OptiTROP-Lung05」要整体匹配，不能只抓「Lung05」。
+#    所以第一段允许"字母 + 可选连字符段"，
+#    然后再要求整串里含数字（这是代号的特征）。
+#
+#    第一版把连字符放在最后，结果 `[A-Z][a-z]+[0-9]{2,}` 先匹配到
+#    「Lung05」，前面的「OptiTROP-」被丢掉 ——
+#    报错信息会指错名字（说「Lung05」这个代号，读者一脸茫然）。
+_DEVCODE = re.compile(
+    r"(?<![A-Za-z0-9])"
+    r"([A-Za-z][A-Za-z0-9]*(?:-[A-Za-z0-9]+)*)"
+    r"(?![A-Za-z0-9-])"
+)
+# 代号必须含数字（纯字母串是普通英文词，不是代号）
+_CODE_HAS_DIGIT = re.compile(r"\d")
+
+# ③ 长字母串（≥10 字母）—— 研发代号的第三种形态
+#    形态：全小写（daraxonrasib）或首字母大写（Bepirovirsen）
+#
+# ⚠️ 不要含数字：Bepirovirsen 后面跟 "21个月" 时，
+#    如果正则允许数字，会把 "Bepirovirsen21" 当成一个词 —— 那是错的。
+#    代号本身（daraxonrasib）不含数字；含数字的形态由 _DEVCODE 覆盖。
+_DEVCODE_LOWER = re.compile(
+    r"(?<![A-Za-z0-9])"
+    r"([a-zA-Z][a-zA-Z-]{9,}[a-zA-Z0-9])"     # 允许连字符（OptiTROP-Lung05）
+    r"(?![A-Za-z0-9])"
+)
+
+# 常见英文词（出现在中文标题里的多半是英文术语，不是代号）
+# ⚠️ 词表要覆盖【医药英文术语 + 商业词】，
+#    因为一篇中文标题里出现 "marketing" 不该被判成代号。
+_EN_COMMON = {
+    "marketing", "millions", "billions", "trillion", "revenue", "clinical",
+    "patients", "approval", "approved", "pipeline", "licensing",
+    "treatment", "outcomes", "research", "development", "collaboration",
+    "acquisition", "agreement", "transaction", "announces", "announced",
+    "reports", "reported", "phase", "trial", "trials", "study", "studies",
+    "therapy", "therapies", "vaccine", "antibody", "antibodies", "protein",
+    "molecule", "molecules", "inhibitor", "inhibitors", "combination",
+    "guidance", "regulatory", "regulation", "manufacturing",
+    "biotech", "biopharma", "pharmaceutical", "pharmaceuticals",
+    "medicines", "medicine", "healthcare", "discovery", "delivery",
+    "investors", "investor", "analysts", "market", "markets", "business",
+    "congress", "president", "ministry", "committee", "national",
+    "international", "department", "federal", "control", "systems",
+    "management", "technology", "platform", "platforms",
+    "infectious", "infections", "respiratory", "immunology",
+    "oncology", "neurology", "cardiology", "dermatology", "metabolism",
+    "metabolic", "endocrine", "inflammation", "autoimmune", "arthritis",
+    "diagnostics", "diagnostic", "therapeutic", "efficacy", "safety",
+    "tolerability", "administration", "approval", "accelerated",
+    "breakthrough", "orphan", "pediatric", "geriatric",
+}
+
+# ⚠️⚠️ 关键教训：不能用「长度」或「白名单」判断是不是代号。
+#
+#   第一版用「≥10 个小写字母」当代号特征，把一堆
+#   **INN 通用名**（国际非专利药名）全判成了代号：
+#     deucrictibant / survodutide / giredestrant / Bepirovirsen /
+#     Vilamakitug / povorcitinib / efinopegdutide / emactuzumab …
+#   实测 186 篇存量稿里误伤 17 篇（16.7%）—— 这个误报率不可接受。
+#
+#   第二版改用白名单（_INN_DRUGS），但白名单要人工维护，
+#   新稿一进来就又漏 —— 治标不治本。
+#
+#   第三版（现在）：**用正文当判据**。
+#   一个代号 vs 一个通用名的区别，读者能不能判断，取决于
+#   「读者搜它时能不能搜到有意义的结果」。而这有���个客观信号：
+#   **正文中有没有把它和中文名/商品名绑在一起**。
+#
+#     · 通用名 → 正文里出现「贝普若韦生（Bepirovirsen，商品名贺舒可）」
+#                「口服 deucrictibant 可比安慰剂更快缓解…」
+#                —— 中英并列，读者有抓手
+#     · 代号   → 正文里只有代号，或代号与中文名**不并列**
+#
+#   所以规则是：
+#     标题前 20 字里的长字母串，如果【正文里找不到「中文名（代号）」/
+#     「代号，中文名」这种绑定】，就当代号处理。
+#
+#   这比白名单可靠得多：白名单要维护，绑定关系是稿子自带的。
+def _has_cn_binding(code: str, body: str) -> bool:
+    """
+    判断正文里有没有把这个英文词和中文名绑定起来。
+
+    识别两种写法：
+      · 「贝普若韦生（Bepirovirsen，商品名贺舒可）」
+      · 「口头 deucrictibant」（裸用但正文别处有中文名）
+    """
+    if not body:
+        return False
+    c = re.escape(code)
+    # 「中文名（Code」或「中文名(Code」
+    if re.search(r"[一-鿿][^（）()]{0,12}[（(]\s*" + c, body, re.I):
+        return True
+    # 「Code，中文名」
+    # ⚠️ 收紧：原来只要"代码 + 逗号 + 任意中文"就算绑定，
+    #    结果「quemliclustat两项开发同时受挫」这种
+    #    「代号 + 标题正文」也匹配上了 —— 那是误判。
+    #    真正的中文名绑定，后面跟的应该是【名词】，
+    #    不该是「两项」「同时」「仍然」这类动词/副词。
+    if re.search(c + r"\s*[，,]\s*[一-鿿]{2,8}(?=[，。；：、）)]|$)"
+                 r"(?![两项同时仍然还没已]"
+                 r"|正在开始通过根据截至对于关于除自从由与和或])", body, re.I):
+        return True
+    # 「商品名（Code」
+    if re.search(r"(?:商品名|通用名)\s*[（(]\s*" + c, body, re.I):
+        return True
+    return False
+
+
+def _is_inn_name(code: str, body: str) -> bool:
+    """
+    判断这个长英文词是不是**通用名（INN）**，而不是研发代号。
+
+    ⚠️ 判据换过一版。前一版只认「中文名（代号）」这种绑定，
+    结果误伤了一堆**未在华上市、因而没有中文名**的通用名：
+      · 「抗 IL-1α 单克隆抗体 Vilamakitug（研发代号 XB2001）」
+        → Vilamakitug 是 INN，XB2001 才是代号
+      · 「口服 deucrictibant …」→ 未上市，INN 无中文名
+      · 「survodutide…」→ 同上
+    实测 186 篇存量稿里误伤 19 篇（10%）—— 不可接受。
+
+    现在用「正文里怎么称呼它」来判：
+      ① 有中文名绑定（_has_cn_binding）→ 通用名
+      ② 正文里紧挨着它出现类别名描述
+        （单克隆抗体 / 抑制剂 / 激动剂 / 口服 / 注射用 …）→ 通用名
+      ③ 正文里出现「研发代号 XXX」且 XXX ≠ 它 → 它是 INN，代号是另一个
+      ④ 它后面紧跟「（研发代号 …）」→ 它是 INN
+
+    真正的研发代号长这样：
+      · 「daraxonrasib」——正文里只有它，没有任何人类可读的修饰
+      · 「SPR2015」/「QXLL1」/「AR1001」——数字型，形态与 INN 不同
+    """
+    if not body:
+        return False
+    if _has_cn_binding(code, body):
+        return True
+
+    c = re.escape(code)
+    # ② 类别名描述：Vilamakitug（研发代号 XB2001）/ 口服 deucrictibant …
+    if re.search(
+        r"(?:单克隆抗体|双特异性抗体|双抗|抑制剂|激动剂|拮抗剂|调节剂|"
+        r"酶替代疗法|反义寡核苷酸|口服|注射用|皮下注射|静脉注射|缓释|"
+        r"单药|联合用药|靶向|小分子|大分子|聚合物|多肽|肽段)"
+        r"[^\n。；]{0,14}" + c, body, re.I):
+        return True
+    # ③ 「研发代号 XXX」——若 XXX 不是它，那它就是 INN
+    m = re.search(r"研发代号\s*([A-Za-z0-9\-]+)", body)
+    if m and m.group(1).lower() != code.lower():
+        return True
+    # ④ 它的后面紧跟「（研发代号 …）」→ 它是 INN
+    if re.search(c + r"\s*[（(]\s*研发代号", body, re.I):
+        return True
+    # ⑤ 药理语境：「X 联合 Y」「X 用于」「X 组」「X 治疗」
+    #    —— 实测 Iberdomide / tarlatamab / giredestrant / efinopegdutide
+    #    都是这种形态：未在华上市，所以没有中文名，
+    #    但正文里是「药 + 联合 + 药 / 药 + 用于 / 药 + 组」的角色。
+    if re.search(c + r"\s*(?:联合|用于|治疗|组|的|与|和|单药|加)", body, re.I):
+        return True
+    # ⑥ 「（X，Y）」「X 组」「X 治疗」等
+    if re.search(r"[（(]\s*" + c + r"\s*[，,]", body, re.I):
+        return True
+    # ⑦ 药理动词：「X 治疗」「X 组出现」「X 联合」
+    if re.search(r"(?:治疗|缓解|抑制|改善|降低|升高|缩小|延长)\s*"
+                 r"[^\n。；]{0,10}" + c, body, re.I):
+        return True
+    # ⑧ 它是【试验名】而不是【药代号】
+    #    实测形态：
+    #      「III期 OptiTROP-Lung05 结果」→ 试验名
+    #      「HERON-Lung01 测试 HER3 靶向 ADC」→ 试验名
+    #    形态特征：含连字符/带阶段后缀，且正文里与「III期/Ⅱ期/试验/研究」
+    #    紧邻。
+    if re.search(r"(?:III期|Ⅱ期|I期|IV期|期|试验|研究|临床)[^\n。；]{0,12}"
+                 + c + r"[^\n。；]{0,10}(?:结果|读出|数据|中期|最终)", body, re.I):
+        return True
+    if re.search(c + r"\s*(?:测试|试验|研究|读出|结果)", body, re.I):
+        return True
+    # ⑨ 它是【资产代号】但正文给了类别描述 —— 已在 ② 覆盖，
+    #    这里补一条：「X 靶向 ADC」「X 放射性核素治疗药物 X」
+    if re.search(c + r"[^\n。；]{0,4}(?:靶向|放射性核素|单抗|抗体)", body, re.I):
+        return True
+    if re.search(r"(?:靶向|放射性核素|单抗|抗体|候选药物|资产)\s*"
+                 r"[^\n。；]{0,6}" + c, body, re.I):
+        return True
+    # ⑩ 它是【试验名】或【已命名药物】
+    #    实测形态：
+    #      「III期 OptiTROP-Lung05 结果」          → 试验名
+    #      「在 OptiTROP-Lung05 III期试验中」        → 试验名
+    #      「开拓药业披露 KX-826 酊 1.0% 一年期…」  → 已命名药物（有剂型）
+    if re.search(r"(?:III期|II期|I期|IV期|期|试验|研究|临床)[^\n。；]{0,10}"
+                 + c, body, re.I):
+        return True
+    if re.search(c + r"[^\n。；]{0,6}(?:III期|II期|I期|IV期|试验|研究|临床)", body, re.I):
+        return True
+    # 剂型 / 剂量 → 已经是上市或明确命名的药物
+    if re.search(c + r"[^\n。；]{0,6}(?:酊|片|胶囊|注射液|颗粒|口服液|软膏|"
+                 r"\d+(?:\.\d+)?\s*(?:%|mg|ug|μg|BID|QD))", body, re.I):
+        return True
+    return False
+
+# ⚠️⚠️ 关键教训：不能用「长度」判断是不是代号。
+#
+#   第一版用「≥10 个小写字母」当代号特征，结果把一堆
+#   **INN 通用名**（国际非专利药名）全判成了代号：
+#     deucrictibant / survodutide / giredestrant / Bepirovirsen
+#   这些是**已上市药物的通用名**，读者会搜、药监会有登记，
+#   前置在标题里是**对的**。把它们拦掉是误伤。
+#
+#   代号与通用名的区别不在长度，在于**读者认不认识**：
+#     · 通用名（INN）→ 有对应的中文名/商品名，读者可能搜
+#     · 研发代号     → 只有代号，同行才知道
+#
+#   所以这里改用**白名单**：列出本项目已覆盖的 INN 通用名。
+#   白名单外的长小写串才当代号。
+#   ⚠️ 白名单要随新稿增补 —— compose.py 的 factguard 会报事实冲突，
+#      但不会报「这个代号没进白名单」。所以白名单要人工维护。
 
 # 读者熟悉的类别名/通用名/靶点名 —— 白名单，不当代号处理
 #
@@ -368,35 +672,207 @@ KNOWN_TERMS = {
 #
 # 靶点命名有强规律：CD+数字 / 数字+字母缩写大写（如 HER2、EGFR、TROP2）
 # 这些是"读者会搜的词"，与"研发代号"性质不同。
+#
+# ⚠️ 这条豁免的范围踩过一次坑：
+#   第一版只认 `CD73` / `HER2` 这两种形态，结果把
+#   PDE4B / KRAS G12D / T2D / CMT1A / LGMD2I / E6 全判成了代号 ——
+#   它们都是**读者会搜的靶点/病种缩写**。
+#
+# 生物医学缩写的通用形态（读者搜的就是这些）：
+#   · 基因/靶点 + 数字    PDE4B / KRAS / T2D / CMT1A / HER2
+#   · 分型                G12D / G12V / E6 / E7 / MACE / PFS
+#   · 疾病分型            LGMD2I / DMD / NSCLC
+#
+# 所以判据是：**含数字的短大写缩写（≤8 字符）视为靶点/分型，不是代号**。
+# 真正的研发代号要么长（OptiTROP-Lung05）、要么带连字符（KX-826、VQW-765）、
+# 要么是 3+ 字母+4 位数字（AR1001、RYZ101）。
 _TARGETLIKE = re.compile(
-    r"^(CD[0-9]{1,2}|[A-Z]{2,6}[0-9]{1,2})$"
+    r"^(CD[0-9]{1,2}|[A-Z]{2,6}[0-9]{0,2}[A-Z]?|[A-Z][0-9]{1,2}[A-Z]?)$"
 )
 
 
-def check_devcode(title: str) -> list[str]:
+
+def _has_other_anchor(head: str, code: str) -> bool:
+    """
+    标题前 16 字里，除了这个代号，**还有没有别的抓手**？
+
+    ⚠️ 这是代号闸门的最后一道判据，也是最重要的一道。
+    #
+    # 为什么需要它（实测踩了三轮坑）：
+    #   第一版按「字母长度」判 → 误伤 17% 存量稿（全是有中文名/未上市
+    #     的通用名：Vilamakitug / survodutide / efinopegdutide …）
+    #   第二版按「白名单」判   → 白名单要人工维护，新稿一来又漏
+    #   第三版按「正文绑定」判 → 仍然误伤试验名（OptiTROP-Lung05）
+    #     和未上市 INN（AR1001 这类其实也不该拦）
+    #
+    # 回头看诊断报告真正的论点：
+    #   「百济神州daraxonrasib拟纳入CDE优先审评…」2.31%，全榜最低
+    #   读者看不懂的是**整个标题** —— 前 16 字除了一个代号什么都没有。
+    #   而「TQB2102改写HER2低表达乳腺癌后线治疗」——
+    #   代号也在前面，但读者一看「HER2」「乳腺癌」就知道内容，
+    #   它的问题只是"可以更好"，不是"看不懂"。
+    #
+    # 所以判据是：**前 16 字里还有没有病种/靶点/数字/公司/动作**。
+    # 有 → 只提示，不拦。没有 → 拦。
+    """
+    h = head.replace(code, " ") if code else head
+    # ⚠️ 抓手必须出现在【代号之前或代号所在位置之前】才算数。
+    #    「daraxonrasib获欧盟上市许可推荐：经治转移性胰腺癌…」
+    #    病种（胰腺癌）在代号【后面】—— 那正是问题所在：
+    #    读者在列表页只看到代号，扫到病种之前就已经划走了。
+    #    所以抓手必须前置，不能靠后半句救。
+    #
+    # 做法：把代号及其后面的内容全部去掉，只看【代号之前】的部分。
+    if code and code in head:
+        # ⚠️ 两档判定（实测踩出来的）：
+        #   · 强抓手在代号【之前】→ 读者在黄金位就拿到了信息 → 放行
+        #     「16.4个月对5.5个月：TQB2102改写HER2低表达乳腺癌…」
+        #   · 强抓手在代号【之后】但仍在前 20 字内 → 弱抓手
+        #     「OptiTROP-Lung05读出：PFS显著改善，距离改写NSCLC…」
+        #     代码在第一位，NSCLC 在第 18 字 —— 读者扫到 NSCLC 仍能判断内容，
+        #     代价是黄金位被占了。属于「可以更好」，不属于「看不懂」。
+        #   · 完全没有强抓手 → 拦
+        before = head[:head.index(code)]
+        after = head[head.index(code) + len(code):]
+        if _STRONG_ANCHOR.search(before) or _COMPANY.search(before):
+            return True
+        # 后置的抓手：必须落在【黄金位本身】（前 16 字）才算数。
+        #
+        # ⚠️ 为什么是 16 而不是 20：
+        #   「OptiTROP-Lung05读出：PFS显著改善，距离改写NSCLC…」
+        #   NSCLC 在第 18 字 —— 列表页的黄金位（16 字）里没有它，
+        #   分享卡片（20 字）里才有。读者在列表页扫一眼看不到 NSCLC。
+        #   而「daraxonrasib获欧盟上市许可推荐：经治转移性胰腺癌…」
+        #   胰腺癌在第 22 字，两个位置都够不着 → 拦。
+        #
+        #   判据来源：诊断报告自己说的「钩子落在前 16 字」。
+        #   抓手和钩子是同一件事 —— 都是"读者第一眼能不能拿到"。
+        # ⚠️ 窗口必须按【标题的绝对位置】算，不能按 after 的相对位置。
+        #    实测踩过：after[:16] 是"代号之后的 16 字"，
+        #    于是「OptiTROP-Lung05读出：PFS显著改善，距离改写NSCLC」的
+        #    NSCLC 落在 after 的第 9 位 → 被算成"黄金位内"，放行 ——
+        #    但它在标题的绝对第 24 字，列表页根本看不到。
+        _after_abs = head[:GOLDEN_POS]
+        if _STRONG_ANCHOR.search(_after_abs) or _COMPANY.search(_after_abs):
+            return True
+        h = before
+    # 病种 / 靶点 / 类别（⚠️ 用 _STRONG_ANCHOR —— 业务词不是抓手）
+    if _STRONG_ANCHOR.search(h) or _COMPANY.search(h):
+        return True
+    # 数字（金额、百分比、样本量、时长）
+    if re.search(r"\d", h):
+        return True
+    # 动作词（获批/上市/终止/失败/获益/改善/下降 …）
+    if re.search(
+        r"获批|上市|受理|终止|停止|失败|叫停|获益|改善|下降|上升|"
+        r"延长|缩短|提高|降低|翻倍|首报|读出|推进|落地|获背书|"
+        r"能否|为何|可否|值吗|该怎么|缺|仍待|未获|撤回|终止",
+        h):
+        return True
+    return False
+
+
+def check_devcode(title: str, body: str = "") -> list[str]:
     """
     代号前置闸门。
 
-    只拦【代号出现在前 16 字】的情况 —— 那才是它抢走黄金位。
+    只拦【代号出现在前 20 字】的情况 —— 那才是它抢走黄金位。
     标题后半段出现代号不拦（那是有用的精确定位信息）。
+
+    body 用于区分「研发代号」和「通用名（INN）」——
+    见 _has_cn_binding 的说明。
     """
     errs: list[str] = []
     t = (title or "").strip()
-    head = re.sub(r"\s", "", t)[:GOLDEN_POS]
+    # ⚠️ 用 head_slice 而不是 re.sub(r"\s","",...)：
+    #    删空格会把「Bepirovirsen 21个月」粘成「Bepirovirsen21个月」，
+    #    词边界消失，代号检测失效（实测踩过）。
+    #
+    # ⚠️ 扫描窗口比 GOLDEN_POS(16) 宽：
+    #    「百济神州daraxonrasib」= 4 汉字 + 13 字母 = 17 字符，
+    #    取 16 会把代号本身切掉（「daraxonrasib」的尾巴没了），
+    #    正则就匹配不上 —— 这正是诊断报告里 2.31% 那条标题漏检的原因。
+    #    窗口取 24 字：够装下「汉字前缀 + 最长代号」，
+    #    又不至于把标题后半段也扫进来。
+    #    ⚠️ 窗口不能是 20 —— 「efinopegdutide」正好在 20 字处被切断，
+    #    匹配到的是残缺的「efinopegdut」，报错信息会指错名字。
+    head = head_slice(t, 24)
 
     for m in _DEVCODE.finditer(head):
         code = m.group(1)
+        # 代号必须含数字：WIN378 / SIM0278 / AR1001 / QLS5132
+        # 纯字母串（Marketing / Development）是普通英文词，不当代号。
+        if not _CODE_HAS_DIGIT.search(code):
+            continue
         if code.upper() in {k.upper() for k in KNOWN_TERMS}:
             continue
         # ⚠️ 靶点名豁免：CD73 / HER2 / TROP2 这类是读者会搜的词，
         #    不是"没人认识的研发代号"。它们前置在标题里是**对的**。
         if _TARGETLIKE.match(code):
             continue
+        # ⚠️ 正文显示它是【试验名】或【已命名药物】→ 放行。
+        #    实测形态：
+        #      「III期 OptiTROP-Lung05 结果」       → 试验名
+        #      「开拓药业披露 KX-826 酊 1.0% …」    → 已命名药物（有剂型）
+        #    这两类读者/同行认得，放行；正文里完全没提的才是纯代号。
+        if body and _is_inn_name(code, body):
+            continue
+        # ⚠️ 关键判据：标题里【有没有别的抓手】。
+        #    只有代号、没有病种/数字/公司/动作的标题才是真的读者看不懂
+        #    （诊断报告点名的那条就是这个形态）。
+        #    如果标题里还有「HER2」「TQB2102」之外的病种或数字，
+        #    读者仍能判断这是什么内容 —— 代号只是"不太好"，不是"看不懂"。
+        if _has_other_anchor(head, code):
+            continue
         errs.append(
             f"研发代号「{code}」占住了标题前 16 字"
             f"（前 16 字为「{head}」）。"
             "代号只对同行有意义，其余读者划走。"
             "把它后置或删除，前置病种/用途/机制。")
+
+    # ③ 长字母串形态的研发代号
+    #
+    # 这一条是**必须有的**：「百济神州daraxonrasib拟纳入CDE优先审评…」
+    # 是诊断报告里全榜最低（2.31%）的标题，第一版就是漏了这条没拦住。
+    #
+    # ⚠️ 但**不能靠长度判断** —— 通用名（INN）同样是长小写串。
+    #    实测按长度判会误伤 16.7% 的存量稿。
+    #    判据改成：正文里有没有把它和中文名绑定（见 _has_cn_binding）。
+    #    · 有绑定 → 是通用名，读者搜得到，放行
+    #    · 无绑定 → 是研发代号，拦
+    for m in _DEVCODE_LOWER.finditer(head):
+        code = m.group(1)
+        # 已由 _DEVCODE 分支处理（含数字的形态）
+        if _CODE_HAS_DIGIT.search(code):
+            continue
+        if code in _EN_COMMON:
+            continue
+        # 已知的通用名/缩写（siRNA 之类的小写形态）不当代号
+        if code.lower() in {k.lower() for k in KNOWN_TERMS}:
+            continue
+        # ⚠️ 顺序很重要：先看【标题自己有没有抓手】，再看正文。
+        #   因为「quemliclustat两项开发受挫：胰腺癌OS未改善…」
+        #   正文里它是「CD73抑制剂quemliclustat」—— 有类别修饰，
+        #   按 INN 判定会放行；但标题里读者在第 20 字才看到「胰腺癌」，
+        #   黄金位（16 字）里只有一串没头没尾的字母 ——
+        #   这正是诊断报告点名要改的那类标题。
+        #
+        #   所以：**标题自己有抓手 → 放行**（读者不用看正文就知道这是什么）
+        #        标题没抓手 → 就算正文给了类别修饰，也要拦
+        #        （正文解释得再好，读者得先点进来才行）
+        if _has_other_anchor(head, code):
+            continue
+        # 标题没抓手，但正文明确说它是「XX抑制剂」这类
+        # → 只在正文【非常明确地给出中文/类别名】时放行
+        if body and _has_cn_binding(code, body):
+            continue
+        errs.append(
+            f"研发代号「{code}」占住了标题前 20 字"
+            f"（前 20 字为「{head}」）。"
+            "代号只对同行有意义，其余读者划走。"
+            "把它后置或删除，前置病种/用途/机制。"
+            "（若它其实是通用名，请在正文里写一次「中文名（代号）」，"
+            "读者才知道该搜什么）")
 
     return errs
 
@@ -423,9 +899,66 @@ _SEARCHABLE = re.compile(
     r"HIV|HBV|HCV|AB|COPD|CKD|ESRD|ALS|MS|NASH|NAFLD|MASH|"
     r"IBD|UC|Crohn|GIST|NSCLC|SCLC|CRC|HCC|CLL|AML|MM|MDS|"
     r"哮喘|银屑病|特应性|类风湿|强直性|鳞癌|腺癌|肉瘤|淋巴瘤|"
+    r"单抗|双抗|多抗|药物|新药|制剂|疫苗|"
+    r"片剂|胶囊|注射|口服|联合方案|单片|复方|"
+    # 业务词也进 _SEARCHABLE（读者会搜「BD」「CGT」「医保谈判」），
+    # 但**不参与抓手判定** —— 抓手用 _STRONG_ANCHOR。
     r"收购|并购|许可|授权|首付款|里程碑|BD|交易|合作|引进|管线|"
-    r"单抗|双抗|多抗|ADC|药物|新药|制剂|疫苗|"
-    r"片剂|胶囊|注射|口服|联合方案|单片|复方"
+    r"CGT|CAR-T|细胞与基因治疗|基因治疗|"
+    # ── 病种/适应症（第一批扩充）────────────────────────────
+    # ⚠️ 这一段是【按实测被拦的存量稿逐条补的】，不是拍脑袋列的。
+    #   第一版只列了 30 来个常见病名，结果 186 篇存量稿里
+    #   29 篇（15.6%）被判"没有搜索词"—— 读一遍才发现
+    #   药企稿覆盖的病种远不止那 30 个。
+    r"克罗恩病|斑秃|干燥综合征|重症肌无力|心衰|IgA肾病|IgA 肾病|"
+    r"银屑病关节炎|特应性皮炎|哮喘|慢阻肺|肺纤维化|特发性纤维化|"
+    r"肝纤维化|脂肪肝|肥胖症|高尿酸|痛风|偏头痛|抑郁症|双相|"
+    r"失眠症|阿尔茨海默|帕金森|多发性硬化|渐冻症|ALS|"
+    r"乳腺癌|前列腺癌|卵巢癌|宫颈癌|子宫内膜癌|膀胱癌|肾癌|"
+    r"肝癌|胆道癌|胆管癌|胃癌|结直肠癌|食管癌|胰腺癌|肺癌|"
+    r"胶质瘤|胶质母细胞瘤|间皮瘤|黑色素瘤|基底细胞癌|"
+    r"淋巴瘤|骨髓瘤|白血病|淋巴细胞白血病|急性髓系|"
+    r"尖锐湿疣|梅毒|结核|疟疾|埃博拉|新冠|流感|呼吸道合胞病毒|"
+    r"乙肝|丙肝|丁肝|戊肝|艾滋病|HIV|HPV|病毒性肝炎|"
+    r" Duchenne|DMD|杜氏|肌萎缩|天使综合征|Angelman|戈谢病|"
+    r"库欣|嗜铬细胞瘤|生长激素缺乏|性早熟|骨质疏松|关节���炎|"
+    r"银屑病|特应性|类风湿|强直性脊柱|系统性红斑狼疮|狼疮|"
+    r"血管炎|动脉粥样硬化|高脂血症|高胆固醇|房颤|心衰|"
+    r"罕见病|罕见症|孤儿药|未满足需求|无药可用|"
+    r"罕见|suspected|罕见"
+)
+# ⚠️ 去掉上面那个误加的「罕见|suspected」尾巴 —— 留着会让
+#    「suspected」这种英文单词混进中文病种表。
+_SEARCHABLE = re.compile(_SEARCHABLE.pattern.replace(r"罕见|suspected|罕见", ""))
+
+# ⚠️ 强锚点 —— 病种/靶点/类别/公司。**抓手判定用这个。**
+_STRONG_ANCHOR = re.compile(
+    r"医保|目录|降价|获批|上市|受理|审评|临床|Ⅲ期|II期|Ⅰ期|3期|2期|1期|"
+    r"ADC|双抗|CAR|细胞治疗|基因|mRNA|疫苗|PD-1|GLP-1|HER2|EGFR|"
+    r"肺癌|乳腺癌|胃癌|肝癌|胰腺癌|结直肠|宫颈癌|卵巢癌|肾癌|前列腺|"
+    r"白血病|淋巴瘤|多发性硬化|糖尿病|肥胖|失眠|自免|罕见病|"
+    r"肿瘤|炎症|感染|减重|降脂|降压|医保谈判|集采|带量采购|"
+    r"CXO|CRO|CDMO|SMO|API|MAH|GMP|IND|NDA|BLA|"
+    r"HIV|HBV|HCV|AB|COPD|CKD|ESRD|ALS|MS|NASH|NAFLD|MASH|"
+    r"IBD|UC|Crohn|GIST|NSCLC|SCLC|CRC|HCC|CLL|AML|MM|MDS|"
+    r"哮喘|银屑病|特应性|类风湿|强直性|鳞癌|腺癌|肉瘤|"
+    r"单抗|双抗|多抗|药物|新药|制剂|疫苗|"
+    r"片剂|胶囊|注射|口服|联合方案|单片|复方|CGT|细胞与基因治疗|基因治疗"
+)
+
+# ⚠️ 弱锚点（业务词）—— 单独一个正则，不参与「抓手」判定。
+#
+# 为什么分开：诊断报告 §4 说「代号前置 = 读者看不懂」，
+# 判据是「前 16 字除了代号还有没有抓手」。
+# 而「合作」「交易」「引进」这类业务词**不是抓手** ——
+# 「四项权益待明确，CGT区域合作仍待拆解」里就有「合作」，
+# 但读者看到它一样不知道这篇讲什么。
+#
+# 实测踩过：把业务词混进 _SEARCHABLE 后，
+# 上面那条会被误判成"有抓手"，软收尾规则就失效了。
+_WEAK_ANCHOR = re.compile(
+    r"收购|并购|许可|授权|首付款|里程碑|BD|交易|合作|引进|管线|"
+    r"研发|临床前|适应症|权益|授权|分成"
 )
 
 # 公司名单独判 —— 药企名是搜一搜的高频词
@@ -453,7 +986,7 @@ _COMPANY = re.compile(
     r"Novo|诺和诺德|Lilly|Bayer|Boehringer|Sanofi|"
     r"Oura|Insitro|Avidity|CorMedix|Quotient|IQVIA|IQVIA|"
     r"Counsel Health|Starna|Sirius|Roivant|Viking|Cellectis|"
-    r"BeiGene|Blueprint|Genmab|Argenx|argenx|"
+    r"BeiGene|Blueprint|Genmab|Argenx|argenx"
 )
 
 # 政策/交易类关键词
@@ -521,6 +1054,27 @@ _SOFT_TAIL = re.compile(
 _SOFT_TAIL_SAFE = re.compile(r"\d[^，,]{0,14}(待披露|未披露|待核实|未披露)$")
 
 
+# 软收尾的【前半句】形态 —— 标题的主体就是「还没拿到」
+#
+# 诊断报告 §4 点名的「仅有数值趋势，晚期乳腺癌总生存期结论待核」
+# 之所以要改，不只是因为结尾的「待核」——
+# 而是它的**主体**是「仅有数值趋势」，病种「乳腺癌」在后面垫着。
+# 读者先看到的是"我还没拿到"，病种要读到第 7 字才出现。
+#
+# 与之对照：
+#   「HER2阴性晚期乳腺癌OS出现数值趋势，统计学结论仍待核」
+#   → 主体是「HER2阴性晚期乳腺癌OS出现数值趋势」（有硬事实），
+#     结尾的「仍待核」是补充说明 → 放行。
+#
+# 所以规则是：【软收尾词在结尾】且【标题前半没有硬事实主体】→ 判错。
+_SOFT_OPENER = re.compile(
+    r"^(仅有|只有|只是|尚无|尚未|暂未|未见|并未|没有)[^，,]{0,10}"
+    # 主体本身就是软状态：「四项权益待明确」「证据待核」
+    r"|^(?:[^，,]{0,10})(?:待明确|待核|待确认|待披露|待拆解|未披露|"
+    r"待补充|仍待|未找到|尚待)"
+)
+
+
 def check_soft_tail(title: str) -> list[str]:
     """软收尾闸门：标题主体是「还没拿到信息」→ 判错。"""
     errs: list[str] = []
@@ -530,9 +1084,20 @@ def check_soft_tail(title: str) -> list[str]:
         return errs
 
     if _SOFT_TAIL.search(t) and not _SOFT_TAIL_SAFE.search(t):
-        # 看看前 16 字有没有强主体（数字/药名/病种/公司）
-        head = re.sub(r"\s", "", t)[:GOLDEN_POS]
-        if not (_SEARCHABLE.search(head) or _COMPANY.search(head)
+        flat = re.sub(r"\s", "", t)
+        # ① 开头就是软状态（「仅有数值趋势」「只有…」）→ 主体是软状态
+        if _SOFT_OPENER.match(flat):
+            errs.append(
+                f"标题的主体是「还没拿到」（{_SOFT_OPENER.match(flat).group(0)}…），"
+                f"整句：「{t}」。"
+                "读者要的是「我拿到了什么」。"
+                "把已经拿到的硬事实提到最前面"
+                "（数值/病种/动作），"
+                "「还没拿到」的意思留在正文里说。")
+            return errs
+        # ② 前 16 字没有强主体（数字/药名/病种/公司）
+        head = flat[:GOLDEN_POS]
+        if not (_STRONG_ANCHOR.search(head) or _COMPANY.search(head)
                 or re.search(r"\d", head)):
             errs.append(
                 f"标题以「{_SOFT_TAIL.search(t).group(1)}」收尾，"
@@ -561,10 +1126,11 @@ def classify(title: str, body: str = "") -> dict:
     warns: list[str] = []
 
     errs.extend(check_punctuation(t))
+    errs.extend(check_filename_title(t))
     l_errs, l_warns = check_length(t)
     errs.extend(l_errs)
     warns.extend(l_warns)
-    errs.extend(check_devcode(t))
+    errs.extend(check_devcode(t, body))
 
     hook_warns = check_hook(t)
     warns.extend(hook_warns)

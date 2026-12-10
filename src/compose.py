@@ -871,7 +871,11 @@ def validate_content(doc: dict, text: str, style_cfg: dict,
     # 为措辞偏好烧掉整篇重写，代价远大于收益（见上面 AI 味词那条教训）。
     try:
         import titlecheck as _tc
-        _tres = _tc.classify(doc.get("title", ""), body)
+        # ⚠️ 传【全文】而不是 content_text：
+        #    代号/通用名的判据是「正文里怎么称呼它」，
+        #    而中文名绑定常出现在 HOOK 里 —— content_text 不含 HOOK。
+        _full = content_text(doc) + " " + (doc.get("hook") or "") + " " + (doc.get("sub") or "")
+        _tres = _tc.classify(doc.get("title", ""), _full)
         errs.extend(_tres["errs"])
         for _w in _tres["warns"]:
             print(f"      [提示] 标题：{_w}")
