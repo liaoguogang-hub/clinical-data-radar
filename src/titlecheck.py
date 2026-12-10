@@ -620,7 +620,8 @@ def _is_inn_name(code: str, body: str) -> bool:
     if re.search(r"(?:III期|II期|I期|IV期|期|试验|研究|临床)[^\n。；]{0,10}"
                  + c, body, re.I):
         return True
-    if re.search(c + r"[^\n。；]{0,6}(?:III期|II期|I期|IV期|试验|研究|临床)", body, re.I):
+    if re.search(c + r"[^\n。；]{0,8}(?:III期|II期|I期|IV期|试验|研究|临床|"
+                 r"报告|通讯|Correspondence)", body, re.I):
         return True
     # 剂型 / 剂量 → 已经是上市或明确命名的药物
     if re.search(c + r"[^\n。；]{0,6}(?:酊|片|胶囊|注射液|颗粒|口服液|软膏|"
@@ -692,6 +693,20 @@ _TARGETLIKE = re.compile(
 
 
 
+# ⚠️ 动作锚点 —— 黄金位里的动作词，说明读者知道"这是什么事"
+#
+# 与 _STRONG_ANCHOR 的分工：
+#   _STRONG_ANCHOR = 病种/靶点/类别（读者搜什么）
+#   _ACTION_ANCHOR  = 动作（发生了什么）
+# 两者都出现在黄金位（前 16 字）时，代号前置就不算问题。
+_ACTION_ANCHOR = re.compile(
+    r"获批|批准|上市|受理|审评|终止|停止|失败|叫停|获益|改善|下降|上升|"
+    r"延长|缩短|提高|降低|翻倍|首报|读出|推进|落地|获背书|"
+    r"能否|为何|可否|值吗|该怎么|仍待|未获|撤回|联合|让|使|把|"
+    r"全球|中国|美国|欧盟|首个|首款|首家|首次|唯一"
+)
+
+
 def _has_other_anchor(head: str, code: str) -> bool:
     """
     标题前 16 字里，除了这个代号，**还有没有别的抓手**？
@@ -734,7 +749,15 @@ def _has_other_anchor(head: str, code: str) -> bool:
         #   · 完全没有强抓手 → 拦
         before = head[:head.index(code)]
         after = head[head.index(code) + len(code):]
-        if _STRONG_ANCHOR.search(before) or _COMPANY.search(before):
+        # ⚠️ 抓手必须是【病种/靶点/药物类别】，**公司名不算**。
+        #   「百济神州daraxonrasib拟纳入CDE优先审评…」是诊断报告里
+        #   **全榜最低（2.31%）** 的标题 —— 它前面就是「百济神州」，
+        #   但公司名救不了它：读者不会搜「百济神州 daraxonrasib」，
+        #   读者搜的是「胰腺癌」「RAS 抑制剂」。
+        #
+        #   所以这一位只认强锚点（病种/靶点/类别/阶段），
+        #   公司名单独出现时不够。
+        if _STRONG_ANCHOR.search(before):
             return True
         # 后置的抓手：必须落在【黄金位本身】（前 16 字）才算数。
         #
@@ -752,12 +775,44 @@ def _has_other_anchor(head: str, code: str) -> bool:
         #    于是「OptiTROP-Lung05读出：PFS显著改善，距离改写NSCLC」的
         #    NSCLC 落在 after 的第 9 位 → 被算成"黄金位内"，放行 ——
         #    但它在标题的绝对第 24 字，列表页根本看不到。
+        # ⚠️ 黄金位（前 16 字）里只要有【强锚点】或【动作词】就放行。
+        #
+        #   · 强锚点 = 病种/靶点/类别（直肠癌、ESR1乳腺癌、TGCT…）
+        #   · 动作词 = 批准/获批/联合/终止/读出…
+        #     「FDA批准Dostarlimab：dMMR局部晚期直肠癌…」
+        #     「giredestrant联合everolimus获FDA批准：ESR1突变乳腺癌…」
+        #     「Emactuzumab让不可手术TGCT肿瘤缩小…」
+        #     → 读者在黄金位就看到「批准」「联合」「让…缩小」，
+        #       知道这是什么事，代号只是药品名不是"无头代号"。
+        #
+        #   ⚠️ 但**公司名不算**：「百济神州daraxonrasib…」
+        #     黄金位里只有公司名 + 代号，读者还是不知道是什么 ——
+        #     公司名不救它（读者搜的是病和药，不是"某某的某个代号"）。
+        # ⚠️ 黄金位（前 16 字）里只要有【强锚点】或【数字】就放行。
+        #
+        #   · 强锚点 = 病种/靶点/类别（直肠癌、ESR1乳腺癌、TGCT…）
+        #   · 数字   = 金额/百分比/样本量/时长
+        #
+        #   ⚠️ **动作词不算**（批准/获批/上市/联合…）：
+        #     实测踩过 —— 「daraxonrasib获欧盟上市许可推荐：经治转移性胰腺癌…」
+        #     和「FDA批准Dostarlimab：dMMR局部晚期直肠癌…」
+        #     黄金位里都有动作词，但前者是报告点名的低效标题（2.31%），
+        #     后者是正常的。区别不在动作，在【有没有病种/靶点】。
+        #     动作词在两边都出现，区分不了。
+        #
+        #   ⚠️ **公司名也不算**：「百济神州daraxonrasib…」
+        #     黄金位里只有公司名 + 代号，读者还是不知道是什么 ——
+        #     读者搜的是病和药，不是"某某的某个代号"。
         _after_abs = head[:GOLDEN_POS]
-        if _STRONG_ANCHOR.search(_after_abs) or _COMPANY.search(_after_abs):
+        if _STRONG_ANCHOR.search(_after_abs):
+            return True
+        # 数字也是锚点：「Bepirovirsen 21个月持续应答背后：91%数据读出」
+        #   黄金位里有「21个月」—— 读者知道这是多长时间的数据。
+        if re.search(r"\d", _after_abs):
             return True
         h = before
-    # 病种 / 靶点 / 类别（⚠️ 用 _STRONG_ANCHOR —— 业务词不是抓手）
-    if _STRONG_ANCHOR.search(h) or _COMPANY.search(h):
+    # 病种 / 靶点 / 类别（⚠️ 只用 _STRONG_ANCHOR —— 业务词和公司名都不是抓手）
+    if _STRONG_ANCHOR.search(h):
         return True
     # 数字（金额、百分比、样本量、时长）
     if re.search(r"\d", h):
@@ -943,7 +998,11 @@ _STRONG_ANCHOR = re.compile(
     r"IBD|UC|Crohn|GIST|NSCLC|SCLC|CRC|HCC|CLL|AML|MM|MDS|"
     r"哮喘|银屑病|特应性|类风湿|强直性|鳞癌|腺癌|肉瘤|"
     r"单抗|双抗|多抗|药物|新药|制剂|疫苗|"
-    r"片剂|胶囊|注射|口服|联合方案|单片|复方|CGT|细胞与基因治疗|基因治疗"
+    r"片剂|胶囊|注射|口服|联合方案|单片|复方|CGT|细胞与基因治疗|基因治疗|"
+    # 靶点通名（带上下文才算数，见 _STRONG_ANCHOR）
+    r"RAS|EGFR|HER2|ALK|ROS1|RET|MET|BCL2|BCL6|BTK|JAK|BCL|"
+    r"PI3K|AKT|mTOR|CDK|HDAC|PTPN11|SHP2|"
+    r"CD73|CD47|TROP2|CLDN18|HER3|BCMA|PD1|PDL1|CTLA4|LAG3|TIGIT"
 )
 
 # ⚠️ 弱锚点（业务词）—— 单独一个正则，不参与「抓手」判定。
