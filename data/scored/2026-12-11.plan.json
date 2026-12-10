@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-11",
+  "count": 5,
+  "plan": [
+    {
+      "type": "milestone",
+      "cluster_key": "drug:gzr4",
+      "lead_id": "6c8661ed25578232",
+      "title": "甘李药业GZR4注射液拟纳入优先审评：超长效基础胰岛素瞄准2型糖尿病，国产周制剂加速追赶",
+      "score": 6.4,
+      "channel": "china",
+      "member_ids": [
+        "6c8661ed25578232"
+      ],
+      "members": [
+        {
+          "title": "甘李药业GZR4注射液拟纳入优先审评：超长效基础胰岛素瞄准2型糖尿病，国产周制剂加速追赶",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_403495",
+          "score": 6.4,
+          "reasoning": "周制剂基础胰岛素的III期比较结果及优先审评节点同时具备临床和监管价值；现有摘要给出HbA1c比较结论但未提供p值或置信区间，故依据的是疗效数字和文字结论，而非独立核实的统计结论。"
+        }
+      ],
+      "reasoning": "周制剂基础胰岛素的III期比较结果及优先审评节点同时具备临床和监管价值；现有摘要给出HbA1c比较结论但未提供p值或置信区间，故依据的是疗效数字和文字结论，而非独立核实的统计结论。",
+      "verify_todo": [
+        "核实III期试验注册号、样本量和主要终点",
+        "核实各项头对头比较的统计结果及非劣效界值",
+        "确认优先审评状态及后续上市申报进度"
+      ],
+      "flags": [
+        "positive_data",
+        "surrogate"
+      ],
+      "endpoint_verdict": "positive_data",
+      "_idx": 1
+    },
+    {
+      "type": "milestone",
+      "cluster_key": "drug:ibi354",
+      "lead_id": "1cabec38aae4c5fc",
+      "title": "信达生物HER2 ADC药物IBI354拟纳入优先审评，用于铂耐药卵巢癌、输卵管癌或原发性腹膜癌治疗",
+      "score": 6.2,
+      "channel": "china",
+      "member_ids": [
+        "1cabec38aae4c5fc"
+      ],
+      "members": [
+        {
+          "title": "信达生物HER2 ADC药物IBI354拟纳入优先审评，用于铂耐药卵巢癌、输卵管癌或原发性腹膜癌治疗",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_403022",
+          "score": 6.2,
+          "reasoning": "优先审评资格叠加既往I期卵巢癌队列的缓解率、疾病控制率和生存数据，构成较完整的临床开发节点；但所给ORR与PFS主要是早期疗效数字，未提供统计学终点检验或完整随访成熟度。"
+        }
+      ],
+      "reasoning": "优先审评资格叠加既往I期卵巢癌队列的缓解率、疾病控制率和生存数据，构成较完整的临床开发节点；但所给ORR与PFS主要是早期疗效数字，未提供统计学终点检验或完整随访成熟度。",
+      "verify_todo": [
+        "核实优先审评对应的申报类别和受理状态",
+        "核实I期试验注册号、总入组量及分析集",
+        "补充各疗效指标的置信区间和成熟随访结果",
+        "核实卵巢癌领域ADC竞争格局及首创性表述"
+      ],
+      "flags": [
+        "positive_data",
+        "surrogate"
+      ],
+      "endpoint_verdict": "positive_data",
+      "_idx": 2
+    },
+    {
+      "type": "halt",
+      "cluster_key": "drug:tg-c",
+      "lead_id": "1bb2e4a9f6589c21",
+      "title": "全球首款光环褪尽：TG-C两项美国III期失败，并伴一例死亡",
+      "score": 8.5,
+      "channel": "global",
+      "member_ids": [
+        "1bb2e4a9f6589c21"
+      ],
+      "members": [
+        {
+          "title": "全球首款光环褪尽：TG-C两项美国III期失败，并伴一例死亡",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_404123",
+          "score": 8.5,
+          "reasoning": "标题明确称两项III期失败并出现死亡，属于高影响度的注册试验负面读出及安全性事件；依据是失败措辞，但具体终点和死亡因果需核实原始公告。"
+        }
+      ],
+      "reasoning": "标题明确称两项III期失败并出现死亡，属于高影响度的注册试验负面读出及安全性事件；依据是失败措辞，但具体终点和死亡因果需核实原始公告。",
+      "verify_todo": [
+        "核实两项III期试验名称和失败终点",
+        "核实死亡事件是否与治疗相关",
+        "核实是否已正式终止试验",
+        "确认候选药及申办方归属"
+      ],
+      "flags": [
+        "failed",
+        "halted"
+      ],
+      "endpoint_verdict": "missed",
+      "_idx": 3
+    },
+    {
+      "type": "readout",
+      "cluster_key": "target:als",
+      "lead_id": "638f543a2f3a4614",
+      "title": "Otsuka, Ionis detail impressive Phase 3 success in genetic form of ALS",
+      "score": 7.9,
+      "channel": "global",
+      "member_ids": [
+        "638f543a2f3a4614"
+      ],
+      "members": [
+        {
+          "title": "Otsuka, Ionis detail impressive Phase 3 success in genetic form of ALS",
+          "url": "https://endpoints.news/otsuka-ionis-detail-impressive-phase-3-success-in-genetic-form-of-als/",
+          "score": 7.9,
+          "reasoning": "报道对遗传型ALS的III期项目使用了明确成功措辞，属于文字表述的终点结论而非仅展示疗效数字；罕见遗传病也具有较高未满足需求，但原始统计量和药物信息仍需核实。"
+        }
+      ],
+      "reasoning": "报道对遗传型ALS的III期项目使用了明确成功措辞，属于文字表述的终点结论而非仅展示疗效数字；罕见遗传病也具有较高未满足需求，但原始统计量和药物信息仍需核实。",
+      "verify_todo": [
+        "核实药物名称及作用机制",
+        "核实主要终点定义、样本量及p值或置信区间",
+        "确认数据是否已在同行评议会议或期刊正式发布"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 4
+    },
+    {
+      "type": "halt",
+      "cluster_key": "trial:nrg-lu002",
+      "lead_id": "503e9fa1764ac79d",
+      "title": "<![CDATA[Local Consolidation Fails to Extend PFS in Oligometastatic NSCLC]]>",
+      "score": 7.8,
+      "channel": "global",
+      "member_ids": [
+        "503e9fa1764ac79d"
+      ],
+      "members": [
+        {
+          "title": "<![CDATA[Local Consolidation Fails to Extend PFS in Oligometastatic NSCLC]]>",
+          "url": "https://www.targetedonc.com/view/nrg-lu002-local-consolidative-therapy-oligometastatic-nsclc",
+          "score": 7.8,
+          "reasoning": "标题明确报告局部巩固治疗未能延长寡转移NSCLC的PFS，属于III期层面的主要终点失败；依据为失败结论，但具体统计量和后续试验状态仍需核实。"
+        }
+      ],
+      "reasoning": "标题明确报告局部巩固治疗未能延长寡转移NSCLC的PFS，属于III期层面的主要终点失败；依据为失败结论，但具体统计量和后续试验状态仍需核实。",
+      "verify_todo": [
+        "核实主要终点定义及PFS统计结果",
+        "核实试验是否正式终止或停止入组",
+        "核实是否存在预设亚组获益",
+        "确认数据发布形式"
+      ],
+      "flags": [
+        "failed"
+      ],
+      "endpoint_verdict": "missed",
+      "_idx": 5
+    }
+  ]
+}
