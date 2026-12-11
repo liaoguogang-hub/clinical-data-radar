@@ -26,6 +26,13 @@
   BOX r 标签： | 内容
   ENDCARD 标题 | 正文
   FN 1. 来源……
+
+⚠️ CTA 标记（2026-12-11 加）：
+   运营诊断报告实测后台点赞/在看/收藏/留言**全部为 0**，
+   而读者不会当第一个发言的人 —— 结尾必须替他把问题提出来。
+   格式：`CTA 一个具体可答的问题 | 一句给具体对象的转发理由`
+   例：`CTA 129万降到30万以下，你觉得这个价格进医保合理吗？ | 做市场的同事可能用得上，转给他`
+   没有 CTA 标记的旧稿照常解析（向后兼容）。
 正文里可用 **加粗**，渲染时会转成 <strong>。
 """
 from __future__ import annotations
@@ -68,6 +75,10 @@ ul{margin:12px 0 18px 24px}
 li{margin-bottom:8px}
 .fn{font-size:12px;color:var(--faint);margin-top:38px;line-height:1.8;text-align:left}
 .end{background:var(--deep);color:#fff;padding:24px 28px;margin:40px 0 22px}
+.cta{margin:0 0 26px;padding:20px 24px;border-left:3px solid var(--red);background:var(--soft)}
+.cta p{margin:0;text-align:left}
+.cta .cta-q{font-size:17px;font-weight:600;color:var(--ink);margin-bottom:10px;line-height:1.7}
+.cta .cta-s{font-size:14px;color:var(--ink2);line-height:1.7}
 .end h4{font-size:18px;font-weight:600;margin-bottom:8px}
 @media(max-width:720px){.wrap{padding:30px 16px 60px}}"""
 
@@ -85,6 +96,8 @@ RE_TABLE = re.compile(r"^TABLE\s*[:：]\s*(.*)$", re.I)
 RE_ENDTABLE = re.compile(r"^ENDTABLE\s*$", re.I)
 RE_BOX = re.compile(r"^BOX\s+([wgr])\s+(.+?)\s*[|｜]\s*(.+)$", re.I)
 RE_ENDCARD = re.compile(r"^ENDCARD\s+(.+?)\s*[|｜]\s*(.+)$", re.I)
+# CTA 标记（2026-12-11）：结尾三件套里的「具体问题」+「转发理由」
+RE_CTA = re.compile(r"^CTA\s+(.+?)\s*[|｜]\s*(.+)$", re.I)
 RE_FN = re.compile(r"^FN\s+(.+)$", re.I)
 
 
@@ -225,6 +238,7 @@ def parse_content(text: str) -> dict:
     doc: dict = {
         "kicker": "", "title": "", "sub": "", "hook": "",
         "sections": [], "end": None, "footnotes": [],
+        "cta": None,           # CTA 标记（2026-12-11）：结尾三件套的后两件
         "loose": [],           # 标记之外的散段落
     }
     cur_sec: dict | None = None
@@ -289,6 +303,15 @@ def parse_content(text: str) -> dict:
             continue
         if m := RE_ENDCARD.match(s):
             doc["end"] = {"h4": m.group(1).strip(), "text": m.group(2).strip()}
+            # ⚠️ 这里原来**漏了 continue** —— 2026-12-11 加 CTA 时发现的。
+            #    后果：ENDCARD 那行既被解析成结语卡，又继续往下走，
+            #    被当成普通段落再输出一次 →
+            #    正文里出现一行字面量「ENDCARD 标题 | 内容」。
+            #    存量稿的 HTML 里其实一直有这行脏字符（之前没人细看）。
+            continue
+        if m := RE_CTA.match(s):
+            # CTA 问句 | 转发理由
+            doc["cta"] = {"q": m.group(1).strip(), "share": m.group(2).strip()}
             continue
         if m := RE_FN.match(s):
             doc["footnotes"].append(m.group(1).strip()); continue
@@ -411,6 +434,21 @@ def render_html(doc: dict, lang: str = "zh-CN") -> str:
         body.append('<div class="end">'
                     f'<h4>{_inline(end.get("h4",""))}</h4>'
                     f'<p>{_inline(end.get("text",""))}</p>'
+                    "</div>")
+
+    # CTA（2026-12-11）—— 结尾三件套的后两件
+    #
+    # 为什么单独一个标记，而不是把问句塞进 ENDCARD：
+    #   ENDCARD 是"结论卡"（深色块），读者读到最后已经准备划走；
+    #   而问句要的是"现在回答我"，得单独成段、离结论很近但不被卡片吞掉。
+    #
+    # 后台实测点赞/在看/收藏/留言全为 0 —— 读者不会当第一个发言的人，
+    # 结尾必须替他把问题提出来。
+    cta = doc.get("cta")
+    if cta:
+        body.append('<div class="cta">'
+                    f'<p class="cta-q">{_inline(cta.get("q",""))}</p>'
+                    f'<p class="cta-s">{_inline(cta.get("share",""))}</p>'
                     "</div>")
 
     if doc.get("footnotes"):
