@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-12",
+  "count": 4,
+  "plan": [
+    {
+      "type": "readout",
+      "cluster_key": "drug:sac-tmt",
+      "lead_id": "f5120948935e8254",
+      "title": "国产ADC首次在一线TNBC取得阳性III期结果：科伦博泰sac-TMT mPFS翻倍至12.1个月，SABCS与NEJM同步发表",
+      "score": 8.6,
+      "channel": "china",
+      "member_ids": [
+        "f5120948935e8254"
+      ],
+      "members": [
+        {
+          "title": "国产ADC首次在一线TNBC取得阳性III期结果：科伦博泰sac-TMT mPFS翻倍至12.1个月，SABCS与NEJM同步发表",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_405117",
+          "score": 8.6,
+          "reasoning": "标题明确给出Ⅲ期阳性结论，并同时提及SABCS与NEJM发表及mPFS结果，属于有权威出处的关键临床读出，而非单凭疗效数字推断；国产首创属性进一步提升报道价值。"
+        }
+      ],
+      "reasoning": "标题明确给出Ⅲ期阳性结论，并同时提及SABCS与NEJM发表及mPFS结果，属于有权威出处的关键临床读出，而非单凭疗效数字推断；国产首创属性进一步提升报道价值。",
+      "verify_todo": [
+        "核实试验注册号、样本量及预设主要终点",
+        "核实mPFS组间差异、置信区间和p值",
+        "核实NEJM正式发表状态及文章类型",
+        "核实“国产ADC首次一线TNBC”所对应的首创范围"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    },
+    {
+      "type": "landscape",
+      "cluster_key": "drug:camizestrant",
+      "lead_id": "986c7378ae49985a",
+      "title": "<![CDATA[First-Line Camizestrant Plus Palbociclib Misses PFS End Point in ER+/HER2– Advanced Breast Cancer]]>",
+      "score": 6.8,
+      "channel": "global",
+      "member_ids": [
+        "986c7378ae49985a",
+        "628d0493c58fce17"
+      ],
+      "members": [
+        {
+          "title": "<![CDATA[First-Line Camizestrant Plus Palbociclib Misses PFS End Point in ER+/HER2– Advanced Breast Cancer]]>",
+          "url": "https://www.onclive.com/view/first-line-camizestrant-plus-palbociclib-misses-pfs-end-point-in-er-her2-advanced-breast-cancer",
+          "score": 6.8,
+          "reasoning": "标题以明确措辞报告一线联合方案未达到PFS终点，属于应优先核查和深度复盘的高价值失败信号。当前依据是标题中的终点结论，而非仅有疗效数字；素材缺少样本量、效应值和统计检验。"
+        },
+        {
+          "title": "FDA delays Corcept's review; AstraZeneca details Phase 3 miss in breast cancer",
+          "url": "https://endpoints.news/fda-delays-corcepts-review-astrazeneca-details-phase-3-miss-in-breast-cancer/",
+          "score": 6.2,
+          "reasoning": "条目同时包含监管审评延期与一项Ⅲ期乳腺癌试验失败信号，其中失败读出具有较高行业价值。当前仅能依据标题中的未达到终点措辞判定，尚缺具体试验和统计结果。"
+        }
+      ],
+      "reasoning": "标题以明确措辞报告一线联合方案未达到PFS终点，属于应优先核查和深度复盘的高价值失败信号。当前依据是标题中的终点结论，而非仅有疗效数字；素材缺少样本量、效应值和统计检验。",
+      "_idx": 2
+    },
+    {
+      "type": "readout",
+      "cluster_key": "target:local-consolidation-nsclc",
+      "lead_id": "503e9fa1764ac79d",
+      "title": "<![CDATA[Local Consolidation Fails to Extend PFS in Oligometastatic NSCLC]]>",
+      "score": 6.6,
+      "channel": "global",
+      "member_ids": [
+        "503e9fa1764ac79d"
+      ],
+      "members": [
+        {
+          "title": "<![CDATA[Local Consolidation Fails to Extend PFS in Oligometastatic NSCLC]]>",
+          "url": "https://www.targetedonc.com/view/nrg-lu002-local-consolidative-therapy-oligometastatic-nsclc",
+          "score": 6.6,
+          "reasoning": "标题明确报告局部巩固治疗未能延长PFS，这是主要终点失败而非单纯疗效数字，具有改变临床策略的报道价值；但仍需补充具体统计量和试验层级。"
+        }
+      ],
+      "reasoning": "标题明确报告局部巩固治疗未能延长PFS，这是主要终点失败而非单纯疗效数字，具有改变临床策略的报道价值；但仍需补充具体统计量和试验层级。",
+      "verify_todo": [
+        "核实试验注册号、试验阶段和样本量",
+        "核实PFS组间差异、置信区间、p值及预设统计假设",
+        "核实PFS是否为主要终点及整体结论措辞",
+        "核实安全性、QoL和后续治疗对结论的影响"
+      ],
+      "flags": [
+        "failed"
+      ],
+      "endpoint_verdict": "missed",
+      "_idx": 3
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:dianthus-c1s-antibody",
+      "lead_id": "c5625776221281cd",
+      "title": "Dianthus涨20%：C1s抗体MMN二期临床成功",
+      "score": 6.4,
+      "channel": "global",
+      "member_ids": [
+        "c5625776221281cd"
+      ],
+      "members": [
+        {
+          "title": "Dianthus涨20%：C1s抗体MMN二期临床成功",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_405110",
+          "score": 6.4,
+          "reasoning": "标题明确报告C1s抗体在膜性肾病Ⅱ期试验中成功，属于值得核查的积极中期读出。依据是标题中的成功措辞而非原始统计量，具体药物、终点和p值仍缺失。"
+        }
+      ],
+      "reasoning": "标题明确报告C1s抗体在膜性肾病Ⅱ期试验中成功，属于值得核查的积极中期读出。依据是标题中的成功措辞而非原始统计量，具体药物、终点和p值仍缺失。",
+      "verify_todo": [
+        "核实候选药物名称、试验注册号、样本量和患者基线",
+        "核实主要终点定义、组间效应量、置信区间及p值",
+        "核实安全性结果和后续Ⅲ期开发计划"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 4
+    }
+  ]
+}
