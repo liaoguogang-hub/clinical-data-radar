@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-13",
+  "count": 5,
+  "plan": [
+    {
+      "type": "landscape",
+      "cluster_key": "drug:lenacapavir",
+      "lead_id": "3be2958eca6c9e00",
+      "title": "中国首个！半年一针的HIV暴露前预防药获批",
+      "score": 6.6,
+      "channel": "china",
+      "member_ids": [
+        "3be2958eca6c9e00",
+        "3ecfc83a76ca2a5e"
+      ],
+      "members": [
+        {
+          "title": "中国首个！半年一针的HIV暴露前预防药获批",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_405547",
+          "score": 6.6,
+          "reasoning": "中国栏目，依据为中国监管批准及“首个”半年给药PrEP的明确监管结论；该事件具有较高的临床落地价值，但条目未提供关键试验的统计结论，且发布日期未知。"
+        },
+        {
+          "title": "吉利德艾滋病暴露前预防新药在华获批上市",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_405544",
+          "score": 6.0,
+          "reasoning": "中国栏目，依据为跨国药企PrEP产品在中国获批上市；这是明确的监管结果，但没有提供支持性试验的终点、效应量或统计检验，且发布日期未知。"
+        }
+      ],
+      "reasoning": "中国栏目，依据为中国监管批准及“首个”半年给药PrEP的明确监管结论；该事件具有较高的临床落地价值，但条目未提供关键试验的统计结论，且发布日期未知。",
+      "_idx": 1
+    },
+    {
+      "type": "readout",
+      "cluster_key": "target:trop-2",
+      "lead_id": "239324c21de7fde0",
+      "title": "科伦博泰重磅 ADC 一线三阴性乳腺癌 III 期临床结果公布",
+      "score": 6.4,
+      "channel": "china",
+      "member_ids": [
+        "239324c21de7fde0"
+      ],
+      "members": [
+        {
+          "title": "科伦博泰重磅 ADC 一线三阴性乳腺癌 III 期临床结果公布",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_405670",
+          "score": 6.4,
+          "reasoning": "标题指向中国原研ADC在TNBC一线III期的结果读出，具有较高临床和竞争格局价值；当前仅有“结果公布”的媒体措辞，未见主要终点、效应量或统计检验。"
+        }
+      ],
+      "reasoning": "标题指向中国原研ADC在TNBC一线III期的结果读出，具有较高临床和竞争格局价值；当前仅有“结果公布”的媒体措辞，未见主要终点、效应量或统计检验。",
+      "verify_todo": [
+        "核实具体候选药物、试验名称及注册编号",
+        "核实主要终点、样本量、效应量、置信区间和p值",
+        "核实数据属于预设分析还是探索性分析",
+        "确认与现有ADC方案的直接比较关系"
+      ],
+      "flags": [
+        "positive_data"
+      ],
+      "endpoint_verdict": "positive_data",
+      "_idx": 2
+    },
+    {
+      "type": "landscape",
+      "cluster_key": "drug:imlunestrant",
+      "lead_id": "628d0493c58fce17",
+      "title": "FDA delays Corcept's review; AstraZeneca details Phase 3 miss in breast cancer",
+      "score": 6.9,
+      "channel": "global",
+      "member_ids": [
+        "628d0493c58fce17",
+        "9f1560f99eefc923"
+      ],
+      "members": [
+        {
+          "title": "FDA delays Corcept's review; AstraZeneca details Phase 3 miss in breast cancer",
+          "url": "https://endpoints.news/fda-delays-corcepts-review-astrazeneca-details-phase-3-miss-in-breast-cancer/",
+          "score": 6.9,
+          "reasoning": "包含两个临床事件：FDA 将 relacorilant（高皮质醇症）审查延后 90 天的监管节点，以及阿斯利康 III 期乳腺癌研究“未达终点”的失败读出；均为可报道的监管/临床结果，依据为新闻措辞而非注册库统计量。"
+        },
+        {
+          "title": "<![CDATA[Final EMBER-3 Analysis Shows Numerical OS Gain With Imlunestrant in ESR1-Mutated Breast Cancer]]>",
+          "url": "https://www.onclive.com/view/final-ember-3-analysis-shows-numerical-os-gain-with-imlunestrant-in-esr1-mutated-breast-cancer",
+          "score": 6.6,
+          "reasoning": "标题明确为最终分析仅显示“数值上”的 OS 获益，暗示 OS 未达统计学显著（III 期主要终点未达到），失败读出按规则不降权；依据为媒体措辞而非 p 值，需核实原始统计结论。"
+        }
+      ],
+      "reasoning": "包含两个临床事件：FDA 将 relacorilant（高皮质醇症）审查延后 90 天的监管节点，以及阿斯利康 III 期乳腺癌研究“未达终点”的失败读出；均为可报道的监管/临床结果，依据为新闻措辞而非注册库统计量。",
+      "_idx": 3
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:orforglipron",
+      "lead_id": "679fd7e46e75112c",
+      "title": "Orforglipron Picks Up Approval for Type 2 Diabetes",
+      "score": 8.0,
+      "channel": "global",
+      "member_ids": [
+        "679fd7e46e75112c"
+      ],
+      "members": [
+        {
+          "title": "Orforglipron Picks Up Approval for Type 2 Diabetes",
+          "url": "https://www.medpagetoday.com/endocrinology/diabetes/124253",
+          "score": 8.0,
+          "reasoning": "监管批准构成临床开发结果的重要终点，尤其适合评估口服GLP-1治疗的竞争格局；当前依据是监管决定及媒体转述，仍需核验批准所依据的注册试验统计结果。"
+        }
+      ],
+      "reasoning": "监管批准构成临床开发结果的重要终点，尤其适合评估口服GLP-1治疗的竞争格局；当前依据是监管决定及媒体转述，仍需核验批准所依据的注册试验统计结果。",
+      "verify_todo": [
+        "核实FDA批准文件、适应症标签和处方信息",
+        "核实关键注册试验的糖化血红蛋白终点、效应量及统计结论",
+        "核实与已上市口服GLP-1药物的剂型和疗效差异"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 4
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:brukinsa",
+      "lead_id": "53aae853468f3d81",
+      "title": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
+      "score": 7.6,
+      "channel": "global",
+      "member_ids": [
+        "53aae853468f3d81"
+      ],
+      "members": [
+        {
+          "title": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
+          "url": "https://endpoints.news/ash26-beone-outlines-phase-3-win-for-brukinsa-in-mantle-cell-lymphoma/",
+          "score": 7.6,
+          "reasoning": "标题将一项III期结果明确表述为临床获胜，涉及既有药物拓展一线联合方案，具有较高报道价值；当前依据是媒体对统计结论的转述，仍需回到会议报告或注册记录核验。"
+        }
+      ],
+      "reasoning": "标题将一项III期结果明确表述为临床获胜，涉及既有药物拓展一线联合方案，具有较高报道价值；当前依据是媒体对统计结论的转述，仍需回到会议报告或注册记录核验。",
+      "verify_todo": [
+        "核实试验名称及注册编号",
+        "核实主要终点、效应量、置信区间和p值",
+        "核实方案构成、适用人群及后续监管计划"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 5
+    }
+  ]
+}
