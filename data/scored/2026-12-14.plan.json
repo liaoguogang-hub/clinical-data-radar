@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-14",
+  "count": 3,
+  "plan": [
+    {
+      "type": "landscape",
+      "cluster_key": "drug:iberdomide",
+      "lead_id": "d38486eb571d182f",
+      "title": "RRMM患者中位PFS突破42个月！CELMoD药物赞赋®联合方案III期数据重磅公布",
+      "score": 7.8,
+      "channel": "global",
+      "member_ids": [
+        "d38486eb571d182f",
+        "2eeb1f4f389cf4e6"
+      ],
+      "members": [
+        {
+          "title": "RRMM患者中位PFS突破42个月！CELMoD药物赞赋®联合方案III期数据重磅公布",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_406088",
+          "score": 7.8,
+          "reasoning": "Ⅲ期确证性分析显示PFS显著改善，条目提供HR 0.49、95%CI和p值，并同步发表于《柳叶刀》且在ASH口头报告，数据成熟度很高。该读出可能显著改变复发难治性骨髓瘤的后线治疗路径。"
+        },
+        {
+          "title": "<![CDATA[Iberdomide Plus Daratumumab/Dexamethasone Improves PFS vs DVd in Previously Treated, Relapsed/Refractory Myeloma]]>",
+          "url": "https://www.onclive.com/view/iberdomide-plus-daratumumab-dexamethasone-improves-pfs-vs-dvd-in-previously-treated-relapsed-refractory-myeloma",
+          "score": 6.8,
+          "reasoning": "标题明确报告Ⅲ期研究PFS优于DVd，依据是文字层面的疗效比较结论，而非单纯应答数字。仍需用ASH原始报告核验样本量、效应量、统计检验和另一主要终点。"
+        }
+      ],
+      "reasoning": "Ⅲ期确证性分析显示PFS显著改善，条目提供HR 0.49、95%CI和p值，并同步发表于《柳叶刀》且在ASH口头报告，数据成熟度很高。该读出可能显著改变复发难治性骨髓瘤的后线治疗路径。",
+      "_idx": 1
+    },
+    {
+      "type": "milestone",
+      "cluster_key": "drug:orforglipron",
+      "lead_id": "679fd7e46e75112c",
+      "title": "Orforglipron Picks Up Approval for Type 2 Diabetes",
+      "score": 6.8,
+      "channel": "global",
+      "member_ids": [
+        "679fd7e46e75112c"
+      ],
+      "members": [
+        {
+          "title": "Orforglipron Picks Up Approval for Type 2 Diabetes",
+          "url": "https://www.medpagetoday.com/endocrinology/diabetes/124253",
+          "score": 6.8,
+          "reasoning": "监管批准是口服GLP-1受体激动剂临床开发的重要转化结果，值得深度核查其关键Ⅲ期数据；但当前依据是媒体对FDA公告的转述，未见原始审批文件或终点统计量。"
+        }
+      ],
+      "reasoning": "监管批准是口服GLP-1受体激动剂临床开发的重要转化结果，值得深度核查其关键Ⅲ期数据；但当前依据是媒体对FDA公告的转述，未见原始审批文件或终点统计量。",
+      "verify_todo": [
+        "核实FDA批准日期、适应证措辞及正式处方信息",
+        "核对支撑批准的关键Ⅲ期试验、主要终点、效应量、置信区间和安全性",
+        "核实其口服给药及首创性定位，避免把未经验证的机制描述写入成稿"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 2
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:elrexfio",
+      "lead_id": "4d886bf5f53574da",
+      "title": "#ASH26: Pfizer chases J&J with Phase 3 Elrexfio wins in earlier-line multiple myeloma",
+      "score": 6.6,
+      "channel": "global",
+      "member_ids": [
+        "4d886bf5f53574da"
+      ],
+      "members": [
+        {
+          "title": "#ASH26: Pfizer chases J&J with Phase 3 Elrexfio wins in earlier-line multiple myeloma",
+          "url": "https://endpoints.news/ash26-pfizer-chases-jj-with-phase-3-elrexfio-wins-in-earlier-line-multiple-myeloma/",
+          "score": 6.6,
+          "reasoning": "Ⅲ期较早线多发性骨髓瘤试验被明确描述为取得疗效胜利，属于可能改变治疗路径的重要读出。依据目前是报道措辞给出的终点结论，仍需用原始统计结果确认具体终点及比较对象。"
+        }
+      ],
+      "reasoning": "Ⅲ期较早线多发性骨髓瘤试验被明确描述为取得疗效胜利，属于可能改变治疗路径的重要读出。依据目前是报道措辞给出的终点结论，仍需用原始统计结果确认具体终点及比较对象。",
+      "verify_todo": [
+        "核实达到的是PFS、ORR还是其他主要终点",
+        "核实样本量、效应量、置信区间和p值",
+        "核实与Tecvayli比较属于头对头试验还是跨试验比较"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 3
+    }
+  ]
+}
