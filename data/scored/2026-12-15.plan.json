@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-15",
+  "count": 5,
+  "plan": [
+    {
+      "type": "landscape",
+      "cluster_key": "drug:afuresertib",
+      "lead_id": "62fd276d14a680fe",
+      "title": "SABCS2026口头报告 | LAE002（AFURESERTIB）III期临床（AFFIRM-205）结果发布",
+      "score": 8.3,
+      "channel": "china",
+      "member_ids": [
+        "62fd276d14a680fe",
+        "19fbc56ced82eace"
+      ],
+      "members": [
+        {
+          "title": "SABCS2026口头报告 | LAE002（AFURESERTIB）III期临床（AFFIRM-205）结果发布",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_406318",
+          "score": 8.3,
+          "reasoning": "随机双盲安慰剂对照III期明确达到PFS主要终点，并报告HR 0.33、p<0.0001及BICR复核结果，属于高可信度的临床统计结论。SABCS口头报告进一步提高数据成熟度；按中国栏目处理，因项目为中国申办。"
+        },
+        {
+          "title": "疾病进展或死亡风险降67%、PFS延长5.6个月！国产首个AKT抑制剂III期阳性数据亮相SABCS",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_406321",
+          "score": 6.4,
+          "reasoning": "该条与AFFIRM-205为同一III期项目，标题给出PFS延长5.6个月和进展或死亡风险下降67%的疗效数字，但本条未提供p值或明确统计检验，故按阳性数据而非本条独立确认的统计结论评分。按中国栏目处理。"
+        }
+      ],
+      "reasoning": "随机双盲安慰剂对照III期明确达到PFS主要终点，并报告HR 0.33、p<0.0001及BICR复核结果，属于高可信度的临床统计结论。SABCS口头报告进一步提高数据成熟度；按中国栏目处理，因项目为中国申办。",
+      "_idx": 1
+    },
+    {
+      "type": "readout",
+      "cluster_key": "target:otof",
+      "lead_id": "0960563f704199f3",
+      "title": "Nature Medicine丨AAV 基因治疗再获临床进展：靶向内毛细胞，低剂量治疗先天性耳聋",
+      "score": 6.0,
+      "channel": "china",
+      "member_ids": [
+        "0960563f704199f3"
+      ],
+      "members": [
+        {
+          "title": "Nature Medicine丨AAV 基因治疗再获临床进展：靶向内毛细胞，低剂量治疗先天性耳聋",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_406323",
+          "score": 6.0,
+          "reasoning": "Nature Medicine正式发表为数据成熟度提供较强支持，且低剂量AAV治疗先天遗传性耳聋具有显著未满足需求和首创性潜力；但现有摘要未给出样本量、临床终点数值或统计检验，且初步研究通常受小样本单臂限制。按中国栏目处理，因报道涉及中国研究团队或主要机构。"
+        }
+      ],
+      "reasoning": "Nature Medicine正式发表为数据成熟度提供较强支持，且低剂量AAV治疗先天遗传性耳聋具有显著未满足需求和首创性潜力；但现有摘要未给出样本量、临床终点数值或统计检验，且初步研究通常受小样本单臂限制。按中国栏目处理，因报道涉及中国研究团队或主要机构。",
+      "verify_todo": [
+        "核实AAV产品名称、给药途径、剂量和试验注册号",
+        "核实受试者数量、听力临床终点及统计结果",
+        "核实安全性、随访时间及是否存在对照组",
+        "核实论文正式发表日期和原始数据"
+      ],
+      "flags": [
+        "positive_data",
+        "small_n",
+        "single_arm"
+      ],
+      "endpoint_verdict": "positive_data",
+      "_idx": 2
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:brukinsa",
+      "lead_id": "53aae853468f3d81",
+      "title": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
+      "score": 6.8,
+      "channel": "global",
+      "member_ids": [
+        "53aae853468f3d81"
+      ],
+      "members": [
+        {
+          "title": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
+          "url": "https://endpoints.news/ash26-beone-outlines-phase-3-win-for-brukinsa-in-mantle-cell-lymphoma/",
+          "score": 6.8,
+          "reasoning": "标题明确描述Brukinsa新组合在套细胞淋巴瘤III期试验中的获胜，并涉及后续监管申报潜力；当前结论依据是媒体明确措辞，而非原始统计检验结果。"
+        }
+      ],
+      "reasoning": "标题明确描述Brukinsa新组合在套细胞淋巴瘤III期试验中的获胜，并涉及后续监管申报潜力；当前结论依据是媒体明确措辞，而非原始统计检验结果。",
+      "verify_todo": [
+        "核实III期试验名称、注册号和总样本量",
+        "核实主要终点、效应量、置信区间及亚组结果",
+        "核实监管申报时间线和拟提交地区"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 3
+    },
+    {
+      "type": "halt",
+      "cluster_key": "drug:vy7523",
+      "lead_id": "2fadc35620571b51",
+      "title": "脑脊液Tau下降超70%仍折戟！阿尔茨海默病新药VY7523遭砍，Voyager股价暴跌34%抗体路线遇挫",
+      "score": 6.5,
+      "channel": "global",
+      "member_ids": [
+        "2fadc35620571b51"
+      ],
+      "members": [
+        {
+          "title": "脑脊液Tau下降超70%仍折戟！阿尔茨海默病新药VY7523遭砍，Voyager股价暴跌34%抗体路线遇挫",
+          "url": "https://www.pharnexcloud.com/zixun/sx_406130",
+          "score": 6.5,
+          "reasoning": "随机安慰剂对照研究明确报告关键影像学次要终点失败并停止开发，这是明确失败结论而非仅有靶点结合数字，因此即使样本仅56例仍具行业信号价值。按全球栏目处理。"
+        }
+      ],
+      "reasoning": "随机安慰剂对照研究明确报告关键影像学次要终点失败并停止开发，这是明确失败结论而非仅有靶点结合数字，因此即使样本仅56例仍具行业信号价值。按全球栏目处理。",
+      "verify_todo": [
+        "核实试验注册号、确切阶段和主要及关键次要终点定义",
+        "核实Tau PET终点分析是否包含预设统计假设",
+        "核实完整顶线数据和最终停止开发决定"
+      ],
+      "flags": [
+        "halted",
+        "failed",
+        "small_n"
+      ],
+      "endpoint_verdict": "missed",
+      "_idx": 4
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:elrexfio",
+      "lead_id": "4d886bf5f53574da",
+      "title": "#ASH26: Pfizer chases J&J with Phase 3 Elrexfio wins in earlier-line multiple myeloma",
+      "score": 6.5,
+      "channel": "global",
+      "member_ids": [
+        "4d886bf5f53574da"
+      ],
+      "members": [
+        {
+          "title": "#ASH26: Pfizer chases J&J with Phase 3 Elrexfio wins in earlier-line multiple myeloma",
+          "url": "https://endpoints.news/ash26-pfizer-chases-jj-with-phase-3-elrexfio-wins-in-earlier-line-multiple-myeloma/",
+          "score": 6.5,
+          "reasoning": "标题和摘要明确使用III期“wins”及疗效优势措辞，足以作为强临床信号选题；但依据是媒体措辞而非可见的统计量，正式成稿前需核对主要终点及风险比。"
+        }
+      ],
+      "reasoning": "标题和摘要明确使用III期“wins”及疗效优势措辞，足以作为强临床信号选题；但依据是媒体措辞而非可见的统计量，正式成稿前需核对主要终点及风险比。",
+      "verify_todo": [
+        "核实所涉及III期试验名称、方案和样本量",
+        "核实主要终点、风险比、置信区间及显著性界值",
+        "核实与Tecvayli比较是随机直接比较还是跨试验间接比较"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 5
+    }
+  ]
+}
