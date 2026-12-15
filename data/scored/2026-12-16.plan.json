@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-16",
+  "count": 3,
+  "plan": [
+    {
+      "type": "readout",
+      "cluster_key": "drug:bitopertin",
+      "lead_id": "69ce0cf684d9f579",
+      "title": "罗氏三期失败放弃的分子，换个病做成了：比托哌汀III期全线达标",
+      "score": 8.2,
+      "channel": "global",
+      "member_ids": [
+        "69ce0cf684d9f579"
+      ],
+      "members": [
+        {
+          "title": "罗氏三期失败放弃的分子，换个病做成了：比托哌汀III期全线达标",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_406654",
+          "score": 8.2,
+          "reasoning": "全球III期项目在ASH口头报告中明确称主要及次要终点全部达标，且涉及罕见血液病，属于高价值注册性读出。当前依据是会议措辞而非可见的p值或置信区间，统计结论仍需用摘要原文核实。"
+        }
+      ],
+      "reasoning": "全球III期项目在ASH口头报告中明确称主要及次要终点全部达标，且涉及罕见血液病，属于高价值注册性读出。当前依据是会议措辞而非可见的p值或置信区间，统计结论仍需用摘要原文核实。",
+      "verify_todo": [
+        "核实试验名称、注册号、适应症和入组人数",
+        "核实主要终点的统计检验、效应量及置信区间",
+        "核实安全性结果及报告的完整统计口径"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:sodium-dichloroacetate",
+      "lead_id": "a88f64d4cba48e26",
+      "title": "Rare Life-Threatening Disease Gets Its First Drug Approval",
+      "score": 8.2,
+      "channel": "global",
+      "member_ids": [
+        "a88f64d4cba48e26"
+      ],
+      "members": [
+        {
+          "title": "Rare Life-Threatening Disease Gets Its First Drug Approval",
+          "url": "https://www.medpagetoday.com/neurology/generalneurology/124283",
+          "score": 8.2,
+          "reasoning": "FDA批准用于罕见代谢病构成全球监管与临床开发的重要结果，且条目称其为首个获批药物，未满足需求突出。监管结论可信，但支持批准的具体临床试验、统计证据和适用人群仍需回溯FDA文件。"
+        }
+      ],
+      "reasoning": "FDA批准用于罕见代谢病构成全球监管与临床开发的重要结果，且条目称其为首个获批药物，未满足需求突出。监管结论可信，但支持批准的具体临床试验、统计证据和适用人群仍需回溯FDA文件。",
+      "verify_todo": [
+        "核实FDA批准文件、完整适应症和批准日期",
+        "核实支持批准的试验设计、样本量及统计证据",
+        "核实药物此前的人体数据来源及特殊批准依据"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 2
+    },
+    {
+      "type": "readout",
+      "cluster_key": "target:cd3-bispecific",
+      "lead_id": "6ea9aa3ffb764aee",
+      "title": "<![CDATA[Epcoritamab, Loncastuximab Combos Beat R-GemOx in R/R DLBCL at ASH]]>",
+      "score": 7.3,
+      "channel": "global",
+      "member_ids": [
+        "6ea9aa3ffb764aee"
+      ],
+      "members": [
+        {
+          "title": "<![CDATA[Epcoritamab, Loncastuximab Combos Beat R-GemOx in R/R DLBCL at ASH]]>",
+          "url": "https://www.targetedonc.com/view/epcoritamab-loncastuximab-r-gemox-phase-3-relapsed-dlbcl",
+          "score": 7.3,
+          "reasoning": "标题明确报告两项III期联合方案相较R-GemOx取得“beat”的结果，属于明确的文本性试验结论，而非仅展示疗效数字；仍需补齐p值、置信区间和安全性数据。"
+        }
+      ],
+      "reasoning": "标题明确报告两项III期联合方案相较R-GemOx取得“beat”的结果，属于明确的文本性试验结论，而非仅展示疗效数字；仍需补齐p值、置信区间和安全性数据。",
+      "verify_todo": [
+        "分别核实epcoritamab和loncastuximab相关试验的主要终点定义",
+        "核实HR、95%CI、p值、样本量及随访时间",
+        "核实严重不良事件、感染和停药情况",
+        "核实ASH报告形式及数据来源层级"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 3
+    }
+  ]
+}
