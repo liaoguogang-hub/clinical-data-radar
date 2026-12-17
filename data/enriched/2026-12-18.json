@@ -1,0 +1,1721 @@
+{
+  "6c54314db62abfee": {
+    "id": "6c54314db62abfee",
+    "title": "EMA recommends granting a conditional marketing authorisation for sonrotoclax",
+    "score": 8.0,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "positive_data",
+        "basis": "textual",
+        "confidence": 0.5,
+        "evidence": [
+          "疗效数据表述:benefit"
+        ],
+        "caveat": "标题只给出疗效数据，未明确表述是否达到主要终点；两者不可混为一谈"
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "positive_data",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "疗效数据表述:benefit"
+      ],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：疗效数据积极（未明确是否达到终点）\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：疗效数据表述:benefit",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "a1c09898dc879c1f": {
+    "id": "a1c09898dc879c1f",
+    "title": "从无药可用到首个靶向疗法：诺华Iianalumab获批，干燥综合征迎来“从零到一”",
+    "score": 7.9,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "40755db5b63b8a18": {
+    "id": "40755db5b63b8a18",
+    "title": "Xenon大涨，KV7钾通道开放剂重度抑郁症3期取得积极顶线数据",
+    "score": 7.5,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "met",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "达到表述:达到主要终点"
+        ]
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "met",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "达到表述:达到主要终点"
+      ],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：达到表述:达到主要终点",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "0ea79c0d18813f36": {
+    "id": "0ea79c0d18813f36",
+    "title": "默沙东公司口服PCSK9联合他汀三期达标：996例高胆固醇血症，降LDL-C优于单药",
+    "score": 7.8,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT07216482",
+        "title": "A Clinical Study of Enlicitide in Participants With High Cholesterol (MK-0616-037)",
+        "official_title": "A Phase 3, Multicenter, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Enlicitide Decanoate Coadministered With Rosuvastatin in Adults With Hyperlipidemia",
+        "acronym": "",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Merck Sharp & Dohme LLC",
+        "conditions": [
+          "Hyperlipidemia"
+        ],
+        "interventions": [
+          "Enlicitide",
+          "Rosuvastatin",
+          "Placebo for Enlicitide",
+          "Placebo for Rosuvastatin"
+        ],
+        "primary_outcomes": [
+          "Mean Percent Change from Baseline in LDL-C at Week 8 (Enlicitide + Rosuvastatin Versus Placebo)"
+        ],
+        "enrollment": 996,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2025-11-11",
+        "primary_completion": "2026-08-03",
+        "completion": "2026-10-27",
+        "last_update": "2026-11-17",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "United States",
+          "Argentina",
+          "Australia",
+          "Brazil",
+          "Canada",
+          "Hungary",
+          "Israel",
+          "New Zealand",
+          "Spain",
+          "Turkey (Türkiye)",
+          "United Kingdom"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT07216482",
+          "title": "A Clinical Study of Enlicitide in Participants With High Cholesterol (MK-0616-037)",
+          "official_title": "A Phase 3, Multicenter, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Enlicitide Decanoate Coadministered With Rosuvastatin in Adults With Hyperlipidemia",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Merck Sharp & Dohme LLC",
+          "conditions": [
+            "Hyperlipidemia"
+          ],
+          "interventions": [
+            "Enlicitide",
+            "Rosuvastatin",
+            "Placebo for Enlicitide",
+            "Placebo for Rosuvastatin"
+          ],
+          "primary_outcomes": [
+            "Mean Percent Change from Baseline in LDL-C at Week 8 (Enlicitide + Rosuvastatin Versus Placebo)"
+          ],
+          "enrollment": 996,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2025-11-11",
+          "primary_completion": "2026-08-03",
+          "completion": "2026-10-27",
+          "last_update": "2026-11-17",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Australia",
+            "Brazil",
+            "Canada",
+            "Hungary",
+            "Israel",
+            "New Zealand",
+            "Spain",
+            "Turkey (Türkiye)",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07821944",
+          "title": "A Clinical Study of Enlicitide (MK-0616) in Adults With Hyperlipidemia in India (MK-0616-038)",
+          "official_title": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Enlicitide Decanoate in Adults With Hyperlipidemia in India",
+          "acronym": "",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Merck Sharp & Dohme LLC",
+          "conditions": [
+            "Hyperlipidemia",
+            "Hypercholesterolemia"
+          ],
+          "interventions": [
+            "Enlicitide Decanoate",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Blinded Period: Mean Percent Change From Baseline in Low-density Lipoprotein Cholesterol (LDL-C) at Week 24",
+            "Blinded Period: Number of Participants with One or More Adverse Events (AEs)",
+            "Blinded Period: Number of Participants who Discontinue Study Drug Due to One or More AEs",
+            "Open Label Extension (OLE) Period: Number of Participants with One or More Adverse Events (AEs)",
+            "OLE Period: Number of Participants who Discontinue Study Drug Due to One or More AEs"
+          ],
+          "enrollment": 150,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2026-10-15",
+          "primary_completion": "2031-02-14",
+          "completion": "2031-02-14",
+          "last_update": "2026-12-14",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "India"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07044479",
+          "title": "A Clinical Study of How Coffee and Tea Affect Enlicitide in Healthy Volunteers (MK-0616-040)",
+          "official_title": "A Clinical Study to Evaluate the Effects of Coffee and Tea on the Pharmacokinetics of Enlicitide in Healthy Adult Participants",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE1",
+          "sponsor": "Merck Sharp & Dohme LLC",
+          "conditions": [
+            "Healthy"
+          ],
+          "interventions": [
+            "Enlicitide"
+          ],
+          "primary_outcomes": [
+            "Part 1-Coffee: Area Under the Concentration-Time Curve from Time 0 to Infinity (AUC0-Inf) of Enlicitide",
+            "Part 1-Coffee: Area Under the Concentration-Time Curve from Time 0 to Last (AUC0-last) of Enlicitide",
+            "Part 1 -Coffee : Maximum Plasma Concentration (Cmax) of Enlicitide",
+            "Part 2 -Tea: AUC0-last of Enlicitide",
+            "Part 2 - Tea: AUC0-Inf of Enlicitide",
+            "Part 2 -Tea: Cmax of Enlicitide"
+          ],
+          "enrollment": 60,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2025-07-03",
+          "primary_completion": "2025-08-13",
+          "completion": "2025-08-28",
+          "last_update": "2025-09-03",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [
+          "NCT07216482"
+        ],
+        "drug": [
+          "MK-0616"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  },
+  "7c87c6945047ed6d": {
+    "id": "7c87c6945047ed6d",
+    "title": "诺华首创干燥综合征新药获批上市",
+    "score": 7.5,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "67320fae2df14dfe": {
+    "id": "67320fae2df14dfe",
+    "title": "GRAIL多癌早筛获批带动测序链走强，国内早筛行业龙头华大基因开盘快速上涨",
+    "score": 7.4,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "88416c7af97da3b4": {
+    "id": "88416c7af97da3b4",
+    "title": "FDA批准首个BAFF-R单抗上市",
+    "score": 7.4,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "0de06b997e13e4f9": {
+    "id": "0de06b997e13e4f9",
+    "title": "癫痫新药被拒，曾因疗效显著提前终止试验",
+    "score": 7.2,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "halted",
+        "basis": "textual",
+        "confidence": 0.7,
+        "evidence": [
+          "终止表述:终止"
+        ]
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "halted",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "终止表述:终止"
+      ],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：试验已终止/暂停\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：终止表述:终止",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "e0da63c7f5261fae": {
+    "id": "e0da63c7f5261fae",
+    "title": "默沙东TL1A单抗tulisokibart两项Ⅲ期临床告捷，溃疡性结肠炎缓解率冲至24.9%",
+    "score": 7.1,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "positive_data",
+        "basis": "textual",
+        "confidence": 0.5,
+        "evidence": [
+          "疗效数据表述:缓解率"
+        ],
+        "caveat": "标题只给出疗效数据，未明确表述是否达到主要终点；两者不可混为一谈"
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "positive_data",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "疗效数据表述:缓解率"
+      ],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：疗效数据积极（未明确是否达到终点）\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：疗效数据表述:缓解率",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [
+          "入驻摩熵医药",
+          "代表摩熵医药"
+        ],
+        "sponsor_en": [
+          "入驻摩熵医药",
+          "代表摩熵医药"
+        ]
+      },
+      "note": "注册库无法定位：抽到的检索词只有未映射的中文主体（入驻摩熵医药、代表摩熵医药）。CT.gov 不收录中文公司名，需要补映射表或改用中国注册库。"
+    }
+  },
+  "b5b6869c689a54e7": {
+    "id": "b5b6869c689a54e7",
+    "title": "SABCS 2026丨齐鲁双创新药亮剑：阿氟色替Ⅲ期口头报告降低67%进展风险，QL1706一线治疗mTNBC ORR达89.7%",
+    "score": 7.5,
+    "channel": "china",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT07045805",
+        "title": "Phase II Study of QL1706 Combined With Paclitaxel and Bevacizumab for Second-Line Immune Rechallenge in Gastric Cancer",
+        "official_title": "Phase II Study of Iparomlimab and Tuvonralimab Combined With Paclitaxel and Bevacizumab for the Treatment of Advanced Gastric or Gastroesophageal Junction Adenocarcinoma That Failed First-Line Treatment With PD-(L)1 Inhibitor Combined With Chemotherapy",
+        "acronym": "",
+        "status": "NOT_YET_RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE2",
+        "sponsor": "The Affiliated Nanjing Drum Tower Hospital of Nanjing University Medical School",
+        "conditions": [
+          "Gastric Cancer (GC)"
+        ],
+        "interventions": [
+          "QL1706 combined with paclitaxel and bevacizumab"
+        ],
+        "primary_outcomes": [
+          "PFS",
+          "Dose-limiting toxicity"
+        ],
+        "enrollment": 66,
+        "enrollment_type": "ESTIMATED",
+        "start_date": "2025-07-25",
+        "primary_completion": "2027-07-31",
+        "completion": "2028-03-31",
+        "last_update": "2025-07-01",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT07045805",
+          "title": "Phase II Study of QL1706 Combined With Paclitaxel and Bevacizumab for Second-Line Immune Rechallenge in Gastric Cancer",
+          "official_title": "Phase II Study of Iparomlimab and Tuvonralimab Combined With Paclitaxel and Bevacizumab for the Treatment of Advanced Gastric or Gastroesophageal Junction Adenocarcinoma That Failed First-Line Treatment With PD-(L)1 Inhibitor Combined With Chemotherapy",
+          "acronym": "",
+          "status": "NOT_YET_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "The Affiliated Nanjing Drum Tower Hospital of Nanjing University Medical School",
+          "conditions": [
+            "Gastric Cancer (GC)"
+          ],
+          "interventions": [
+            "QL1706 combined with paclitaxel and bevacizumab"
+          ],
+          "primary_outcomes": [
+            "PFS",
+            "Dose-limiting toxicity"
+          ],
+          "enrollment": 66,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2025-07-25",
+          "primary_completion": "2027-07-31",
+          "completion": "2028-03-31",
+          "last_update": "2025-07-01",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06958484",
+          "title": "Iparomlimab and Tuvonralimab Injection (QL1706) Combined With Bevacizumab for Postoperative Adjuvant Therapy in Hepatocellular Carcinoma (HCC) With High Risk of Recurrence",
+          "official_title": "Iparomlimab and Tuvonralimab Injection (QL1706) Combined With Bevacizumab for Postoperative Adjuvant Therapy in Hepatocellular Carcinoma (HCC) With High Risk of Recurrence: A Multicenter, Open-Label, Single-Arm, Phase II Study",
+          "acronym": "",
+          "status": "NOT_YET_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "The Affiliated Hospital of Xuzhou Medical University",
+          "conditions": [
+            "HCC - Hepatocellular Carcinoma",
+            "Adjuvant Treatment"
+          ],
+          "interventions": [
+            "Iparomlimab and Tuvonralimab Injection (QL1706) plus bevacizumab"
+          ],
+          "primary_outcomes": [
+            "One-year recurrence-free survival rate"
+          ],
+          "enrollment": 60,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2025-05-01",
+          "primary_completion": "2026-10-01",
+          "completion": "2027-12-31",
+          "last_update": "2025-05-06",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07070700",
+          "title": "Cryoablation Combined With Lenvatinib Plus QL1706 (Iparomlimab/Tuvonralimab) in Patients With Advanced Intrahepatic Cholangiocarcinoma",
+          "official_title": "Cryoablation Combined With Lenvatinib Plus QL1706 (Iparomlimab/Tuvonralimab) in Patients With Advanced Intrahepatic Cholangiocarcinoma (CASTLE-ZS-02): A Single-arm, Multi-cohort, Phase 2 Trial",
+          "acronym": "CASTLE-ZS-02",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Fudan University",
+          "conditions": [
+            "Intrahepatic Cholangiocarcinoma (Icc)"
+          ],
+          "interventions": [
+            "QL1706 (bispecific antibody targeting PD-1 and CLTA-4)",
+            "Lenvatinib",
+            "cryoablation"
+          ],
+          "primary_outcomes": [
+            "Objective Response Rate (ORR) according to RECIST 1.1"
+          ],
+          "enrollment": 56,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2025-08-20",
+          "primary_completion": "2027-08-01",
+          "completion": "2027-08-01",
+          "last_update": "2025-08-12",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "QL1706"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  },
+  "f422a9db35c81f5d": {
+    "id": "f422a9db35c81f5d",
+    "title": "赛生药业与美纳里尼宣布新型抗菌药物注射用美罗培南法硼巴坦在中国获批",
+    "score": 6.6,
+    "channel": "china",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [
+          "赛生药业"
+        ],
+        "sponsor_en": [
+          "赛生药业"
+        ]
+      },
+      "note": "注册库无法定位：抽到的检索词只有未映射的中文主体（赛生药业）。CT.gov 不收录中文公司名，需要补映射表或改用中国注册库。"
+    }
+  },
+  "03f9adee93da101c": {
+    "id": "03f9adee93da101c",
+    "title": "FDA approves two additional multiple myeloma indications for talquetamab-tgvs",
+    "score": 8.1,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "positive_data",
+        "basis": "textual",
+        "confidence": 0.5,
+        "evidence": [
+          "疗效数据表述:benefit"
+        ],
+        "caveat": "标题只给出疗效数据，未明确表述是否达到主要终点；两者不可混为一谈"
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "positive_data",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "疗效数据表述:benefit"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：疗效数据积极（未明确是否达到终点）\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：疗效数据表述:benefit",
+    "registry": {
+      "best": {
+        "nct": "NCT05455320",
+        "title": "A Study Comparing Talquetamab in Combination With Daratumumab or in Combination With Daratumumab and Pomalidomide Versus Daratumumab in Combination With Pomalidomide and Dexamethasone in Participants With Multiple Myeloma That Returns After Treatment or is Resistant to Treatment",
+        "official_title": "A Phase 3 Randomized Study Comparing Talquetamab SC in Combination With Daratumumab SC and Pomalidomide (Tal-DP) or Talquetamab SC in Combination With Daratumumab SC (Tal-D) Versus Daratumumab SC, Pomalidomide and Dexamethasone (DPd), in Participants With Relapsed or Refractory Multiple Myeloma Who Have Received at Least 1 Prior Line of Therapy",
+        "acronym": "MonumenTAL-3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Janssen Research & Development, LLC",
+        "conditions": [
+          "Multiple Myeloma"
+        ],
+        "interventions": [
+          "Talquetamab",
+          "Daratumumab",
+          "Pomalidomide",
+          "Dexamethasone"
+        ],
+        "primary_outcomes": [
+          "Progression-Free Survival (PFS)"
+        ],
+        "enrollment": 864,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2022-10-13",
+        "primary_completion": "2027-07-30",
+        "completion": "2028-05-25",
+        "last_update": "2026-11-03",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "United States",
+          "Belgium",
+          "Brazil",
+          "China",
+          "Czechia",
+          "France",
+          "Germany",
+          "Greece",
+          "Israel",
+          "Italy",
+          "Japan",
+          "Netherlands"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT05455320",
+          "title": "A Study Comparing Talquetamab in Combination With Daratumumab or in Combination With Daratumumab and Pomalidomide Versus Daratumumab in Combination With Pomalidomide and Dexamethasone in Participants With Multiple Myeloma That Returns After Treatment or is Resistant to Treatment",
+          "official_title": "A Phase 3 Randomized Study Comparing Talquetamab SC in Combination With Daratumumab SC and Pomalidomide (Tal-DP) or Talquetamab SC in Combination With Daratumumab SC (Tal-D) Versus Daratumumab SC, Pomalidomide and Dexamethasone (DPd), in Participants With Relapsed or Refractory Multiple Myeloma Who Have Received at Least 1 Prior Line of Therapy",
+          "acronym": "MonumenTAL-3",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Janssen Research & Development, LLC",
+          "conditions": [
+            "Multiple Myeloma"
+          ],
+          "interventions": [
+            "Talquetamab",
+            "Daratumumab",
+            "Pomalidomide",
+            "Dexamethasone"
+          ],
+          "primary_outcomes": [
+            "Progression-Free Survival (PFS)"
+          ],
+          "enrollment": 864,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2022-10-13",
+          "primary_completion": "2027-07-30",
+          "completion": "2028-05-25",
+          "last_update": "2026-11-03",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Belgium",
+            "Brazil",
+            "China",
+            "Czechia",
+            "France",
+            "Germany",
+            "Greece",
+            "Israel",
+            "Italy",
+            "Japan",
+            "Netherlands"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT04586426",
+          "title": "A Study of the Combination of Talquetamab and Teclistamab in Participants With Relapsed or Refractory Multiple Myeloma",
+          "official_title": "A Phase 1b/2 Dose Escalation and Expansion Study of the Combination of the Bispecific T Cell Redirection Antibodies Talquetamab and Teclistamab in Participants With Relapsed or Refractory Multiple Myeloma",
+          "acronym": "RedirecTT-1",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE1, PHASE2",
+          "sponsor": "Janssen Research & Development, LLC",
+          "conditions": [
+            "Multiple Myeloma"
+          ],
+          "interventions": [
+            "Talquetamab",
+            "Teclistamab"
+          ],
+          "primary_outcomes": [
+            "Part 1: Number of Participants with Dose Limiting Toxicity (DLT)",
+            "Part 1: Severity of DLT as Assessed by National Cancer Institute Common Terminology Criteria for Adverse Events (NCI-CTCAE)",
+            "Part 2: Number of Participants with Adverse Events (AEs) and Serious Adverse Events (SAEs) as a Measure of Safety and Tolerability",
+            "Part 2: Number of Participants with Adverse Events and SAEs by Severity",
+            "Part 3: Overall Response Rate (ORR)"
+          ],
+          "enrollment": 228,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2020-12-15",
+          "primary_completion": "2025-03-18",
+          "completion": "2026-10-27",
+          "last_update": "2026-01-16",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Australia",
+            "Canada",
+            "Israel",
+            "Japan",
+            "South Korea",
+            "Spain"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06353022",
+          "title": "Minimal Residual Disease-based Strategy With T-Cell Redirector After Treatment With Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone (D-VRd) in Newly Diagnosed Multiple Myeloma",
+          "official_title": "Minimal Residual Disease-based Strategy With T-Cell Redirector After Treatment With Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone (D-VRd) in Newly Diagnosed Multiple Myeloma: A Phase 2 (IFM 2022-01)",
+          "acronym": "IFm2022-01",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Nantes University Hospital",
+          "conditions": [
+            "Multiple Myeloma"
+          ],
+          "interventions": [
+            "Teclistamab",
+            "Talquetamab",
+            "Lenalidomide",
+            "Bortezomib",
+            "Daratumumab",
+            "Dexamethasone"
+          ],
+          "primary_outcomes": [
+            "Rate of sustained MRD negativity (NGS, 10^-5)",
+            "Rate of conversion from positive MRD to negative MRD (NGS, 10^-5)"
+          ],
+          "enrollment": 103,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2024-06-26",
+          "primary_completion": "2028-04-26",
+          "completion": "2030-06-26",
+          "last_update": "2026-03-17",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "France"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [
+          "NCT05455320"
+        ],
+        "drug": [
+          "talquetamab",
+          "Janssen",
+          "daratumumab",
+          "pomalidomide"
+        ],
+        "sponsor": [
+          "Janssen"
+        ],
+        "sponsor_en": [
+          "Janssen"
+        ]
+      },
+      "note": ""
+    }
+  },
+  "ec7ac52ae4c37fc2": {
+    "id": "ec7ac52ae4c37fc2",
+    "title": "Foundayo欧洲同时获批减重和2型糖尿病",
+    "score": 6.0,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "62392ccb3dc89d21": {
+    "id": "62392ccb3dc89d21",
+    "title": "北京康蒂尼药业羟吡非尼酮国内获批上市！乙肝肝纤维化治疗迎来全球首个1类创新药",
+    "score": 8.5,
+    "channel": "china",
+    "verdict": {
+      "textual": {
+        "verdict": "met",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "达到表述:达到主要终点"
+        ]
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "met",
+      "basis": "textual",
+      "confidence": 0.75,
+      "evidence": [
+        "达到表述:达到主要终点"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.75\n证据：达到表述:达到主要终点",
+    "registry": {
+      "best": {
+        "nct": "NCT06422767",
+        "title": "Study to Evaluate the Effect of Bepirovirsen on Cardiac Conduction as Assessed by 12-lead Electrocardiogram in Healthy Volunteers",
+        "official_title": "A Phase 1, Randomized, Double-Blinded, Placebo-Controlled, Parallel Group Study to Evaluate the Effect of Bepirovirsen on Cardiac Conduction as Assessed by 12-lead Electrocardiogram in Healthy Volunteers",
+        "acronym": "",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE1",
+        "sponsor": "GlaxoSmithKline",
+        "conditions": [
+          "Hepatitis B"
+        ],
+        "interventions": [
+          "Bepirovirsen",
+          "Placebo"
+        ],
+        "primary_outcomes": [
+          "Placebo-corrected Change From Baseline (CFB) in QT Interval Corrected by Fridericia's Formula (QTcF) Following Administration of Bepirovirsen Supratherapeutic Single Dose"
+        ],
+        "enrollment": 46,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2024-07-18",
+        "primary_completion": "2025-04-28",
+        "completion": "2025-04-28",
+        "last_update": "2026-07-10",
+        "results_first_post": "2026-07-10",
+        "has_results": true,
+        "countries": [
+          "United States"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT07696520",
+          "title": "Bepirovirsen Liver Biopsy Study",
+          "official_title": "Bepirovirsen Liver Biopsy Study",
+          "acronym": "GSK Biopsy",
+          "status": "NOT_YET_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "National University Health System, Singapore",
+          "conditions": [
+            "HEPATITIS B CHRONIC",
+            "Hepatitis B Chronic Infection"
+          ],
+          "interventions": [
+            "Bepirovirsen",
+            "Liver biopsy",
+            "Optional Liver biopsy"
+          ],
+          "primary_outcomes": [
+            "Functional cure rate after 24 weeks of weekly Bepirovirsen therapy at the end of the study at 72 weeks and 60 weeks for participants on NA therapy and not on NA therapy respectively."
+          ],
+          "enrollment": 30,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2026-07-01",
+          "primary_completion": "2027-12-30",
+          "completion": "2028-04-30",
+          "last_update": "2026-07-10",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "Singapore"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07905157",
+          "title": "A Study to Compare Blood Levels of Bepirovirsen and Safety Using Different Methods of Injecting in Healthy Adult Participants",
+          "official_title": "A Phase 1, Randomized, Open-Label, Parallel-Group, Single-Dose Study to Compare the Pharmacokinetics and Safety of Bepirovirsen When Delivered From a Vial or a 1ml Autoinjector in Healthy Adult Participants",
+          "acronym": "",
+          "status": "NOT_YET_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE1",
+          "sponsor": "GlaxoSmithKline",
+          "conditions": [
+            "Hepatitis B"
+          ],
+          "interventions": [
+            "Bepirovirsen"
+          ],
+          "primary_outcomes": [
+            "Area Under the Concentration-time Curve from Time Zero (pre-dose) up to Day 8 [AUC(0- 8 d)] of Bepirovirsen in Plasma",
+            "Maximum Observed Concentration (Cmax) of Bepirovirsen in plasma"
+          ],
+          "enrollment": 98,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2026-11-03",
+          "primary_completion": "2027-03-25",
+          "completion": "2027-03-30",
+          "last_update": "2026-12-03",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06422767",
+          "title": "Study to Evaluate the Effect of Bepirovirsen on Cardiac Conduction as Assessed by 12-lead Electrocardiogram in Healthy Volunteers",
+          "official_title": "A Phase 1, Randomized, Double-Blinded, Placebo-Controlled, Parallel Group Study to Evaluate the Effect of Bepirovirsen on Cardiac Conduction as Assessed by 12-lead Electrocardiogram in Healthy Volunteers",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE1",
+          "sponsor": "GlaxoSmithKline",
+          "conditions": [
+            "Hepatitis B"
+          ],
+          "interventions": [
+            "Bepirovirsen",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Placebo-corrected Change From Baseline (CFB) in QT Interval Corrected by Fridericia's Formula (QTcF) Following Administration of Bepirovirsen Supratherapeutic Single Dose"
+          ],
+          "enrollment": 46,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2024-07-18",
+          "primary_completion": "2025-04-28",
+          "completion": "2025-04-28",
+          "last_update": "2026-07-10",
+          "results_first_post": "2026-07-10",
+          "has_results": true,
+          "countries": [
+            "United States"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [
+          "NCT05115942"
+        ],
+        "drug": [
+          "Bepirovirsen"
+        ],
+        "sponsor": [
+          "京康蒂尼药业",
+          "着康蒂尼药业",
+          "是康蒂尼药业",
+          "据摩熵医药"
+        ],
+        "sponsor_en": [
+          "京康蒂尼药业",
+          "着康蒂尼药业",
+          "是康蒂尼药业",
+          "据摩熵医药"
+        ]
+      },
+      "note": ""
+    }
+  },
+  "b9bb004a8f9d5eb0": {
+    "id": "b9bb004a8f9d5eb0",
+    "title": "EMA recommends extension of indications for pembrolizumab",
+    "score": 6.6,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT03829332",
+        "title": "Efficacy and Safety Study of Pembrolizumab (MK-3475) With or Without Lenvatinib (MK-7902/E7080) in Adults With Programmed Cell Death-Ligand 1 (PD-L1)-Positive Treatment-naïve Nonsmall Cell Lung Cancer (NSCLC) (MK-7902-007/E7080-G000-314/LEAP-007)",
+        "official_title": "A Phase 3, Randomized, Double-blind Trial of Pembrolizumab (MK-3475) With or Without Lenvatinib (E7080/MK-7902) in Participants With Treatment-naïve, Metastatic Nonsmall Cell Lung Cancer (NSCLC) Whose Tumors Have a Tumor Proportion Score (TPS) Greater Than or Equal to 1% (LEAP-007)",
+        "acronym": "",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Merck Sharp & Dohme LLC",
+        "conditions": [
+          "Non-small Cell Lung Cancer"
+        ],
+        "interventions": [
+          "Pembrolizumab",
+          "Lenvatinib",
+          "Placebo for lenvatinib"
+        ],
+        "primary_outcomes": [
+          "Progression-free Survival (PFS) as Assessed by Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST 1.1)",
+          "Overall Survival (OS)"
+        ],
+        "enrollment": 623,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2019-03-13",
+        "primary_completion": "2021-05-19",
+        "completion": "2024-04-24",
+        "last_update": "2026-02-19",
+        "results_first_post": "2022-06-02",
+        "has_results": true,
+        "countries": [
+          "United States",
+          "Australia",
+          "Canada",
+          "China",
+          "Colombia",
+          "Estonia",
+          "France",
+          "Hungary",
+          "Israel",
+          "Italy",
+          "Japan",
+          "Malaysia"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT03829332",
+          "title": "Efficacy and Safety Study of Pembrolizumab (MK-3475) With or Without Lenvatinib (MK-7902/E7080) in Adults With Programmed Cell Death-Ligand 1 (PD-L1)-Positive Treatment-naïve Nonsmall Cell Lung Cancer (NSCLC) (MK-7902-007/E7080-G000-314/LEAP-007)",
+          "official_title": "A Phase 3, Randomized, Double-blind Trial of Pembrolizumab (MK-3475) With or Without Lenvatinib (E7080/MK-7902) in Participants With Treatment-naïve, Metastatic Nonsmall Cell Lung Cancer (NSCLC) Whose Tumors Have a Tumor Proportion Score (TPS) Greater Than or Equal to 1% (LEAP-007)",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Merck Sharp & Dohme LLC",
+          "conditions": [
+            "Non-small Cell Lung Cancer"
+          ],
+          "interventions": [
+            "Pembrolizumab",
+            "Lenvatinib",
+            "Placebo for lenvatinib"
+          ],
+          "primary_outcomes": [
+            "Progression-free Survival (PFS) as Assessed by Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST 1.1)",
+            "Overall Survival (OS)"
+          ],
+          "enrollment": 623,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2019-03-13",
+          "primary_completion": "2021-05-19",
+          "completion": "2024-04-24",
+          "last_update": "2026-02-19",
+          "results_first_post": "2022-06-02",
+          "has_results": true,
+          "countries": [
+            "United States",
+            "Australia",
+            "Canada",
+            "China",
+            "Colombia",
+            "Estonia",
+            "France",
+            "Hungary",
+            "Israel",
+            "Italy",
+            "Japan",
+            "Malaysia"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT01704287",
+          "title": "Study of Pembrolizumab (MK-3475) Versus Chemotherapy in Participants With Advanced Melanoma (MK-3475-002/P08719/KEYNOTE-002)",
+          "official_title": "Randomized, Phase II Study of Pembrolizumab (MK-3475) Versus Chemotherapy in Patients With Advanced Melanoma (KEYNOTE 002)",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Merck Sharp & Dohme LLC",
+          "conditions": [
+            "Malignant Melanoma"
+          ],
+          "interventions": [
+            "Pembrolizumab",
+            "Carboplatin",
+            "Paclitaxel",
+            "Dacarbazine",
+            "Temozolomide"
+          ],
+          "primary_outcomes": [
+            "Progression-free Survival (PFS) - Initial Treatment Period",
+            "Interim Overall Survival (OS) - Initial Treatment Period",
+            "Final Overall Survival (OS) - Initial Treatment Period"
+          ],
+          "enrollment": 540,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2012-11-20",
+          "primary_completion": "2015-11-16",
+          "completion": "2019-01-31",
+          "last_update": "2020-05-18",
+          "results_first_post": "2017-03-28",
+          "has_results": true,
+          "countries": [],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT02460198",
+          "title": "Study of Pembrolizumab (MK-3475) as Monotherapy in Participants With Previously-Treated Locally Advanced Unresectable or Metastatic Colorectal Cancer (MK-3475-164/KEYNOTE-164)",
+          "official_title": "A Phase II Study of Pembrolizumab (MK-3475) as Monotherapy in Subjects With Previously Treated Locally Advanced Unresectable or Metastatic (Stage IV) Mismatched Repair Deficient or Microsatellite Instability-High Colorectal Carcinoma (KEYNOTE-164)",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Merck Sharp & Dohme LLC",
+          "conditions": [
+            "Colorectal Carcinoma"
+          ],
+          "interventions": [
+            "Pembrolizumab"
+          ],
+          "primary_outcomes": [
+            "Objective Response Rate (ORR) - Response Evaluation Criteria in Solid Tumors 1.1 (RECIST 1.1) Assessed by Central Imaging Vendor"
+          ],
+          "enrollment": 124,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2015-08-25",
+          "primary_completion": "2019-09-09",
+          "completion": "2021-02-19",
+          "last_update": "2023-07-27",
+          "results_first_post": "2020-08-21",
+          "has_results": true,
+          "countries": [],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "pembrolizumab"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  },
+  "3219fcc5a3372ecb": {
+    "id": "3219fcc5a3372ecb",
+    "title": "FDA approves teclistamab for relapsed or refractory multiple myeloma",
+    "score": 6.5,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT05572515",
+        "title": "A Study Comparing Teclistamab Monotherapy Versus Pomalidomide, Bortezomib, Dexamethasone (PVd) or Carfilzomib, Dexamethasone (Kd) in Participants With Relapsed or Refractory Multiple Myeloma",
+        "official_title": "A Phase 3 Randomized Study Comparing Teclistamab Monotherapy Versus Pomalidomide, Bortezomib, Dexamethasone (PVd) or Carfilzomib, Dexamethasone (Kd) in Participants With Relapsed or Refractory Multiple Myeloma Who Have Received 1 to 3 Prior Lines of Therapy, Including an Anti-CD38 Monoclonal Antibody and Lenalidomide",
+        "acronym": "MajesTEC-9",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Janssen Research & Development, LLC",
+        "conditions": [
+          "Multiple Myeloma"
+        ],
+        "interventions": [
+          "Teclistamab",
+          "Pomalidomide",
+          "Bortezomib",
+          "Dexamethasone",
+          "Carfilzomib"
+        ],
+        "primary_outcomes": [
+          "Part 1: Progression-free Survival (PFS)",
+          "Part 2: Number of Participants Reporting Cytokine Release Syndrome (CRS) Cases by Severity"
+        ],
+        "enrollment": 614,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2023-03-29",
+        "primary_completion": "2025-10-13",
+        "completion": "2031-08-31",
+        "last_update": "2026-11-04",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "United States",
+          "Australia",
+          "Austria",
+          "Belgium",
+          "Brazil",
+          "Canada",
+          "China",
+          "Czechia",
+          "Denmark",
+          "France",
+          "Germany",
+          "Greece"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT05572515",
+          "title": "A Study Comparing Teclistamab Monotherapy Versus Pomalidomide, Bortezomib, Dexamethasone (PVd) or Carfilzomib, Dexamethasone (Kd) in Participants With Relapsed or Refractory Multiple Myeloma",
+          "official_title": "A Phase 3 Randomized Study Comparing Teclistamab Monotherapy Versus Pomalidomide, Bortezomib, Dexamethasone (PVd) or Carfilzomib, Dexamethasone (Kd) in Participants With Relapsed or Refractory Multiple Myeloma Who Have Received 1 to 3 Prior Lines of Therapy, Including an Anti-CD38 Monoclonal Antibody and Lenalidomide",
+          "acronym": "MajesTEC-9",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Janssen Research & Development, LLC",
+          "conditions": [
+            "Multiple Myeloma"
+          ],
+          "interventions": [
+            "Teclistamab",
+            "Pomalidomide",
+            "Bortezomib",
+            "Dexamethasone",
+            "Carfilzomib"
+          ],
+          "primary_outcomes": [
+            "Part 1: Progression-free Survival (PFS)",
+            "Part 2: Number of Participants Reporting Cytokine Release Syndrome (CRS) Cases by Severity"
+          ],
+          "enrollment": 614,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2023-03-29",
+          "primary_completion": "2025-10-13",
+          "completion": "2031-08-31",
+          "last_update": "2026-11-04",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Australia",
+            "Austria",
+            "Belgium",
+            "Brazil",
+            "Canada",
+            "China",
+            "Czechia",
+            "Denmark",
+            "France",
+            "Germany",
+            "Greece"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT04586426",
+          "title": "A Study of the Combination of Talquetamab and Teclistamab in Participants With Relapsed or Refractory Multiple Myeloma",
+          "official_title": "A Phase 1b/2 Dose Escalation and Expansion Study of the Combination of the Bispecific T Cell Redirection Antibodies Talquetamab and Teclistamab in Participants With Relapsed or Refractory Multiple Myeloma",
+          "acronym": "RedirecTT-1",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE1, PHASE2",
+          "sponsor": "Janssen Research & Development, LLC",
+          "conditions": [
+            "Multiple Myeloma"
+          ],
+          "interventions": [
+            "Talquetamab",
+            "Teclistamab"
+          ],
+          "primary_outcomes": [
+            "Part 1: Number of Participants with Dose Limiting Toxicity (DLT)",
+            "Part 1: Severity of DLT as Assessed by National Cancer Institute Common Terminology Criteria for Adverse Events (NCI-CTCAE)",
+            "Part 2: Number of Participants with Adverse Events (AEs) and Serious Adverse Events (SAEs) as a Measure of Safety and Tolerability",
+            "Part 2: Number of Participants with Adverse Events and SAEs by Severity",
+            "Part 3: Overall Response Rate (ORR)"
+          ],
+          "enrollment": 228,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2020-12-15",
+          "primary_completion": "2025-03-18",
+          "completion": "2026-10-27",
+          "last_update": "2026-01-16",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Australia",
+            "Canada",
+            "Israel",
+            "Japan",
+            "South Korea",
+            "Spain"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06505369",
+          "title": "Bispecific T-cell Redirectors as Part of First Line Treatment in Transplant Eligible Multiple Myeloma Patients",
+          "official_title": "A Phase II Study Measuring MRD Negativity After Bispecific T-cell Redirectors Talquetamab and Teclistamab Consolidation in Sequence as Part of First Line Treatment in Transplant Eligible Multiple Myeloma Patients",
+          "acronym": "TALTEC",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "North Estonia Medical Centre",
+          "conditions": [
+            "Multiple Myeloma"
+          ],
+          "interventions": [
+            "Daratumumab",
+            "Bortezomib",
+            "Lenalidomide",
+            "Dexamethasone",
+            "Talquetamab",
+            "Teclistamab"
+          ],
+          "primary_outcomes": [
+            "Evaluate efficacy in terms of Minimal Residual Disease (MRD) negative Complete Remission rate by next generation sequencing ( NGS) after completing consolidation with talquetamab and teclistamab.",
+            "Evaluate efficacy in terms of Minimal Residual Disease (MRD) negative Complete Remission rate by Fluorodeoxyglucose Positron Emission Tomography-Computerized Tomography (FDG PET-CT) scan after completing consolidation with talquetamab and teclistamab."
+          ],
+          "enrollment": 50,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2024-06-19",
+          "primary_completion": "2026-11",
+          "completion": "2028-10",
+          "last_update": "2024-07-17",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "Denmark",
+            "Estonia",
+            "Norway"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [
+          "NCT05572515"
+        ],
+        "drug": [
+          "teclistamab",
+          "Janssen",
+          "Teclistamab",
+          "lenalidomide"
+        ],
+        "sponsor": [
+          "Janssen"
+        ],
+        "sponsor_en": [
+          "Janssen"
+        ]
+      },
+      "note": ""
+    }
+  }
+}

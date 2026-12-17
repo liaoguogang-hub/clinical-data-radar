@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-18",
+  "count": 6,
+  "plan": [
+    {
+      "type": "readout",
+      "cluster_key": "drug:f351",
+      "lead_id": "62392ccb3dc89d21",
+      "title": "北京康蒂尼药业羟吡非尼酮国内获批上市！乙肝肝纤维化治疗迎来全球首个1类创新药",
+      "score": 8.5,
+      "channel": "china",
+      "member_ids": [
+        "62392ccb3dc89d21"
+      ],
+      "members": [
+        {
+          "title": "北京康蒂尼药业羟吡非尼酮国内获批上市！乙肝肝纤维化治疗迎来全球首个1类创新药",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_407540",
+          "score": 8.5,
+          "reasoning": "报道同时给出基于III期研究的NMPA上市批准及肝纤维化改善率数字，反映明确监管与临床开发结果；52.85%属于疗效数字，具体统计结论及标签仍需核实。"
+        }
+      ],
+      "reasoning": "报道同时给出基于III期研究的NMPA上市批准及肝纤维化改善率数字，反映明确监管与临床开发结果；52.85%属于疗效数字，具体统计结论及标签仍需核实。",
+      "verify_todo": [
+        "核实III期试验名称、主要终点、p值及置信区间",
+        "核实完整疗效数字和安全性结果",
+        "核实NMPA批准的最终适应症及说明书限制",
+        "核实“全球首个乙肝肝纤维化新药”的比较范围"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    },
+    {
+      "type": "readout",
+      "cluster_key": null,
+      "lead_id": "b5b6869c689a54e7",
+      "title": "SABCS 2026丨齐鲁双创新药亮剑：阿氟色替Ⅲ期口头报告降低67%进展风险，QL1706一线治疗mTNBC ORR达89.7%",
+      "score": 7.5,
+      "channel": "china",
+      "member_ids": [
+        "b5b6869c689a54e7"
+      ],
+      "members": [
+        {
+          "title": "SABCS 2026丨齐鲁双创新药亮剑：阿氟色替Ⅲ期口头报告降低67%进展风险，QL1706一线治疗mTNBC ORR达89.7%",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_407665",
+          "score": 7.5,
+          "reasoning": "标题包含一项III期口头报告的进展风险下降结论及另一项目的一线ORR数据，具有较高数据价值；但可见材料缺少p值、终点定义和完整试验信息。"
+        }
+      ],
+      "reasoning": "标题包含一项III期口头报告的进展风险下降结论及另一项目的一线ORR数据，具有较高数据价值；但可见材料缺少p值、终点定义和完整试验信息。",
+      "verify_todo": [
+        "核实阿氟色替III期试验名称、主要终点、样本量及p值",
+        "核实QL1706所处阶段、入组人群、ORR分析集和对照组结果",
+        "获取SABCS口头报告幻灯或摘要并确认数据来源"
+      ],
+      "flags": [
+        "met",
+        "positive_data"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 2
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:meropenem-vaborbactam",
+      "lead_id": "f422a9db35c81f5d",
+      "title": "赛生药业与美纳里尼宣布新型抗菌药物注射用美罗培南法硼巴坦在中国获批",
+      "score": 6.6,
+      "channel": "china",
+      "member_ids": [
+        "f422a9db35c81f5d"
+      ],
+      "members": [
+        {
+          "title": "赛生药业与美纳里尼宣布新型抗菌药物注射用美罗培南法硼巴坦在中国获批",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_407955",
+          "score": 6.6,
+          "reasoning": "新型抗菌药物在中国获批是注册性临床开发和监管落地的结果，直接关系耐药感染治疗选择；标题未披露支持批准的试验数据，因此只能依据监管获批措辞判定结果，不能替其补充疗效数字。"
+        }
+      ],
+      "reasoning": "新型抗菌药物在中国获批是注册性临床开发和监管落地的结果，直接关系耐药感染治疗选择；标题未披露支持批准的试验数据，因此只能依据监管获批措辞判定结果，不能替其补充疗效数字。",
+      "verify_todo": [
+        "核实药品通用名、适应症、批准日期和监管文件",
+        "核实支持批准的注册试验、样本量及感染类型",
+        "核实关键疗效终点、非劣效界值和安全性结果"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 3
+    },
+    {
+      "type": "landscape",
+      "cluster_key": "target:baff-r",
+      "lead_id": "a1c09898dc879c1f",
+      "title": "从无药可用到首个靶向疗法：诺华Iianalumab获批，干燥综合征迎来“从零到一”",
+      "score": 7.9,
+      "channel": "global",
+      "member_ids": [
+        "a1c09898dc879c1f",
+        "7c87c6945047ed6d",
+        "88416c7af97da3b4"
+      ],
+      "members": [
+        {
+          "title": "从无药可用到首个靶向疗法：诺华Iianalumab获批，干燥综合征迎来“从零到一”",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_407956",
+          "score": 7.9,
+          "reasoning": "标题称干燥综合征迎来首个靶向疗法，且涉及已获批的BAFF-R机制项目，未满足需求和首创性突出，值得深入解读；监管结论来自媒体标题，关键试验统计结果及批准地区仍需核实，发布日期未知。"
+        },
+        {
+          "title": "诺华首创干燥综合征新药获批上市",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_407802",
+          "score": 7.5,
+          "reasoning": "首创干燥综合征靶向药获批具有明确的监管与临床开发价值，且与同批BAFF-R获批信息应合并解读；目前仅能依据标题判断监管结果，支持批准的终点、效应量和批准地区尚不明确。"
+        },
+        {
+          "title": "FDA批准首个BAFF-R单抗上市",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_407950",
+          "score": 7.4,
+          "reasoning": "标题明确称FDA批准首个BAFF-R单抗上市，兼具监管结果和机制首创性，属于值得跟踪的临床开发节点；批准结论来自媒体标题，尚缺原始监管文件、适应症和关键试验统计结果，且发布日期未知。"
+        }
+      ],
+      "reasoning": "标题称干燥综合征迎来首个靶向疗法，且涉及已获批的BAFF-R机制项目，未满足需求和首创性突出，值得深入解读；监管结论来自媒体标题，关键试验统计结果及批准地区仍需核实，发布日期未知。",
+      "_idx": 4
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:talquetamab",
+      "lead_id": "03f9adee93da101c",
+      "title": "FDA approves two additional multiple myeloma indications for talquetamab-tgvs",
+      "score": 8.1,
+      "channel": "global",
+      "member_ids": [
+        "03f9adee93da101c"
+      ],
+      "members": [
+        {
+          "title": "FDA approves two additional multiple myeloma indications for talquetamab-tgvs",
+          "url": "https://www.esmo.org/insights-by-esmo/all-news/fda-approves-two-additional-multiple-myeloma-indications-for-talquetamab-tgvs",
+          "score": 8.1,
+          "reasoning": "FDA新增两项多发性骨髓瘤适应症并授予部分传统批准，属于明确且覆盖关键注册证据的监管进展；依据是监管批准，而非本条材料内重新核验的统计结论。"
+        }
+      ],
+      "reasoning": "FDA新增两项多发性骨髓瘤适应症并授予部分传统批准，属于明确且覆盖关键注册证据的监管进展；依据是监管批准，而非本条材料内重新核验的统计结论。",
+      "verify_todo": [
+        "核实FDA官方批准公告和两项适应症的完整标签",
+        "核实MonumenTAL-3及其他关键试验的主要终点、效应量和统计结果",
+        "核实既往治疗线数要求及感染等重要安全性信息"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 5
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:sonrotoclax",
+      "lead_id": "6c54314db62abfee",
+      "title": "EMA recommends granting a conditional marketing authorisation for sonrotoclax",
+      "score": 8.0,
+      "channel": "global",
+      "member_ids": [
+        "6c54314db62abfee"
+      ],
+      "members": [
+        {
+          "title": "EMA recommends granting a conditional marketing authorisation for sonrotoclax",
+          "url": "https://www.esmo.org/insights-by-esmo/all-news/ema-recommends-granting-a-conditional-marketing-authorisation-for-sonrotoclax",
+          "score": 8.0,
+          "reasoning": "CHMP建议给予有条件上市许可，是基于既有临床证据的明确监管进展；依据是EMA科学结论而非本条材料中的重新统计验证。"
+        }
+      ],
+      "reasoning": "CHMP建议给予有条件上市许可，是基于既有临床证据的明确监管进展；依据是EMA科学结论而非本条材料中的重新统计验证。",
+      "verify_todo": [
+        "核实CHMP意见及有条件上市许可的最终状态",
+        "核实支撑许可的关键试验名称、主要终点和统计结果",
+        "核实附条件要求、确认性研究计划及BCL-2抑制剂竞争格局"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 6
+    }
+  ]
+}
