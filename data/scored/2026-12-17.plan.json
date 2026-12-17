@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-17",
+  "count": 6,
+  "plan": [
+    {
+      "type": "readout",
+      "cluster_key": null,
+      "lead_id": "5b9c7ff8764eed49",
+      "title": "三阴性乳腺癌一线治疗重要突破！NEJM（IF:84)｜复旦大学邵志敏/王中华：牵头开展国产ADC药物Ⅲ期临床研究，实现中位无进展生存期翻倍",
+      "score": 8.4,
+      "channel": "china",
+      "member_ids": [
+        "5b9c7ff8764eed49"
+      ],
+      "members": [
+        {
+          "title": "三阴性乳腺癌一线治疗重要突破！NEJM（IF:84)｜复旦大学邵志敏/王中华：牵头开展国产ADC药物Ⅲ期临床研究，实现中位无进展生存期翻倍",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_407081",
+          "score": 8.4,
+          "reasoning": "标题报告国产ADC在三阴性乳腺癌III期实现PFS改善，并指向NEJM正式发表，具备高优先级临床读出价值；依据是标题给出的终点成功结论，但具体HR、置信区间和p值尚需核实。发布日期未知。"
+        }
+      ],
+      "reasoning": "标题报告国产ADC在三阴性乳腺癌III期实现PFS改善，并指向NEJM正式发表，具备高优先级临床读出价值；依据是标题给出的终点成功结论，但具体HR、置信区间和p值尚需核实。发布日期未知。",
+      "verify_todo": [
+        "核实ADC名称、试验编号、样本量和主要终点定义",
+        "核实PFS的HR、置信区间、p值及成熟随访时间",
+        "核实OS成熟度、安全性和各组基线特征",
+        "确认论文的正式发表状态而非会议或媒体转述"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    },
+    {
+      "type": "milestone",
+      "cluster_key": "drug:f351",
+      "lead_id": "62392ccb3dc89d21",
+      "title": "北京康蒂尼药业羟吡非尼酮国内获批上市！乙肝肝纤维化治疗迎来全球首个1类创新药",
+      "score": 7.2,
+      "channel": "china",
+      "member_ids": [
+        "62392ccb3dc89d21"
+      ],
+      "members": [
+        {
+          "title": "北京康蒂尼药业羟吡非尼酮国内获批上市！乙肝肝纤维化治疗迎来全球首个1类创新药",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_407540",
+          "score": 7.2,
+          "reasoning": "国产创新药获得NMPA上市批准，且报道提及随机Ⅲ期数据，属于具有监管和临床双重价值的重要进展。现有材料依据的是52.85%肝纤维化改善率这一疗效数字，并非摘录中明确披露的统计结论。"
+        }
+      ],
+      "reasoning": "国产创新药获得NMPA上市批准，且报道提及随机Ⅲ期数据，属于具有监管和临床双重价值的重要进展。现有材料依据的是52.85%肝纤维化改善率这一疗效数字，并非摘录中明确披露的统计结论。",
+      "verify_todo": [
+        "核实随机Ⅲ期试验的主要终点定义、统计检验结果及完整样本量",
+        "核实NMPA批准的完整适应症和处方信息",
+        "核实“全球首个”和“1类创新药”官方表述"
+      ],
+      "flags": [
+        "positive_data"
+      ],
+      "endpoint_verdict": "positive_data",
+      "_idx": 2
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:snc116",
+      "lead_id": "a843fa90ca96e911",
+      "title": "先博生物 CD19 靶向体内 CAR-T 入选口头报告，最长 CR 已维持超过一年 | 2026 ASH",
+      "score": 6.0,
+      "channel": "china",
+      "member_ids": [
+        "a843fa90ca96e911"
+      ],
+      "members": [
+        {
+          "title": "先博生物 CD19 靶向体内 CAR-T 入选口头报告，最长 CR 已维持超过一年 | 2026 ASH",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_407348",
+          "score": 6.0,
+          "reasoning": "首次人体研究获ASH口头报告资格，且体内生成T细胞给药方式具有较高技术首创性，构成本土临床开发的重要信号。现有证据主要是最长完全缓解持续时间等疗效数字，缺少样本量、完整缓解率及安全性统计。"
+        }
+      ],
+      "reasoning": "首次人体研究获ASH口头报告资格，且体内生成T细胞给药方式具有较高技术首创性，构成本土临床开发的重要信号。现有证据主要是最长完全缓解持续时间等疗效数字，缺少样本量、完整缓解率及安全性统计。",
+      "verify_todo": [
+        "核实ASH摘要、试验注册号和入组人数",
+        "核实CR率、缓解持续时间、MRD及细胞因子释放综合征数据",
+        "核实单臂研究设计及后续对照开发计划"
+      ],
+      "flags": [
+        "positive_data",
+        "single_arm",
+        "surrogate"
+      ],
+      "endpoint_verdict": "positive_data",
+      "_idx": 3
+    },
+    {
+      "type": "landscape",
+      "cluster_key": "drug:elranatamab",
+      "lead_id": "f8bedc5059a3d35d",
+      "title": "Single-Agent Bispecific Antibody for R/R Myeloma Improves PFS Versus Combination",
+      "score": 8.5,
+      "channel": "global",
+      "member_ids": [
+        "f8bedc5059a3d35d",
+        "8dbd5f0d2989d009"
+      ],
+      "members": [
+        {
+          "title": "Single-Agent Bispecific Antibody for R/R Myeloma Improves PFS Versus Combination",
+          "url": "https://www.medpagetoday.com/meetingcoverage/ashhematology/124320",
+          "score": 8.5,
+          "reasoning": "会议报道给出单药相较联合方案的PFS优势，明确基于疾病进展风险下降近60%的比较性结果，属于高价值Ⅲ期读出。标题语境支持主要比较结论，但PFS的统计显著性、样本量和效应量仍需原始会议材料确认。"
+        },
+        {
+          "title": "<![CDATA[Elranatamab Monotherapy Tops Standard Combos for PFS in Anti-CD38–Exposed R/R Myeloma]]>",
+          "url": "https://www.onclive.com/view/elranatamab-monotherapy-tops-standard-combos-for-pfs-in-anti-cd38-exposed-r-r-myeloma",
+          "score": 8.2,
+          "reasoning": "标题明确报告单药方案在PFS上优于标准联合方案，具有较强临床决策价值。虽然缺少摘要正文，但“tops standard combos”支持比较性结论，统计显著性及效应量仍需会议材料核实。"
+        }
+      ],
+      "reasoning": "会议报道给出单药相较联合方案的PFS优势，明确基于疾病进展风险下降近60%的比较性结果，属于高价值Ⅲ期读出。标题语境支持主要比较结论，但PFS的统计显著性、样本量和效应量仍需原始会议材料确认。",
+      "_idx": 4
+    },
+    {
+      "type": "landscape",
+      "cluster_key": "target:tl1a",
+      "lead_id": "e0da63c7f5261fae",
+      "title": "默沙东TL1A单抗tulisokibart两项Ⅲ期临床告捷，溃疡性结肠炎缓解率冲至24.9%",
+      "score": 6.8,
+      "channel": "global",
+      "member_ids": [
+        "e0da63c7f5261fae",
+        "dcf5abf352f7cd77",
+        "5c4d6ce40c5ab90b"
+      ],
+      "members": [
+        {
+          "title": "默沙东TL1A单抗tulisokibart两项Ⅲ期临床告捷，溃疡性结肠炎缓解率冲至24.9%",
+          "url": "https://www.pharnexcloud.com/zixun/sx_407539",
+          "score": 6.8,
+          "reasoning": "两项Ⅲ期临床被报道为取得阳性结果，阶段和潜在市场影响均较高。标题中的24.9%缓解率是疗效数字，但“临床告捷”构成明确措辞的结论，仍需原始顶线公告或会议报告核实统计结果。"
+        },
+        {
+          "title": "默沙东TL1A治疗UC三期成功",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_407241",
+          "score": 6.4,
+          "reasoning": "标题明确报告TL1A靶向药在溃疡性结肠炎III期取得成功，属于可能改变该靶点竞争格局的高优先级读出；依据是“成功”的文字结论，而非可复核的p值或置信区间。发布日期未知，需补齐试验和统计细节。"
+        },
+        {
+          "title": "Merck's anti-TL1A drug succeeds in Phase 3 UC study, fails mid-stage arthritis trial",
+          "url": "https://endpoints.news/mercks-anti-tl1a-drug-succeeds-in-phase-3-uc-study-fails-mid-stage-arthritis-trial/",
+          "score": 6.3,
+          "reasoning": "同一候选物在关键Ⅲ期溃疡性结肠炎试验中成功、同时在中期关节炎试验中失败，呈现分化且行业影响较大的结果。当前依据是公司顶线信息的媒体措辞，而非完整统计结果，因此给予可信度扣减。"
+        }
+      ],
+      "reasoning": "两项Ⅲ期临床被报道为取得阳性结果，阶段和潜在市场影响均较高。标题中的24.9%缓解率是疗效数字，但“临床告捷”构成明确措辞的结论，仍需原始顶线公告或会议报告核实统计结果。",
+      "_idx": 5
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:mosunetuzumab",
+      "lead_id": "2bd956b7d144d850",
+      "title": "<![CDATA[Mosunetuzumab Plus Lenalidomide Tops Rituximab Combo for PFS in R/R Follicular Lymphoma]]>",
+      "score": 8.1,
+      "channel": "global",
+      "member_ids": [
+        "2bd956b7d144d850"
+      ],
+      "members": [
+        {
+          "title": "<![CDATA[Mosunetuzumab Plus Lenalidomide Tops Rituximab Combo for PFS in R/R Follicular Lymphoma]]>",
+          "url": "https://www.onclive.com/view/mosunetuzumab-plus-lenalidomide-tops-rituximab-combo-for-pfs-in-r-r-follicular-lymphoma",
+          "score": 8.1,
+          "reasoning": "标题报告新联合方案在PFS上优于现有联合方案，属于直接影响复发难治性滤泡性淋巴瘤治疗选择的比较性结果。当前依据为明确措辞的比较结论，尚需核实统计量、样本量和安全性。"
+        }
+      ],
+      "reasoning": "标题报告新联合方案在PFS上优于现有联合方案，属于直接影响复发难治性滤泡性淋巴瘤治疗选择的比较性结果。当前依据为明确措辞的比较结论，尚需核实统计量、样本量和安全性。",
+      "verify_todo": [
+        "核实试验名称、阶段、分组及样本量",
+        "核实PFS效应量、置信区间和统计检验",
+        "核实不良事件及是否达到预设主要终点"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 6
+    }
+  ]
+}
