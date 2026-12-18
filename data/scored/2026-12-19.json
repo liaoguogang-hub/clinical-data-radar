@@ -1,0 +1,2146 @@
+[
+  {
+    "id": "579e5c531aeaa217",
+    "score": 7.9,
+    "channel": "china",
+    "cluster_key": "drug:gc101",
+    "flags": [
+      "positive_data"
+    ],
+    "endpoint_verdict": "positive_data",
+    "verdict_basis": "statistical",
+    "confidence": 0.84,
+    "reasoning": "中国原研TIL疗法在PD-1失败晚期黑色素瘤注册性随机对照中报告ORR和PFS改善，PFS给出HR与P值，具有统计依据；但材料未明确表述预设主要终点是否达到。",
+    "verify_todo": [
+      "核实随机对照试验注册号、分组和样本量",
+      "核实ORR及PFS主要终点定义与多重性控制",
+      "核实是否存在大会报告或正式同行评议全文"
+    ],
+    "article_type": "readout",
+    "title": "PD-1失败的晚期患者有救了！中国原研TIL疗法交出亮眼答卷：客观缓解率飙升至42%！",
+    "url": "https://bydrug.pharmcube.com/news/detail/d6b6294a1d9b20a78338dd0eb755db02",
+    "sources": [
+      "pharmcube"
+    ],
+    "content": "2026 年美国ASCO年会上，中国团队公布了振奋人心的研究成果： 全球首个针对晚期黑色素瘤 TIL 疗法的注册性随机对照试验 ——第一次，把细胞和化疗放上同一台天平称量，曾被判定\"没药了\"的中国病人有救了。 PD-1 已经失效、全身多处转移、能用的药几乎用尽——对晚期黑色素瘤患者来说，这曾是治疗单上最沉的一行字：化疗的客观缓解率只有 6.1%，10 个人里难得有 1 个肿瘤缩小。 2026 年美国ASCO年会上交出的一份中国数据鼓舞人心：由上海君赛生物自主研发的 GC101 TIL 疗法（诺吉仑赛，Nolgileucel），在这群 PD-1 抗体治疗失败的患者中，把客观缓解率从 6.1% 拉到 42.0% ，把中位无进展生存期从 1.6 个月拉到 4.3 个月 （HR=0.43，P=0.0002），疾病进展或死亡风险 降低 57% 。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-19T00:00:00+00:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "2a22538670484f28",
+    "score": 7.7,
+    "channel": "global",
+    "cluster_key": "drug:cagrisema",
+    "flags": [],
+    "endpoint_verdict": "met",
+    "verdict_basis": "textual",
+    "confidence": 0.9,
+    "reasoning": "监管批准构成完整的临床开发结果，且报道指向首个获批的双靶点减重组合；但未提供关键注册研究的减重幅度、达标率或安全性统计。",
+    "verify_todo": [
+      "核实FDA批准日期、完整适应症和处方信息",
+      "核实支撑批准的试验名称、主要与次要终点及关键结果",
+      "核实是否为全球首个获批的该类双靶点组合"
+    ],
+    "article_type": "milestone",
+    "title": "全球首款！诺和诺德减重新药获批上市",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_408517",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "当地时间 12 月 17 日，诺和诺德宣布，美国 FDA 已经批准 CagriSema （Cagrilintide 2.4 mg+司美格鲁肽 2.4 mg） 上市，适应症为：配合低热量饮食与运动， 用于成人肥胖患者/超重且合并至少一项体重相关合并症的患者 ，帮助减重并长期维持体重。 新闻稿称， CagriSema 是 全球首款 用于减重的 GLP-1 与胰淀素肽双重组合疗法 。 CagriSema 是一种每周一次给药的在研复方制剂，由 GLP-1 受体激动剂司美格鲁肽和长效胰淀素类似物 Cagrilintide 组成。\n<END>\n*版权声明：本网站所转载的文章，均来自互联网，旨在传递更多信息。鉴于互联网的开放性和文章创作的复杂性，我们无法保证所转载的所有文章均已获得原作者的明确授权。如果您是原作者或拥有相关权益，请与我们联系，我们将立即删除未经授权的文章。本网站转载文章仅为方便读者查阅和了解相关信息，并不代表我们认同其观点和内容。读者应自行判断和鉴别转载文章的真实性、合法性和有效性。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-18T09:18:00+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "63418b4ad57ffcd7",
+    "score": 7.5,
+    "channel": "global",
+    "cluster_key": "drug:cagrisema",
+    "flags": [],
+    "endpoint_verdict": "met",
+    "verdict_basis": "textual",
+    "confidence": 0.9,
+    "reasoning": "FDA批准是CagriSema注册开发的关键结果，属于新的双靶点减重类别；但报道重点落在定价和商业上市，缺少可核查的疗效统计细节。",
+    "verify_todo": [
+      "核实FDA批准文件及完整适应症",
+      "核实支撑批准的减重试验主要终点、效果量和停药率",
+      "核实上市定价信息与报道是否一致"
+    ],
+    "article_type": "milestone",
+    "title": "Updated: Novo wins approval for CagriSema, gets aggressive on pricing",
+    "url": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
+    "sources": [
+      "endpoint"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "Novo’s new obesity drug CagriSema secured FDA approval on Thursday, and the drugmaker is banking on competitive pricing and telehealth providers to kick off the launch. But puzzlingly it will allow other providers to sell ...",
+    "lang": "en",
+    "published": "2026-12-17T22:48:45+00:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "3219fcc5a3372ecb",
+    "score": 7.4,
+    "channel": "global",
+    "cluster_key": "drug:teclistamab",
+    "flags": [
+      "met",
+      "stale"
+    ],
+    "endpoint_verdict": "met",
+    "verdict_basis": "textual",
+    "confidence": 0.9,
+    "reasoning": "归入全球栏目；FDA基于随机MajesTEC-9研究批准既有BCMA双抗扩展至RRMM，属于有明确监管结论的临床进展；现有依据是监管决定而非素材中的原始p值，且事件已超过一周。",
+    "verify_todo": [
+      "核实MajesTEC-9的样本量、随机方案及主要终点统计结果",
+      "提取PFS、缓解持续时间和安全性效应量",
+      "确认FDA正式批准文件、标签人群和日期"
+    ],
+    "article_type": "milestone",
+    "title": "FDA approves teclistamab for relapsed or refractory multiple myeloma",
+    "url": "https://www.esmo.org/insights-by-esmo/all-news/fda-approves-teclistamab-for-relapsed-or-refractory-multiple-myeloma",
+    "sources": [
+      "esmo_news"
+    ],
+    "content": "Evidence for efficacy is based on the results from the MajesTEC-9 study\nOn 10 December 2026, the US Food and Drug Administration (FDA) approved teclistamab (Tecvayli, Janssen Biotech, Inc.) as monotherapy for adult patients with relapsed or refractory multiple myeloma (RRMM) who have received either one prior line of therapy including an immunomodulatory agent and an anti-CD38 monoclonal antibody, or two or more prior lines of therapy including a proteasome inhibitor, an immunomodulatory agent, and an anti-CD38 monoclonal antibody. Teclistamab is a bispecific B-cell maturation antigen (BCMA)-directed CD3 T-cell engager initially approved in 2022.\nEfficacy was evaluated in MajesTEC-9 (NCT05572515), a randomised, open-label, multicentre study conducted in adults with RRMM. The trial included patients who had previously received one to three prior lines of therapy including an anti-CD38 monoclonal antibody and lenalidomide. A total of 593 patients were randomised: 296 to teclistamab and 297 to the control arm, which consisted of investigator’s choice of either pomalidomide, bortezomib, and dexamethasone (PVd) or carfilzomib and dexamethasone (Kd).\nThe major efficacy outcome measure was progression-free survival (PFS) by independent review committee assessment based on International Myeloma Working Group 2016 criteria. An additional efficacy outcome measure was overall survival (OS). Median PFS was not reached (NR, 95% confidence interval [CI] 26.3, not estimable [NE]) in the teclistamab arm and was 8.2 months (95% CI 7.0, 9.4) in the control arm (hazard ratio [HR] 0.29, 95% CI 0.23, 0.38; p-value < 0.0001). Median OS was NR (95% CI NE, NE) in the teclistamab arm and NR (95% CI NE, NE) in the control arm (HR 0.60, 95% CI 0.43, 0.83; p-value = 0.0020).\nThe prescribing information for Tecvayli includes a Boxed Warning for life-threatening or fatal cytokine release syndrome (CRS) and neurologic toxicity, including immune effector cell-associated neurotoxicity (ICANS). Tecvayli is available only through a restricted programme under a Risk Evaluation and Mitigation Strategy (REMS), called the Tecvayli-Talvey REMS.\nThe prescribing information includes warnings and precautions for hepatotoxicity, infections, neutropenia, hypersensitivity and other administration reactions, and embryo-foetal toxicity.\nSee the prescribing information for the recommended dose schedule for teclistamab.\nThis review was conducted under Project Orbis , an initiative of the FDA’s Oncology Center of Excellence (OCE) . Project Orbis provides a framework for concurrent submission and review of oncology drugs among international partners. For this review, FDA collaborated with the Australian Therapeutic Goods Administration and Health Canada. The applications may be undergoing the submission process or still be under review at the other regulatory agencies.\nThis review used the Assessment Aid , a voluntary submission from the applicant to facilitate the FDA’s assessment. The FDA approved this application 1 month ahead of the FDA goal date.\nTeclistamab received orphan drug designation.\nHealthcare professionals should report all serious adverse events suspected to be associated with the use of any medicine and device to FDA’s MedWatch Reporting System.\nFor assistance with single-patient INDs for investigational oncology products, healthcare professionals may contact OCE’s Project Facilitate .",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "en",
+    "published": "2026-12-10T08:00:00Z",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "e07292ad73dfed77",
+    "score": 7.0,
+    "channel": "global",
+    "cluster_key": "drug:sozinibercept",
+    "flags": [
+      "failed"
+    ],
+    "endpoint_verdict": "missed",
+    "verdict_basis": "textual",
+    "confidence": 0.86,
+    "reasoning": "Lancet通信明确讨论两项III期试验未显示疗效，依据是失败结论而非仅疗效数字；两项注册性试验失败本身具有赛道意义。",
+    "verify_todo": [
+      "核实两项试验各自的主要终点、样本量及完整统计结果",
+      "核实sozinibercept的适应症和后续开发状态"
+    ],
+    "article_type": "halt",
+    "title": "[Correspondence] Results of the COAST and ShORe trials of sozinibercept (OPT-302)",
+    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02444-X/fulltext?rss=yes",
+    "sources": [
+      "lancet"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "Clinical trial results are scientifically valuable, even when trials fail to show efficacy. The phase 3 COAST (NCT04757636) and ShORe (NCT04757610) trials provide an important example.",
+    "lang": "en",
+    "published": "2026-12-19T00:00:00+00:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "6ea9aa3ffb764aee",
+    "score": 7.0,
+    "channel": "global",
+    "cluster_key": "drug:epcoritamab-loncastuximab",
+    "flags": [
+      "met"
+    ],
+    "endpoint_verdict": "met",
+    "verdict_basis": "textual",
+    "confidence": 0.76,
+    "reasoning": "归入全球栏目；标题以“beat R-GemOx”明确给出两种Ⅲ期联合方案优于对照的结论，属于值得深挖的临床读出，但当前依据是会议报道措辞而非可见的p值或置信区间。",
+    "verify_todo": [
+      "核对两项试验的注册号、主要终点、统计层级及预设检验",
+      "核实疗效效应量、置信区间和安全性数据",
+      "确认是否在ASH进行口头报告及披露完整数据"
+    ],
+    "article_type": "readout",
+    "title": "<![CDATA[Epcoritamab, Loncastuximab Combos Beat R-GemOx in R/R DLBCL at ASH]]>",
+    "url": "https://www.targetedonc.com/view/epcoritamab-loncastuximab-r-gemox-phase-3-relapsed-dlbcl",
+    "sources": [
+      "targeted_oncology"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "en",
+    "published": "2026-12-15T17:00:00+00:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "4995581eef61b2f3",
+    "score": 6.8,
+    "channel": "global",
+    "cluster_key": "drug:daratumumab",
+    "flags": [],
+    "endpoint_verdict": "met",
+    "verdict_basis": "textual",
+    "confidence": 0.74,
+    "reasoning": "标题明确报告AURIGA最终数据中达雷妥尤单抗联合来那度胺延长多发性骨髓瘤PFS，属于注册性研究的疗效读出；但缺少正文、效应量、P值及终点定义。",
+    "verify_todo": [
+      "核实AURIGA的试验阶段、样本量、主要终点和P值",
+      "核实报道所指最终分析是否为预设分析",
+      "确认达雷妥尤单抗与来那度胺在队列中的具体方案"
+    ],
+    "article_type": "readout",
+    "title": "<![CDATA[Final AURIGA Data: Daratumumab Plus Lenalidomide Extends Myeloma PFS]]>",
+    "url": "https://www.targetedonc.com/view/final-auriga-daratumumab-lenalidomide-maintenance-myeloma-pfs",
+    "sources": [
+      "targeted_oncology"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "en",
+    "published": "2026-12-18T16:00:00+00:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "517ce3817adbdd12",
+    "score": 6.8,
+    "channel": "global",
+    "cluster_key": "drug:casgevy",
+    "flags": [
+      "small_n"
+    ],
+    "endpoint_verdict": "positive_data",
+    "verdict_basis": "numeric",
+    "confidence": 0.82,
+    "reasoning": "Nature Medicine报道的两项III期研究给出长期疗效数字，包括可评价患者中无严重血管闭塞事件及输血脱离比例；但现有材料主要是计数结果，未提供P值或置信区间。",
+    "verify_todo": [
+      "核实两项III期研究的主要终点是否均按预设统计分析达到",
+      "提取完整样本量、事件率、置信区间和P值",
+      "核实死亡病例的原因归因及长期随访完整性"
+    ],
+    "article_type": "readout",
+    "title": "福泰制药CRISPR疗法Casgevy：45例可评价镰状细胞病患者达标，地中海贫血患者脱离输血",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_408528",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "福泰制药与CRISPR Therapeutics公司公布的最终结果里，45名可评价的镰状细胞病患者，全部在至少一年里没有再发生严重血管闭塞危象；另一项研究里，56例输血依赖型地中海贫血患者有55例脱离了输血。 这是12月15日《自然·医学》背靠背刊出的两项III期研究，把CRISPR基因编辑疗法Casgevy的长期疗效摆上了台面。 46例患者接受输注，其中45例进入延长研究，1例因COVID-19相关呼吸衰竭死亡、被判定为不可评价。\n<END>\n*版权声明：本网站所转载的文章，均来自互联网，旨在传递更多信息。鉴于互联网的开放性和文章创作的复杂性，我们无法保证所转载的所有文章均已获得原作者的明确授权。如果您是原作者或拥有相关权益，请与我们联系，我们将立即删除未经授权的文章。本网站转载文章仅为方便读者查阅和了解相关信息，并不代表我们认同其观点和内容。读者应自行判断和鉴别转载文章的真实性、合法性和有效性。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-18T06:58:00+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "e0da63c7f5261fae",
+    "score": 6.6,
+    "channel": "global",
+    "cluster_key": "drug:tulisokibart",
+    "flags": [
+      "met",
+      "positive_data"
+    ],
+    "endpoint_verdict": "met",
+    "verdict_basis": "textual",
+    "confidence": 0.77,
+    "reasoning": "两项III期溃疡性结肠炎试验被描述为告捷并给出24.9%缓解率，属于注册性积极读出；但摘要缺少P值、置信区间及各试验终点细节。",
+    "verify_todo": [
+      "核实两项III期试验的登记号、主要终点和P值",
+      "核实24.9%缓解率对应的治疗组、观察时间及对照结果",
+      "确认公司所称两项试验告捷是否均达到各自主要终点"
+    ],
+    "article_type": "readout",
+    "title": "默沙东TL1A单抗tulisokibart两项Ⅲ期临床告捷，溃疡性结肠炎缓解率冲至24.9%",
+    "url": "https://www.pharnexcloud.com/zixun/sx_407539",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "tulisokibart*点击下方数字查看更多药品相关数据\n全球药物研发信息\n1条\n中国药品审评信息\n16条\n中国药品批文\n药品招投标\n全球临床试验\n15条\n中国临床试验\n6条\n一致性评价\n美国FDA批准药品\n查看更多\n默沙东*点击下方数字查看更多企业相关数据\n全球药物研发信息\n947条\n中国药品审评信息\n2548条\n中国药品批文\n1条\n药品招投标\n6611条\n全球临床试验\n4710条\n中国临床试验\n244条\n一致性评价\n美国FDA批准药品\n31条\n医药投融资\n药物集中采购\n境内外生产药品备案信息\n查看更多\n<END>\n*声明：本文由入驻摩熵医药的相关人员撰写或转载，观点仅代表作者本人，不代表摩熵医药的立场。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-17T09:47:50+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "61fe44a90317c41d",
+    "score": 6.6,
+    "channel": "china",
+    "cluster_key": "drug:羟吡非尼酮",
+    "flags": [
+      "met"
+    ],
+    "endpoint_verdict": "met",
+    "verdict_basis": "textual",
+    "confidence": 0.45,
+    "reasoning": "羟吡非尼酮获批上市是明确且具有同类差异化的监管结论，但依据是监管批准而非标题中的统计结论，仍需回溯支持性临床试验。发布日期未知，需核实慢乙肝肝纤维化及早期肝硬化的适用范围和关键终点。",
+    "verify_todo": [
+      "核实康先瑞与羟吡非尼酮的对应关系、剂型及适应证边界",
+      "核实关键注册试验的样本量、主要终点、统计结果和随访时间",
+      "核实与现有抗乙肝及抗纤维化疗法的比较依据",
+      "核实“全球首个”声明及监管批准日期"
+    ],
+    "article_type": "readout",
+    "title": "超级重磅！慢乙肝肝维化及早期肝硬化治疗药羟吡非尼酮胶囊（康先瑞）获批上市",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_408346",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "e0f837bc944adad9",
+    "score": 6.5,
+    "channel": "china",
+    "cluster_key": "drug:羟吡非尼酮",
+    "flags": [
+      "met"
+    ],
+    "endpoint_verdict": "met",
+    "verdict_basis": "textual",
+    "confidence": 0.45,
+    "reasoning": "在华上市批准构成明确的监管结果，依据是监管批准而非标题中可见的试验统计结论；若“全球首个乙肝肝纤维化新药”属实，其首创性和差异化值得重点报道。发布日期未知，需核实药品身份、关键试验数据及首创声明。",
+    "verify_todo": [
+      "核实获批药物是否确为羟吡非尼酮及具体适应证",
+      "核实支持批准的注册研究、样本量、主要终点和统计结果",
+      "核实“全球首个抗肝纤维化药物”声明的比较范围",
+      "核实NMPA批准日期及标签中的疗效数据"
+    ],
+    "article_type": "readout",
+    "title": "全球首个乙肝肝纤维化新药在华获批上市",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_408345",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "3035bdee9ce83d48",
+    "score": 6.4,
+    "channel": "china",
+    "cluster_key": "drug:羟吡非尼酮",
+    "flags": [
+      "met"
+    ],
+    "endpoint_verdict": "met",
+    "verdict_basis": "textual",
+    "confidence": 0.4,
+    "reasoning": "国内上市批准构成明确监管结果，依据是监管批准而非公开的终点统计结论；“全球首个乙肝抗纤新药”的标题主张具有较强首创性线索。发布日期未知，需确认是否与羟吡非尼酮条目为同一事件并回溯关键试验。",
+    "verify_todo": [
+      "核实该药是否确为羟吡非尼酮及批准日期",
+      "核实支持批准的抗纤维化主要终点、统计结果和随访期",
+      "核实“全球首个”声明及与海外竞品的比较依据",
+      "核实批准适应证和安全性结果"
+    ],
+    "article_type": "readout",
+    "title": "全球首个乙肝抗纤新药国内获批",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_408213",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "5e255b9a5e255b9c",
+    "score": 6.3,
+    "channel": "global",
+    "cluster_key": "trial:racer-knee",
+    "flags": [
+      "failed"
+    ],
+    "endpoint_verdict": "missed",
+    "verdict_basis": "textual",
+    "confidence": 0.8,
+    "reasoning": "Lancet通信明确指出机器人辅助全膝置换相对传统器械未见临床上有意义的获益，但材料未给出主要终点的统计量和样本量。",
+    "verify_todo": [
+      "核实RACER-Knee的试验设计、样本量、主要终点及置信区间",
+      "核实通信所指原始研究是否已正式发表"
+    ],
+    "article_type": "readout"
+  },
+  {
+    "id": "95d6514c62e51bbe",
+    "score": 6.3,
+    "channel": "global",
+    "cluster_key": "drug:intismeran-autogene",
+    "flags": [
+      "positive_data"
+    ],
+    "endpoint_verdict": "partial",
+    "verdict_basis": "textual",
+    "confidence": 0.82,
+    "reasoning": "II期中期分析明确达到预设疗效阈值并支持扩展项目，属于统计性中期结论；但方案规定的最终疗效分析尚未完成，不能等同于主要终点最终达到。",
+    "verify_todo": [
+      "核实中期分析阈值、样本量和P值",
+      "核实无进展生存或无复发生存的效应量及置信区间",
+      "确认中期分析是否有独立数据监查机构及多重性控制"
+    ],
+    "article_type": "readout",
+    "title": "Moderna股价大涨！个性化肿瘤mRNA疫苗在尿路上皮癌II期试验中释放积极信号",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_408370",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "当地时间12月17日， 默沙东与Moderna联合宣布，个性化mRNA新抗原疗法 Intismeran Autogene（V940，原mRNA-4157） 联合帕博利珠单抗，用于 根治性切除术后病理学高危肌层浸润性尿路上皮癌（MIUC）辅助治疗 的II期 INTerpath-005 试验，在中期分析中达到预设疗效阈值，满足支持临床开发项目进一步扩展的标准 。 这是继黑色素瘤之后，V940首次在另一癌种的II期分析中释放积极疗效信号。 试验设计与中期分析边界。\n<END>\n*版权声明：本网站所转载的文章，均来自互联网，旨在传递更多信息。鉴于互联网的开放性和文章创作的复杂性，我们无法保证所转载的所有文章均已获得原作者的明确授权。如果您是原作者或拥有相关权益，请与我们联系，我们将立即删除未经授权的文章。本网站转载文章仅为方便读者查阅和了解相关信息，并不代表我们认同其观点和内容。读者应自行判断和鉴别转载文章的真实性、合法性和有效性。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-17T23:05:00+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "ee8b83d765e99471",
+    "score": 6.3,
+    "channel": "global",
+    "cluster_key": "",
+    "flags": [
+      "failed"
+    ],
+    "endpoint_verdict": "missed",
+    "verdict_basis": "textual",
+    "confidence": 0.35,
+    "reasoning": "FDA未予批准是明确且值得关注的负面监管结果，罕见病领域通常存在较高未满足需求，因此不宜因失败结果降权；但标题没有药名、具体原因或统计结论。发布日期未知，需核实完整审评信息和临床证据。",
+    "verify_todo": [
+      "核实涉及的企业、候选药物、适应证及FDA未批准的具体原因",
+      "核实是否收到完整回复信、是否需要补充临床数据或存在安全性问题",
+      "核实支持申请的关键试验、样本量、终点和统计结果",
+      "核实股价变动数据及事件的一手来源"
+    ],
+    "article_type": "halt",
+    "title": "罕见病新药上市申请遇挫！FDA未予批准，股价大跌8.57%",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_408347",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "2d34e43cbe973171",
+    "score": 6.2,
+    "channel": "global",
+    "cluster_key": "target:multi-cancer-screening",
+    "flags": [
+      "met"
+    ],
+    "endpoint_verdict": "met",
+    "verdict_basis": "textual",
+    "confidence": 0.4,
+    "reasoning": "FDA批准多癌筛查血液检测是重要监管里程碑，依据是监管批准而非试验主要终点的统计结论；其筛查效用需要结合灵敏度、特异度和假阳性率判断。发布日期未知，需核实检测产品、适用人群及前瞻性验证数据。",
+    "verify_todo": [
+      "核实获批检测名称、靶标数量、适用人群和规定用途",
+      "核实关键验证研究中的灵敏度、特异度、假阳性率和癌种覆盖",
+      "核实FDA授权路径及是否附有额外限制或警示",
+      "核实与现有筛查方法的比较证据"
+    ],
+    "article_type": "readout",
+    "title": "FDA首次批准多癌筛查血液检测，肿瘤无创联筛迈过监管分水岭",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_408349",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "a2feca05564edb12",
+    "score": 6.1,
+    "channel": "global",
+    "cluster_key": "drug:intismeran-autogene",
+    "flags": [
+      "positive_data"
+    ],
+    "endpoint_verdict": "partial",
+    "verdict_basis": "textual",
+    "confidence": 0.81,
+    "reasoning": "II期项目达到支持临床扩展的预设标准，并明确仍将继续最终分析，属于中期决策节点而非最终疗效读出。",
+    "verify_todo": [
+      "核实预设扩展标准的具体统计阈值",
+      "提取实际疗效数值、样本量及置信区间",
+      "确认最终分析的主要终点和计划时间"
+    ],
+    "article_type": "milestone",
+    "title": "Moderna大涨，intismeran联合K药术后辅助治疗病理性高危肌层浸润性尿路上皮癌2期成功",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_408375",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "默沙东与Moderna宣布2期INTerpath-005试验评估Intismeran Autogene联合KEYTRUDA®（帕博利珠单抗）用于根治性切除术后高危肌层浸润性尿路上皮癌患者达到支持临床项目扩展的标准。 ---intismeran联合KEYTRUDA在新瘤种中取得的令人鼓舞的2期顶线结果，标志着在评估个体化新抗原疗法超越完全切除黑色素瘤的更广泛潜力方面迈出了重要一步。 该研究现将继续进行方案规定的疗效最终分析。\n<END>\n*版权声明：本网站所转载的文章，均来自互联网，旨在传递更多信息。鉴于互联网的开放性和文章创作的复杂性，我们无法保证所转载的所有文章均已获得原作者的明确授权。如果您是原作者或拥有相关权益，请与我们联系，我们将立即删除未经授权的文章。本网站转载文章仅为方便读者查阅和了解相关信息，并不代表我们认同其观点和内容。读者应自行判断和鉴别转载文章的真实性、合法性和有效性。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-17T20:04:00+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "b8a4c4c098f63dba",
+    "score": 6.0,
+    "channel": "global",
+    "cluster_key": "drug:exagamglogene-autotemcel",
+    "flags": [
+      "positive_data",
+      "single_arm",
+      "small_n"
+    ],
+    "endpoint_verdict": "positive_data",
+    "verdict_basis": "textual",
+    "confidence": 0.88,
+    "reasoning": "归入全球栏目；Nature Medicine正式发表Ⅲ期长期随访，提供血管闭塞事件避免和安全性信号，值得报道，但当前依据是摘要中的疗效与安全数据，未见p值或明确的主要终点统计结论；46例且为单臂规模还触发扣分。",
+    "verify_todo": [
+      "核实主要终点定义、统计假设、p值及置信区间",
+      "确认完整入组人群与46例分析人群的差异",
+      "提取长期疗效、严重不良事件及治疗相关死亡数据"
+    ],
+    "article_type": "readout",
+    "title": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial",
+    "url": "https://www.nature.com/articles/s41591-026-04802-y",
+    "sources": [
+      "nature_medicine",
+      "nature_medicine"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "Nature Medicine, Published online: 15 December 2026; doi:10.1038/s41591-026-04802-y The final analysis of the phase 3 CLIMB SCD-121 trial with up to 7 years of follow-up shows that CRISPR gene therapy with exagamglogene autotemcel achieved avoidance from vaso-occlusive events with a positive safety profile in 46 patients with severe sickle cell disease.",
+    "lang": "en",
+    "published": "2026-12-15T00:00:00+00:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "c398901c790bbe27",
+    "score": 6.0,
+    "channel": "global",
+    "cluster_key": "drug:semaglutide",
+    "flags": [
+      "met"
+    ],
+    "endpoint_verdict": "met",
+    "verdict_basis": "textual",
+    "confidence": 0.35,
+    "reasoning": "FDA上市批准是明确的监管结果，但标题依据是监管批准而非公开的试验终点统计结论；司美格鲁肽赛道竞争激烈，仍具报道价值。发布日期未知，且“创新组合疗法”的具体组成、适应证和关键试验数据需要核实。",
+    "verify_todo": [
+      "核实获批组合的具体药物、剂量、给药方式及适应证",
+      "核实FDA批准所依据的试验阶段、主要终点、样本量及统计结果",
+      "核实批准日期、标签范围及与既有司美格鲁肽方案的差异"
+    ],
+    "article_type": "readout",
+    "title": "刚刚！FDA批准司美格鲁肽创新组合疗法上市",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_408522",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "5fa6747803f1d475",
+    "score": 5.9,
+    "channel": "china",
+    "cluster_key": "target:her2-adc",
+    "flags": [
+      "positive_data"
+    ],
+    "endpoint_verdict": "positive_data",
+    "verdict_basis": "numeric",
+    "confidence": 0.68,
+    "reasoning": "中国HER2 ADC一线III期比较报告进展或死亡风险下降66%，是注册性随机比较信号；但摘要未给出药物名称、HR区间、P值或预设主要终点结论。",
+    "verify_todo": [
+      "核实候选ADC名称、试验登记号、样本量及对照组方案",
+      "提取HR、置信区间、P值和主要终点定义",
+      "确认该III期与申报研究之间的关系"
+    ],
+    "article_type": "readout",
+    "title": "晚期乳腺癌一线｜恒瑞HER2 ADC单药对比双靶加化疗，进展或死亡风险降低66%",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_408373",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "恒瑞做Ⅲ期时，对照组用的是双靶加化疗。 等到申报一线时，德曲妥珠单抗联合帕妥珠单抗已在国内获批。 梳理10款HER2 ADC，看下一批新药要争哪群患者。\n帕妥珠单抗相关推荐\n同靶点药品：\n多西他赛\n紫杉醇\n帕妥珠单抗\n德曲妥珠单抗\n拉帕替尼\n曲妥珠单抗\n泽尼达妥单抗\n美凡厄替尼\n帕妥尤单抗\n尼妥珠单抗\n同适应症药品：\n胰岛素\n苯达莫司汀\n多西他赛\n芦康沙妥珠单抗\n替雷利珠单抗\nsiRNA\n来曲唑\n卡铂\n美凡厄替尼\n奥沙利铂\n相关靶点：\nHER2\nEGFR\n相关适应症：\n乳腺癌\n多发性骨髓瘤\n淋巴瘤\n实体瘤\n恶性肿瘤\n晚期实体瘤\n转移性乳腺癌\n去势抵抗性前列腺癌\n神经内分泌肿瘤\n三阴乳腺癌\n相关企业：\n齐鲁制药有限公司\n贝达药业股份有限公司\n上海复宏汉霖生物技术股份有限公司\nOrganon & Co\n百奥泰生物制药股份有限公司\n浙江海正药业股份有限公司\n泰州迈博太科药业有限公司\n北京天广实生物技术股份有限公司\n正大天晴药业集团股份有限公司\n北京双鹭药业股份有限公司\n<END>\n*版权声明：本网站所转载的文章，均来自互联网，旨在传递更多信息。鉴于互联网的开放性和文章创作的复杂性，我们无法保证所转载的所有文章均已获得原作者的明确授权。如果您是原作者或拥有相关权益，请与我们联系，我们将立即删除未经授权的文章。本网站转载文章仅为方便读者查阅和了解相关信息，并不代表我们认同其观点和内容。读者应自行判断和鉴别转载文章的真实性、合法性和有效性。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-17T20:53:00+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "056f81ce8bc02fa6",
+    "score": 5.8,
+    "channel": "global",
+    "cluster_key": "target:huntingtin",
+    "flags": [
+      "small_n"
+    ],
+    "endpoint_verdict": "unclear",
+    "verdict_basis": "textual",
+    "confidence": 0.67,
+    "reasoning": "亨廷顿病AAV基因疗法36个月数据发表于Lancet Neurology并用于支持申报，具备较高数据成熟度；但摘要未给出疗效终点、效应量或统计显著性。",
+    "verify_todo": [
+      "核实候选药物名称、试验登记号及样本量",
+      "提取36个月主要终点的定义、效应量和P值",
+      "核实BLA或MAA的受理与审评状态"
+    ],
+    "article_type": "readout",
+    "title": "uniQure 亨廷顿舞蹈症 AAV 基因疗法临床数据发表于《柳叶刀·神经病学》",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_408527",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "论文中所述的 36 个月数据集，正是支持 uniQure 生物制品许可申请 （BLA） 与上市许可申请 （MAA） 的数据集。 亨廷顿病 是一种罕见的遗传性神经退行性疾病，可导致包括舞蹈样动作在内的运动症状、行为异常和认知衰退，造成进行性的身心功能恶化。 尽管亨廷顿病病因明确，目前仍无任何获批疗法可延缓其发病或减缓进展。\n<END>\n*版权声明：本网站所转载的文章，均来自互联网，旨在传递更多信息。鉴于互联网的开放性和文章创作的复杂性，我们无法保证所转载的所有文章均已获得原作者的明确授权。如果您是原作者或拥有相关权益，请与我们联系，我们将立即删除未经授权的文章。本网站转载文章仅为方便读者查阅和了解相关信息，并不代表我们认同其观点和内容。读者应自行判断和鉴别转载文章的真实性、合法性和有效性。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-18T07:20:00+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "fce75ef8aabe0a6e",
+    "score": 5.8,
+    "channel": "global",
+    "cluster_key": "drug:intismeran-autogene",
+    "flags": [
+      "positive_data"
+    ],
+    "endpoint_verdict": "positive_data",
+    "verdict_basis": "textual",
+    "confidence": 0.72,
+    "reasoning": "膀胱癌II期项目获得初步积极信号，属于值得跟踪的临床读出；但该素材未披露中期分析阈值、效应量或P值，也未确认主要终点达到。",
+    "verify_todo": [
+      "核实INTerpath-005的试验设计、样本量和主要终点",
+      "提取中期分析的预设成功标准及实际结果",
+      "核实最终分析时间表"
+    ],
+    "article_type": "readout",
+    "title": "Moderna再传个性化癌症疫苗好消息，膀胱癌患者II期试验超预期，股价应声大涨",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_408369",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "在他看来，目前并没有充分理由相信，这款疫苗能在少数对免疫治疗高度敏感的癌种之外取得成功。 七天后，Moderna 就端出了新的临床证据。 当地时间 12 月 17 日， Moderna 与默沙东联合宣布，双方共同开发的个性化 mRNA 癌症疫苗 intismeran autogene（原名 mRNA-4157/V940）联合 Keytruda（俗称 “K 药”），在一项针对膀胱癌患者的 II 期临床试验中取得令人鼓舞的初步结果。\nintismeran autogene相关推荐\n同适应症药品：\n来那度胺\n曲妥珠单抗\n达沙替尼\n克唑替尼\n阿扎胞苷\n泽尼达妥单抗\n塔拉妥单抗\n阿替利珠单抗\n雷珠单抗\n德曲妥珠单抗\n相关适应症：\n黑色素瘤\n肾细胞癌\n头颈癌\n膀胱癌\n非小细胞肺癌\n实体瘤\n晚期实体瘤\n鳞状细胞癌\n胰腺导管腺癌\n皮肤鳞状细胞癌\n相关企业：\nModerna Inc\n<END>\n*版权声明：本网站所转载的文章，均来自互联网，旨在传递更多信息。鉴于互联网的开放性和文章创作的复杂性，我们无法保证所转载的所有文章均已获得原作者的明确授权。如果您是原作者或拥有相关权益，请与我们联系，我们将立即删除未经授权的文章。本网站转载文章仅为方便读者查阅和了解相关信息，并不代表我们认同其观点和内容。读者应自行判断和鉴别转载文章的真实性、合法性和有效性。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-17T23:12:00+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "4c10094bd7c82500",
+    "score": 5.7,
+    "channel": "global",
+    "cluster_key": "target:ranibizumab",
+    "flags": [
+      "met"
+    ],
+    "endpoint_verdict": "met",
+    "verdict_basis": "textual",
+    "confidence": 0.4,
+    "reasoning": "两款雷珠单抗生物类似药同日获批是明确的监管事件，依据是监管批准而非疗效终点统计结论；由于属于成熟靶点的生物类似药，首创性和临床差异化相对有限。发布日期未知，需核实两家申请人、适应证及是否支持互换。",
+    "verify_todo": [
+      "核实两款生物类似药的申请人、产品名称和具体适应证",
+      "核实支持批准的等效性研究及主要终点结果",
+      "核实监管批准是否包含互换或特定联合用药标签",
+      "核实标题中美国国防部CMC名单事项与获批事件是否相互独立"
+    ],
+    "article_type": "readout",
+    "title": "诺禾致源被美国国防部移出CMC名单；两款雷珠单抗生物类似药同日获批",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_408350",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "007be0c3c022020f",
+    "score": 5.2,
+    "channel": "china",
+    "cluster_key": "drug:cs2009",
+    "flags": [],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.82,
+    "reasoning": "归入中国栏目；中国原研项目在完成Ⅱ期监管沟通后确定两项全球Ⅲ期研究设计，是重要的注册开发节点，但尚无Ⅲ期疗效或安全性读出，评分主要依据阶段推进、差异化靶点组合及公司公告。",
+    "verify_todo": [
+      "核实FDA EOP2会议纪要及两项Ⅲ期研究是否已提交或获准IND",
+      "确认试验注册号、主要终点、样本量及启动状态",
+      "核实既往Ⅱ期患者数量和具体疗效结果"
+    ],
+    "article_type": "milestone",
+    "title": "基石药业三特异性抗体CS2009敲定两项一线非小细胞肺癌全球III期临床研究，头对头挑战K药！",
+    "url": "https://www.pharnexcloud.com/zixun/sx_406406",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "全球肺癌创新疗法研发再迎新进展。12月14日，基石药业宣布，其自主研发的PD-1/VEGF/CTLA-4三特异性抗体 CS2009 已完成美国FDAⅡ期临床结束会议（EOP2）。双方就两项针对一线非小细胞肺癌（NSCLC）的全球III期临床研究关键设计达成一致，均以帕博利珠单抗（K药）为对照。图源：基石药业企业公告这意味着CS2009的全球临床开发迈入新的阶段。基石药业计划近期向FDA提交相关III期研究的临床试验申请（IND），进一步推进该药在肺癌一线治疗领域的开发。一、两项全球III期研究敲定，头对头对照K药根据基石药业公告，此次与FDA达成一致的两项全球III期研究，均聚焦无可靶向基因组改变（AGA）的一线NSCLC患者，但入组人群和治疗方案有所不同。第一项研究面向PD-L1高表达（TPS≥50%）、无AGA的鳞状或非鳞状NSCLC患者，比较CS2009单药治疗与帕博利珠单抗单药治疗的疗效和安全性。第二项研究则面向一线无AGA的鳞状或非鳞状NSCLC患者，比较CS2009联合化疗与帕博利珠单抗联合化疗的治疗效果。图源：摩熵医药-全球药物研发数据库两项研究均采用头对头设计，直接以目前肺癌免疫治疗的重要药物帕博利珠单抗作为对照，覆盖PD-L1高表达及更广泛的一线NSCLC患者群体。EOP2是药物完成Ⅱ期临床开发、进入关键性Ⅲ期研究前的重要监管沟通节点，主要用于药企与FDA讨论后续临床开发方案及关键研究设计。基石药业预计在会后30天内收到FDA正式会议纪要，并计划近期提交两项III期研究的IND申请。二、全球入组超300例，PD-1/VEGF/CTLA-4三抗展现差异化机制CS2009是基石药业自主研发的一款PD-1/VEGF/CTLA-4三特异性抗体，旨在通过同时调控肿瘤免疫微环境中的多个关键通路，增强抗肿瘤免疫反应。从作用机制来看，CS2009通过三个靶点发挥协同作用：阻断CTLA-4，促进T细胞初始活化与扩增；阻断PD-1，恢复耗竭T细胞的功能；阻断VEGF-A，则有望促进肿瘤血管正常化，改善肿瘤免疫抑制微环境。图源：摩熵医药-全球药物研发数据库此外，该药通过PD-1与CTLA-4协同结合，以及VEGF-A介导的交联效应，旨在增强其在肿瘤微环境（TME）和肿瘤引流淋巴结（TDLN）中的作用，同时减少药物在外周组织中对CTLA-4的结合。临床开发方面，CS2009目前正在开展全球I/II期临床研究，已在中国和澳大利亚累计入组超过300例患者，并于2026年2月获得美国FDA新药临床试验（IND）许可。结语此次完成FDA EOP2会议并就两项全球III期研究设计达成一致，是CS2009全球临床开发的重要进展。后续随着III期研究启动，其在一线NSCLC治疗中的疗效和安全性表现，以及与帕博利珠单抗的头对头比较结果，将成为该项目值得关注的关键节点。参考来源：[1] 企业公告/官方披露[2] 摩熵医药（原药融云）数据库扩展阅读：1. 基石药业股价暴涨5倍，三抗龙头浮出水面，首创CS2009将公布临床数据！2. 基石药业首次盈利！舒格利单抗成功出海，持续盈利前景可期3. 基石药业：国产PD-L1舒格利单抗出海\nCS2009*点击下方数字查看更多药品相关数据\n全球药物研发信息\n1条\n中国药品审评信息\n2条\n中国药品批文\n药品招投标\n全球临床试验\n1条\n中国临床试验\n1条\n一致性评价\n美国FDA批准药品\n查看更多\n帕博利珠单抗*点击下方数字查看更多药品相关数据\n全球药物研发信息\n40条\n中国药品审评信息\n335条\n中国药品批文\n3条\n药品招投标\n143条\n全球临床试验\n2529条\n中国临床试验\n246条\n一致性评价\n美国FDA批准药品\n3条\n查看更多\n基石药业*点击下方数字查看更多企业相关数据\n全球药物研发信息\n40条\n中国药品审评信息\n67条\n中国药品批文\n3条\n药品招投标\n182条\n全球临床试验\n51条\n中国临床试验\n27条\n一致性评价\n3条\n美国FDA批准药品\n医药投融资\n药物集中采购\n境内外生产药品备案信息\n查看更多\n<END>\n*声明：本文由入驻摩熵医药的相关人员撰写或转载，观点仅代表作者本人，不代表摩熵医药的立场。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-15T09:58:37+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "69e97b8b4bd6cddb",
+    "score": 5.2,
+    "channel": "china",
+    "cluster_key": "target:in-vivo-car-t",
+    "flags": [],
+    "endpoint_verdict": "unclear",
+    "verdict_basis": "none",
+    "confidence": 0.42,
+    "reasoning": "归入中国栏目；体内CAR-T首次临床数据具有较高技术首创性，适合作为早期信号追踪，但标题未给出候选物、样本量、疗效数字或统计结论，因此当前不能判定终点达成。",
+    "verify_todo": [
+      "核实候选产品、靶点、试验注册号及给药机制",
+      "提取入组人数、剂量、ORR、缓解持续时间和p值或置信区间",
+      "核实细胞因子释放综合征、神经毒性及感染数据",
+      "确认ASH原始摘要编号、报告形式及发布日期"
+    ],
+    "article_type": "readout",
+    "title": "首次公布！驯鹿生物In Vivo CAR-T初步临床数据登上2026 ASH",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_408381",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "7936ed9cc3ef9c6e",
+    "score": 5.0,
+    "channel": "china",
+    "cluster_key": "drug:ranibizumab",
+    "flags": [],
+    "endpoint_verdict": "met",
+    "verdict_basis": "textual",
+    "confidence": 0.82,
+    "reasoning": "国产雷珠单抗生物类似药获得NMPA上市批准，是临床开发终点后的监管结果；报道主要强调商业和适应症覆盖，未披露关键比较性临床统计。",
+    "verify_todo": [
+      "核实获批日期、持证主体及批准适应症",
+      "核实是否依赖临床疗效比较研究及其实验结果",
+      "确认与原研产品是否采取不同给药或说明书差异"
+    ],
+    "article_type": "milestone",
+    "title": "国内第2款雷珠单抗生物类似药获批！华东医药HJY28入局眼科抗VEGF，覆盖6项眼底适应症",
+    "url": "https://www.pharnexcloud.com/zixun/zcsp_408145",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "12月17日，国家药监局（NMPA）官网显示，华东医药研发的雷珠单抗注射液（HJY28）生物类似药获批上市。这是继齐鲁制药QL1205之后，国内第二款获批上市的雷珠单抗生物类似药，国产眼科抗VEGF药物市场再添一名竞争者。图源：NMPA官网雷珠单抗是眼科抗VEGF治疗领域的经典药物，此次HJY28获批，也意味着华东医药进一步拓展眼科生物药产品布局。一、全球首款眼科抗VEGF药物，国内已获批6项适应症原研雷珠单抗（Lucentis）由罗氏与诺华合作开发，是一款靶向血管内皮生长因子A（VEGF-A）的人源化单克隆抗体片段，可通过结合VEGF-A，抑制异常血管生成及血管渗漏，从而用于多种视网膜血管相关疾病的治疗。2006年6月，雷珠单抗首次在美国获批上市，用于治疗湿性年龄相关性黄斑变性（wAMD），成为全球首款获批上市的眼科抗VEGF药物。2011年12月，其以商品名“诺适得”在中国获批上市。图源：摩熵医药-全球药物研发数据库截至目前，原研雷珠单抗在国内已获批6项适应症，覆盖早产儿视网膜病变（ROP）、糖尿病视网膜病变（DR）、视网膜静脉阻塞（RVO）、脉络膜新生血管（mCNV）、糖尿病黄斑水肿（DME）、湿性年龄相关性黄斑变性（wAMD）。随着眼底疾病治疗需求持续释放，雷珠单抗所覆盖的适应症及临床应用场景，也为其生物类似药带来了市场空间。二、华东医药再添一款获批产品此次HJY28获批，进一步丰富了华东医药的产品布局。据摩熵医药数据库显示，2026年以来，华东医药已有贝泽昔替尼、泊基奥仑赛先后在国内获批上市，获批时间分别为4月29日和11月。此外，公司此前还有美凡厄替尼、乌司奴单抗及百令胶囊等多款产品获批上市，产品布局持续拓展。\n华东医药股份有限公司全球新药研发阶段分布\n可直接点击跳转到数据库免费查看最新数据详细信息\n华东医药股份有限公司过评汇总分布\n可直接点击跳转到数据库免费查看最新数据详细信息\n图源：摩熵医药-全球药物研发数据库从雷珠单抗生物类似药的竞争格局来看，随着齐鲁制药QL1205和华东医药HJY28先后获批，国内该领域已形成两款国产产品获批的局面。对于华东医药而言，HJY28的上市不仅进一步丰富了公司的眼科产品组合，也为其拓展眼科治疗市场提供了新的产品支点。\n【华东医药股份有限公司】2025年指数排名\n当前排名\n第10名\n92.25分\n摩熵指数\n10个\n新获批上市药物\n16个\n新申报上市药物\n6个\n新进入三期临床\n摩熵指数企业榜单TOP5\n江苏恒瑞医药股份有限公司\n99.5\n华润医药集团有限公司\n98.17\n正大天晴药业集团股份有限公司\n97.28\n上海复星医药（集团）股份有限公司\n96.32\n石药控股集团有限公司\n95.68\n查看摩熵指数完整榜单\n结语雷珠单抗生物类似药市场迎来第二款国产获批产品，意味着国内眼科抗VEGF药物市场的竞争进一步延伸。随着国产生物类似药陆续上市，未来相关产品的市场竞争、临床应用及商业化表现值得关注。参考来源：[1] NMPA官网[2] 摩熵医药（原药融云）数据库扩展阅读：1. 齐鲁制药眼科治疗新突破！国内首款雷珠单抗生物类似药QL1205获批上市2. 2026年眼科抗VEGF药物竞争格局、核心品种表现与技术发展趋势全解析3. 全球首款CFB/MASP-2双抗获批临床！华东医药HDM4002双通路阻断，剑指IgA肾病肾功能损失\n雷珠单抗相关推荐\n同靶点药品：\n贝伐珠单抗\n依沃西单抗\n奥雷巴替尼\n雷珠单抗\n舒尼替尼\n呋喹替尼\n替恩戈替尼\n阿昔替尼\n仑伐替尼\n瑞戈非尼\n同适应症药品：\n塔奎妥单抗\n塔拉妥单抗\n曲妥珠单抗\n匹妥布替尼\n阿替利珠单抗\n阿可替尼\n雷珠单抗\n卡介苗\n泽布替尼\n奥妥珠单抗\n相关靶点：\nVEGFR\nVEGFA\nVEGFR2\nVEGFR1\n相关适应症：\n黑色素瘤\n湿性年龄相关性黄斑变性\n糖尿病黄斑水肿\n早产儿视网膜病变\n干性年龄相关性黄斑变性\n青光眼\n年龄相关性黄斑变性\n眼部疾病\n黄斑变性\n遗传性出血性毛细血管扩张症\n相关企业：\n华东医药股份有限公司\n齐鲁制药有限公司\n欧康维视生物医药（上海）有限公司\nStada Arzneimittel AG\nOPKO Health Inc\nCoherus BioSciences Inc\nHospira Inc\n雷珠单抗注射液*点击下方数字查看更多药品相关数据\n全球药物研发信息\n中国药品审评信息\n78条\n中国药品批文\n4条\n药品招投标\n147条\n全球临床试验\n19条\n中国临床试验\n37条\n一致性评价\n美国FDA批准药品\n查看更多\n华东医药*点击下方数字查看更多企业相关数据\n全球药物研发信息\n54条\n中国药品审评信息\n762条\n中国药品批文\n64条\n药品招投标\n3717条\n全球临床试验\n1条\n中国临床试验\n271条\n一致性评价\n22条\n美国FDA批准药品\n医药投融资\n药物集中采购\n境内外生产药品备案信息\n查看更多\n<END>\n*声明：本文由入驻摩熵医药的相关人员撰写或转载，观点仅代表作者本人，不代表摩熵医药的立场。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-18T10:54:14+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "341130f0c1c51e25",
+    "score": 4.9,
+    "channel": "global",
+    "cluster_key": "drug:tirabrutinib",
+    "flags": [
+      "met",
+      "stale"
+    ],
+    "endpoint_verdict": "met",
+    "verdict_basis": "textual",
+    "confidence": 0.6,
+    "reasoning": "归入全球栏目；针对原发性中枢神经系统淋巴瘤的加速批准具有较高临床和监管价值，当前依据是明确的监管批准措辞而非可见的统计结果，但事件超过14天需明显降权。",
+    "verify_todo": [
+      "核实FDA批准决定、批准日期及具体适应证标签",
+      "确认支持批准的试验名称、样本量、对照和主要终点",
+      "提取ORR、缓解持续时间及安全性数据",
+      "核实后续确证性试验要求"
+    ],
+    "article_type": "milestone",
+    "title": "FDA grants accelerated approval to tirabrutinib for primary central nervous system lymphoma",
+    "url": "https://www.esmo.org/insights-by-esmo/all-news/fda-grants-accelerated-approval-to-tirabrutinib-for-primary-central-nervous-system-lymphoma",
+    "sources": [
+      "esmo_news"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "en",
+    "published": "2026-12-03T08:00:00+00:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "833dcba08a39d6f3",
+    "score": 4.8,
+    "channel": "china",
+    "cluster_key": "drug:tqb2922",
+    "flags": [],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.87,
+    "reasoning": "归入中国栏目；中国申办项目启动344例随机Ⅲ期试验，面向EGFR-TKI耐药NSCLC，属于高价值注册推进节点，但依据是注册状态和既有早期疗效数字，尚无Ⅲ期终点结论。",
+    "verify_todo": [
+      "核实ClinicalTrials.gov注册号、试验状态及首例入组时间",
+      "确认主要终点、样本量依据和分层因素",
+      "核实早期ORR数据对应的样本量、随访时间及统计检验"
+    ],
+    "article_type": "milestone",
+    "title": "正大天晴TQB2922皮下注射启动首项III期临床，联合含铂化疗瞄准EGFR-TKI耐药NSCLC",
+    "url": "https://www.pharnexcloud.com/zixun/sx_406131",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "正大天晴创新药管线再迎关键进展！近日，ClinicalTrials.gov网站显示，正大天晴自主研发的 TQB2922注射液（皮下注射）启动首项III期临床研究，拟联合含铂化疗，用于既往EGFR-TKI治疗失败的局部晚期或转移性非鳞状非小细胞肺癌（NSCLC）患者。来源：ClinicalTrials 网站TQB2922是一款同时靶向EGFR和c-Met的人源化双特异性抗体。此次进入III期，意味着该药在EGFR-TKI耐药肺癌领域的临床开发进一步提速。一、EGFR/c-Met双抗启动III期，瞄准EGFR-TKI耐药肺癌根据ClinicalTrials.gov登记信息，此次研究是一项随机、开放标签、多中心III期临床试验，计划入组344例患者，旨在比较TQB2922皮下注射联合含铂化疗与单独使用含铂化疗的疗效和安全性。图源：摩熵医药-全球药物研发数据库研究主要终点包括客观缓解率（ORR）和盲态独立中心评审（BICR）评估的无进展生存期（PFS）。TQB2922是一款同时靶向EGFR和c-Met的人源化双抗。EGFR-TKI治疗后出现耐药，是EGFR突变NSCLC治疗面临的重要挑战之一，c-Met异常激活也是相关耐药机制之一。通过同时靶向EGFR和c-Met，TQB2922旨在探索克服相关耐药问题的新治疗策略。在2026年欧洲肺癌大会（ELCC）上，正大天晴公布了TQB2922首次人体I期研究数据。数据显示，该药单药治疗EGFR-TKI耐药晚期NSCLC患者已展现初步抗肿瘤活性；在联合化疗和贝伐珠单抗治疗的研究队列中，ORR达到64.7%，疾病控制率（DCR）达到97.1%。目前，正大天晴正在同步推进TQB2922静脉注射和皮下注射剂型的开发。其中，静脉注射剂型仍处于I/II期临床阶段，此次皮下注射剂型启动III期临床，进一步拓展了该药的临床开发布局。二、年内6款新药首次启动III期，正大天晴加速创新管线推进TQB2922并非正大天晴今年推进至III期临床的唯一创新药。据摩熵医药数据库显示，截至目前，正大天晴（含子公司）有20款创新药处于III期临床阶段。2026年以来，已有6款自主研发新药首次启动III期临床，覆盖肿瘤、自身免疫性疾病、罕见病及乙肝抗病毒等领域。\n正大天晴药业集团股份有限公司全球新药研发阶段分布\n可直接点击跳转到数据库免费查看最新数据详细信息\n正大天晴药业集团股份有限公司过评汇总分布\n可直接点击跳转到数据库免费查看最新数据详细信息\n图源：摩熵医药-全球药物研发数据库其中，肿瘤领域包括MEK1/MEK2抑制剂TQ-B3234、BCL-2抑制剂TQB3909、EGFR/c-Met双抗TQB2922，以及BCMA/CD3双抗TQB2934；其他领域还包括JAK1/TYK2抑制剂TQH3906和核心蛋白变构调节剂TQA3605。值得关注的是，BCL-2抑制剂TQB3909也已推进至上市申请阶段，并获得优先审评及附条件批准相关资格。从早期研发到关键临床阶段，再到上市申请，正大天晴多款自主研发创新药正加速推进。随着TQB2922启动III期临床，其在EGFR-TKI耐药非小细胞肺癌领域的后续研究进展也值得关注。参考来源：[1] ClinicalTrials 网站[2] 摩熵医药（原药融云）数据库扩展阅读：1. 正大天晴TQB2922注射液获批临床，EGFR×c-Met双抗赛道迎新突破！2. 新一代‌Menin抑制剂‌来了！正大天晴1类新药TQB3306获批临床，剑指复发/难治性急性白血病耐药难题3. 正大天晴TQB2102刷新HER2低表达乳腺癌PFS纪录，双表位HER2 ADC实现疗效安全性双优突破\n贝伐珠单抗相关推荐\n同靶点药品：\n雷珠单抗\n依沃西单抗\n贝伐珠单抗\n替恩戈替尼\n舒尼替尼\n阿昔替尼\n仑伐替尼\n索拉非尼\n雷莫芦单抗\n阿柏西普\n同适应症药品：\n地塞米松\n阿扎胞苷\n二甲双胍\n度普利尤单抗\n环孢素\n司美格鲁肽\n阿基仑赛\n瑞卡西单抗\n顺铂\n胰岛素\n相关靶点：\nVEGFR\nVEGFA\nVEGF\n相关适应症：\n肠癌\n晚期实体瘤\n输卵管癌\n转移性脑癌\n原发性腹膜癌\n黑色素瘤\n糖尿病黄斑水肿\n多形性胶质母细胞瘤\n卵巢癌\n肾细胞癌\n相关企业：\n上海复宏汉霖生物技术股份有限公司\n贝达药业股份有限公司\n百济神州（北京）生物科技有限公司\n东曜药业有限公司\n三生国健药业（上海）股份有限公司\n信达生物制药（苏州）有限公司\n齐鲁制药有限公司\n江苏恒瑞医药股份有限公司\n安进\nOrganon & Co\nTQB2922*点击下方数字查看更多药品相关数据\n全球药物研发信息\n1条\n中国药品审评信息\n7条\n中国药品批文\n药品招投标\n全球临床试验\n6条\n中国临床试验\n5条\n一致性评价\n美国FDA批准药品\n查看更多\n正大天晴*点击下方数字查看更多企业相关数据\n全球药物研发信息\n184条\n中国药品审评信息\n2269条\n中国药品批文\n332条\n药品招投标\n36783条\n全球临床试验\n454条\n中国临床试验\n752条\n一致性评价\n217条\n美国FDA批准药品\n3条\n医药投融资\n药物集中采购\n境内外生产药品备案信息\n查看更多\n<END>\n*声明：本文由入驻摩熵医药的相关人员撰写或转载，观点仅代表作者本人，不代表摩熵医药的立场。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-14T14:58:10+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "b9bb004a8f9d5eb0",
+    "score": 4.8,
+    "channel": "global",
+    "cluster_key": "drug:pembrolizumab",
+    "flags": [],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.86,
+    "reasoning": "归入全球栏目；CHMP对既有药物新增辅助治疗适应证给出积极意见，是监管开发节点，但素材未披露支持该意见的试验终点、效应量或统计结论。",
+    "verify_todo": [
+      "核实CHMP正式意见文件及后续欧盟委员会决定",
+      "确认支持dMMR高复发风险 endometrial癌适应证的试验名称和统计结果",
+      "核实获批范围、联合治疗方式及标签限制"
+    ],
+    "article_type": "milestone",
+    "title": "EMA recommends extension of indications for pembrolizumab",
+    "url": "https://www.esmo.org/insights-by-esmo/all-news/ema-recommends-extension-of-indications-for-pembrolizumab",
+    "sources": [
+      "esmo_news"
+    ],
+    "content": "New indication concerns a combination with chemotherapy with or without radiation for the adjuvant treatment of adult patients with dMMR endometrial cancer who are at high risk of recurrence\nOn 10 December 2026, the European Medicines Agency’s (EMA’s) Committee for Medicinal Products for Human Use (CHMP) adopted a positive opinion recommending a change to the terms of the marketing authorisation for the medicinal product pembrolizumab (Keytruda).\nThe marketing authorisation holder for this medicinal product is Merck Sharp & Dohme B.V.\nThe CHMP adopted a new indication as follows:\nKeytruda, in combination with chemotherapy with or without radiation, is indicated for the adjuvant treatment of dMMR endometrial cancer in adults who are at high risk of recurrence (for selection criteria, see section 5.1).\nThe full indications for Keytruda are available in the summary of product characteristics on the EMA website.\nDetailed recommendations for the use of this product will be described in the updated summary of product characteristics, which will be published on the EMA website in all official European Union languages after a decision on this change to the marketing authorisation has been granted by the European Commission.",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "en",
+    "published": "2026-12-14T10:49:00Z",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "479944b717092b96",
+    "score": 4.7,
+    "channel": "global",
+    "cluster_key": "drug:ulixacaltamide",
+    "flags": [],
+    "endpoint_verdict": "unclear",
+    "verdict_basis": "textual",
+    "confidence": 0.72,
+    "reasoning": "事件核心是提前终止会议的独立性与潜在利益冲突，FDA认为基于疗效提前终止存在偏倚风险；这不是疗效终点的失败结论，且材料未给出实际结果。",
+    "verify_todo": [
+      "核实试验名称、适应症和提前终止规则",
+      "查阅FDA公开信函并核实试验实际结果及后续统计分析计划"
+    ],
+    "article_type": "milestone",
+    "title": "Praxis stopped a trial early for efficacy. The FDA says the call was ripe for bias",
+    "url": "https://endpoints.news/praxis-stopped-a-trial-early-for-efficacy-the-fda-says-the-call-was-ripe-for-bias/",
+    "sources": [
+      "endpoint"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "A group of observers who recommended stopping a trial of Praxis Precision Medicines' drug because it worked so well was made up mostly of company employees, the FDA said in a letter released Friday. The ...",
+    "lang": "en",
+    "published": "2026-12-18T18:39:39+00:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "d866c9452d01df54",
+    "score": 4.7,
+    "channel": "global",
+    "cluster_key": "drug:ATSN-101",
+    "flags": [
+      "positive_data"
+    ],
+    "endpoint_verdict": "positive_data",
+    "verdict_basis": "textual",
+    "confidence": 0.3,
+    "reasoning": "三年期积极结果属于疗效数字，并非已经证明预设主要终点统计显著的结论；LCA1存在较高未满足需求，因此仍值得跟踪，但标题标注为AI生成且缺少样本量、阶段和统计信息。发布日期未知，需回溯公司原始披露及完整数据。",
+    "verify_todo": [
+      "核实研究阶段、样本量、对照设计及主要终点",
+      "核实视觉功能改善的测量方法、效应量、置信区间和统计检验",
+      "核实三年随访完整性、持续应答比例及安全性事件",
+      "核实ATSN-101的作用机制及数据的一手来源"
+    ],
+    "article_type": "readout",
+    "title": "Atsena Therapeutics公布ATSN-101治疗LCA1的三年期积极临床数据【AI生成】",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/yfzczc_408600",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "bf963a22c9eabbe8",
+    "score": 4.5,
+    "channel": "china",
+    "cluster_key": "target:in-vivo-car-t",
+    "flags": [],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.4,
+    "reasoning": "IND获批是进入临床开发的关键节点，并非人体疗效读出；若线性mRNA体内CAR-T确为全球首款，其技术路线具有较强首创性，但尚无临床有效性数据。发布日期未知，需核实申办方、靶点、试验阶段和注册信息。",
+    "verify_todo": [
+      "核实申办方、候选产品名称、靶点及中国IND信息",
+      "核实“全球首款”声明的适用范围和比较依据",
+      "核实注册试验是否已启动、计划阶段、样本量及主要终点"
+    ],
+    "article_type": "milestone",
+    "title": "细胞工厂搬进体内：首款线性mRNA编码体内CAR-T获批IND，质量坐标被重画",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_408524",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "af5dfa6d831d7b6a",
+    "score": 4.4,
+    "channel": "global",
+    "cluster_key": "target:car-t-autoimmune",
+    "flags": [],
+    "endpoint_verdict": "unclear",
+    "verdict_basis": "none",
+    "confidence": 0.5,
+    "reasoning": "六例死亡构成重要安全性警报，但缺少产品、适应症、试验和因果关系细节，不能据此判断试验已终止或失败。",
+    "verify_todo": [
+      "核实涉及产品和具体临床试验",
+      "确认死亡原因、发生时间及与治疗的因果关系",
+      "核查是否发生试验暂停、终止或监管警示"
+    ],
+    "article_type": "halt",
+    "title": "4个月6名患者死亡。自免CAR-T，到底行不行？",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_408374",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-17T20:41:00+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "9bdf7475b90d8976",
+    "score": 4.3,
+    "channel": "global",
+    "cluster_key": "target:gprc5d",
+    "flags": [],
+    "endpoint_verdict": "unclear",
+    "verdict_basis": "none",
+    "confidence": 0.38,
+    "reasoning": "归入全球栏目；GPRC5D ADC的首个人体临床数据具有靶点首创性和潜在血液瘤治疗价值，但标题未披露药物、试验、样本量、疗效数字或统计结论，且发布日期未知。",
+    "verify_todo": [
+      "核实候选药物名称、研发企业和原始临床数据出处",
+      "确认试验阶段、注册号、剂量、样本量及主要终点",
+      "提取ORR、缓解持续时间、p值或置信区间",
+      "核实“全球首个”的比较范围及发布日期"
+    ],
+    "article_type": "readout",
+    "title": "全球首个GPRC5D ADC临床数据来了",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_408378",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "c5a5463514128f1e",
+    "score": 4.3,
+    "channel": "china",
+    "cluster_key": "drug:imc-003",
+    "flags": [],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.5,
+    "reasoning": "归入中国栏目；IMC-003的Ⅱ期临床试验申请获NMPA批准是明确开发节点，但尚无人体疗效或安全性数据，且发布日期未知。",
+    "verify_todo": [
+      "核实NMPA受理或批准文件、试验登记号及申办主体",
+      "确认试验设计、主要终点、样本量和启动时间",
+      "核实候选物靶点及此前临床前数据",
+      "确认报道日期"
+    ],
+    "article_type": "milestone",
+    "title": "宜明昂科附属公司宜明凯尔 IMC-003 用于左心疾病相关肺高压（PH-LHD）的 II 期临床试验申请获国家药监局批准",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_408379",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "8f75a6f933dd46ec",
+    "score": 4.2,
+    "channel": "global",
+    "cluster_key": "",
+    "flags": [],
+    "endpoint_verdict": "unclear",
+    "verdict_basis": "textual",
+    "confidence": 0.45,
+    "reasoning": "归入全球栏目；素材提示临床研究出现患者死亡，构成需要追查的安全性信号，但现有摘要未说明因果关系、试验是否暂停或终点状态，不能据标题推断试验已被终止。",
+    "verify_todo": [
+      "核实公司原始公告中的死亡原因和与治疗的相关性",
+      "确认Reset-Myositis试验是否暂停、终止或修改方案",
+      "核实既往及同期不良事件、监管沟通和监管机构态度"
+    ],
+    "article_type": "readout",
+    "title": "1名患者死亡、股价暴跌70%！商业化前夜，自免CAR-T为何警钟长鸣？",
+    "url": "https://www.drugtimes.cn/2026/12/15/1minghuanzhesiwanggujiabaodie70shangyehuaqianyezimiancartwei/",
+    "sources": [
+      "drugtimes"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "警钟骤响，自免CAR-T再添死亡病例。2026年12月14日，Cabaletta Bio公告披露：在Reset-Myositis研究中，一名抗合成酶综合征（ASyS）合并肌炎的患者…",
+    "lang": "cn",
+    "published": "2026-12-15T09:35:01+00:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "8c0f6fcf8868bb07",
+    "score": 4.2,
+    "channel": "china",
+    "cluster_key": "drug:KJ001",
+    "flags": [],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.4,
+    "reasoning": "KJ001获CDE许可并计划开展IPF注册临床属于关键开发节点，依据是监管许可而非人体疗效数字或终点统计结论；细胞治疗在IPF领域的风险与可行性仍需由后续数据回答。发布日期未知，需核实试验阶段、样本量和主要终点。",
+    "verify_todo": [
+      "核实CDE许可的具体内容、申报阶段及是否已取得试验登记",
+      "核实IPF适应证对应的注册试验阶段、样本量、主要终点和随访期",
+      "核实脐带来源MSC的生产工艺、既往人体数据及安全性",
+      "核实“四川首个”及“注册临床”表述的准确性"
+    ],
+    "article_type": "milestone",
+    "title": "四川首个脐带间充质干细胞IND！康景生物KJ001获CDE默示许可，开启IPF注册临床",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_408351",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "3739a271f3522916",
+    "score": 4.0,
+    "channel": "global",
+    "cluster_key": "drug:amlitelimab",
+    "flags": [
+      "positive_data",
+      "stale"
+    ],
+    "endpoint_verdict": "positive_data",
+    "verdict_basis": "textual",
+    "confidence": 0.9,
+    "reasoning": "归入全球栏目；Lancet正式发表两项随机Ⅲ期研究，是高可信度的治疗路径证据，但摘要仅称多个疗效指标改善，未明确主要终点统计结论或p值；因发布超过14天而显著降权。",
+    "verify_todo": [
+      "核实COAST-1和COAST-2各自主要终点、p值及效应量",
+      "确认不同给药间隔的统计学比较结论",
+      "提取长期安全性、停药率及严重不良事件数据"
+    ],
+    "article_type": "readout",
+    "title": "[Articles] Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials",
+    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01499-6/fulltext?rss=yes",
+    "sources": [
+      "lancet"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "Amlitelimab given every 4 weeks or 12 weeks showed improvements across efficacy endpoints over time and was well tolerated in participants with moderate-to-severe atopic dermatitis. No clinically meaningful differences were observed in efficacy and safety between the two dose regimens. These results suggest amlitelimab could address a high unmet need for patients with atopic dermatitis.",
+    "lang": "en",
+    "published": "2026-11-30T23:30:02+00:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "9c14b7f9c8e35efa",
+    "score": 4.0,
+    "channel": "china",
+    "cluster_key": "target:tricuspid-valve-replacement",
+    "flags": [],
+    "endpoint_verdict": "unclear",
+    "verdict_basis": "none",
+    "confidence": 0.35,
+    "reasoning": "归入中国栏目；新型三尖瓣置换装置的早期临床数据属于器械研发的重要节点，但现有标题没有装置名称、试验设计、样本量、终点或结果方向，且发布日期未知。",
+    "verify_todo": [
+      "核实器械名称、研发企业和临床试验注册号",
+      "确认研究阶段、样本量、主要终点和随访时间",
+      "提取结构性及临床改善数据与安全性事件",
+      "确认原始数据出处和发布日期"
+    ],
+    "article_type": "readout",
+    "title": "新设计的三尖瓣置换发布早期临床数据",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_408380",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "91d5c0c765220652",
+    "score": 3.9,
+    "channel": "global",
+    "cluster_key": "target:hnscc",
+    "flags": [
+      "positive_data",
+      "stale"
+    ],
+    "endpoint_verdict": "positive_data",
+    "verdict_basis": "numeric",
+    "confidence": 0.62,
+    "reasoning": "归入全球栏目；文章横向梳理高选择性头颈癌患者的靶向、免疫和ADC数据，包含Ⅱ期高缓解率及Ⅰ期活性信号，但没有给出统一的统计终点结论，且发布已接近两周。",
+    "verify_todo": [
+      "核实每项研究的试验注册号、样本量及统计结果",
+      "确认高选择性入组标准及结果是否可外推",
+      "核实ADC毒性信号及后续研究计划"
+    ],
+    "article_type": "landscape",
+    "title": "Novel treatment approaches in highly selective patients with head and neck cancer",
+    "url": "https://www.esmo.org/insights-by-esmo/all-news/novel-treatment-approaches-in-highly-selective-patients-with-head-and-neck-cancer",
+    "sources": [
+      "esmo_news"
+    ],
+    "content": "Unresectable disease is notoriously difficult to treat, but combinations of targeted and immune therapies are producing encouraging results in highly selected patients, and a novel ADC warrants further clinical investigation\nOne phase II study reports a high response rate to neoadjuvant combination of cetuximab, tislelizumab and chemotherapy, while phase I data show antitumour activity of the antibody–drug conjugate (ADC) sigvotatug vedotin (SV), although some concerns remain about its toxicity profile.\nCetuximab added to chemotherapy is a standard of care in the advanced/recurrent head and neck squamous cell carcinoma (HNSCC) setting, and combinations of chemotherapy and/or radiotherapy with the anti-EGFR monoclonal antibody cetuximab have previously demonstrated favourable outcomes in this tumour type that typically has a poor prognosis ( Front Oncol. 2019;9:383 ). Currently, the optimal combination of neoadjuvant treatment in this setting is unknown, however a phase II study presented at the ESMO Asia Congress 2026 (Singapore, 4–6 December) adds valuable knowledge ( Abstract 550O ).\nAs reported, a neoadjuvant combination of cetuximab, PD-1 targeting tislelizumab and chemotherapy was associated with universal surgical conversion in 30 patients with locally advanced HNSCC not previously amenable to complete surgical resection. In the study, the objective response rate (ORR) was 96.7% and disease control rate (DCR) was 100%. Among 14 resected patients, 71.4% achieved a major pathological response and 28.6% achieved a complete pathological response. At the data cutoff, all patients remained on study without disease progression. Median progression-free survival (mPFS) had not been reached, and 12-month PFS was 75.0%.\n“These are good and somewhat surprising results, since all treated patients became amenable to resection after therapy, suggesting that the selection criteria highly favoured patients likely to respond to treatment and tolerate the combination regimen,” Dr Paolo Bossi from IRCCS Humanitas Research Hospital, Milan, Italy says. “The majority of patients who underwent surgery achieved a major or complete pathological response – the best possible outcome achievable, while experiencing manageable toxicity.”\nPrevious attempts to intensify treatment in the neoadjuvant setting have come at the cost of tolerability, such as in a study of cisplatin, docetaxel, 5-fluorouracil plus cetuximab, which was stopped prematurely because of unacceptable toxicity ( Ann Oncol. 2017;28:2219–2224 ). In the study presented in Singapore, grade ≥3 treatment-related (TRAEs) occurred in 12 patients and there were no treatment-related deaths, but according to Bossi these findings must be interpreted with caution as patient selection appears to be a critical factor.\nFurther promising data in HNSCC also come from ADCs, which are playing a growing role in the treatment of uncommon cancers . In a phase I study of 97 patients with heavily pre-treated, advanced HNSCC, SV, a novel integrin beta-6 (IB6)-directed ADC, was associated with a confirmed ORR (cORR) of 18%, a DCR of 63%, and a median duration of response (mDOR) of 7.1 months ( Abstract 552O ). Patients had received a median of 4 (range 0–10) previous lines of treatment. At a median follow-up of 44.5 months, mPFS was 3.2 months and median overall survival was 9.0 months. Antitumour activity appeared to be greater in patients with higher versus lower IB6 expression (cORR 23% versus 0%) and in those with fewer prior treatment lines (cORR 25% with ≤2 lines versus 14% with ≥3 lines; mDOR 17.5 months versus 4.1 months, respectively). “The authors should be congratulated on recruiting such a large number of patients . Again, it is evident that careful patient selection played a part in the achievement of these results, since such a heavily pre-treated population often has a poor performance status, lacks the robustness to tolerate further therapy and may carry residual toxicities from prior treatments,” comments Bossi. Grade ≥3 TRAEs were reported in 28% of patients; 1 TRAE led to death due to pneumonitis, and 4 patients discontinued treatment due to a TRAE. The study investigated different doses of SV, and the high rate of fatigue, nausea, anaemia and diarrhoea is cause for concern: “I question whether the marginal efficacy gain achieved in these heavily pre-treated patients justifies the highly impactful toxicity of this treatment,” he adds. “These results warrant further evaluation of SV, particularly with the use of biomarkers to aid patient selection.”\nRecent data show promising advances in the field, such as positive survival results for petosemtamab, a bispecific antibody targeting both EGFR and leucine-rich repeat containing G-protein-coupled receptor 5 (LGR5), plus pembrolizumab in patients with PD-L1 positive HNSCC in the phase III LiGeR-HN1 and LiGeR-HN2 trials ( Press release, October 2026 ; Future Oncol. 2025;21:2007–2016 ). Early-phase trial results of the EGFR–TGF-β-targeting bifunctional antibody ficerafusp alfa plus pembrolizumab has demonstrated favourable safety and tolerability with promising antitumour activity in the first-line treatment of recurrent or metastatic HNSCC, particularly in those with human papillomavirus (HPV)-negative tumours ( J Clin Oncol. 2026;44:1697–1708 ). Also in HPV-negative HNSCC, subcutaneous amivantamab after immune checkpoint inhibitor therapy in the OrigAMI-4 phase Ib/II trial has recently shown positive antitumour activity in recurrent or metastatic disease ( J Clin Oncol. 2026;44:2271–2277 ).",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "en",
+    "published": "2026-12-05T08:30:00Z",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "0fbdd8715960b026",
+    "score": 3.9,
+    "channel": "global",
+    "cluster_key": "drug:tripril",
+    "flags": [
+      "positive_data",
+      "single_arm",
+      "small_n"
+    ],
+    "endpoint_verdict": "positive_data",
+    "verdict_basis": "numeric",
+    "confidence": 0.78,
+    "reasoning": "归入全球栏目；TriPRIL首次人体试验报告15例中12例出现肿瘤减少或消失，是值得跟进的早期信号，但当前仅依据媒体转述的裸疗效数字，未见主要终点统计结论，并触发单臂及小样本扣分。",
+    "verify_todo": [
+      "取得Lancet原始论文并核实主要终点、p值和置信区间",
+      "确认完整入组人数、剂量、既往治疗及随访时间",
+      "核实CRS、神经毒性、感染及治疗相关死亡",
+      "确认发布日期未知对应的准确发表时间"
+    ],
+    "article_type": "readout",
+    "title": "Lancet：双靶点CAR-T突破复发难治骨髓瘤，TriPRIL首次人体试验显示80%患者响应，过半达无癌迹象",
+    "url": "http://news.bioon.com/article/40f196632650.html",
+    "sources": [
+      "bioon_tumor_immunotherapy",
+      "bioon_celltherapy"
+    ],
+    "content": "Lancet：双靶点CAR-T突破复发难治骨髓瘤，TriPRIL首次人体试验显示80%患者响应，过半达无癌迹象\n来源：生物谷原创 2026-11-30 14:15\nTriPRIL细胞在部分患者治疗后6个月以上的血液中仍可检测到。该治疗也相对安全，没有严重的细胞因子释放综合征或神经毒性病例。\n马萨诸塞布里格姆总医院癌症研究所研究人员的首次人体研究发现，一种名为TriPRIL的嵌合抗原受体（CAR）T细胞疗法使15名复发或难治性多发性骨髓瘤患者中的12名癌症迹象减少或消失。TriPRIL——三聚APRIL（一种增殖诱导配体）的缩写——识别骨髓瘤细胞上的两种蛋白质而非仅一种。研究人员将他们的发现发表在《柳叶刀》上。\n靶向骨髓瘤细胞上的两种蛋白质\n多发性骨髓瘤是一种浆细胞癌症，浆细胞是制造抗体的免疫细胞。为了创建CAR-T细胞疗法，科学家修改患者的T细胞，使其能够找到并攻击骨髓瘤细胞。现有的CAR-T细胞疗法识别骨髓瘤细胞上的B细胞成熟抗原（BCMA）。TriPRIL由马萨诸塞布里格姆总医院研究人员工程化改造，使CAR-T细胞同时识别BCMA和第二种蛋白质——跨膜激活剂和CAML相互作用因子（TACI）。\n由于该治疗基于人类蛋白质，研究人员认为它可能不太容易导致抗药物抗体的产生，而抗药物抗体会降低其他CAR-T细胞的长期持续存在和效果。\n“靶向BCMA的CAR-T细胞疗法已经改变了多发性骨髓瘤的治疗，但大多数患者最终会复发，”共同资深作者、马萨诸塞布里格姆总医院癌症研究所细胞免疫治疗项目主任Marcela V. Maus医学博士、哲学博士说。“TriPRIL增加了TACI作为第二个靶点，使其能够找到并攻击骨髓瘤细胞，即使它们停止表达BCMA。”\n既往治疗失败后的应答\nI期TriPRIL试验在马萨诸塞布里格姆总医院癌症研究所治疗了15名多发性骨髓瘤在多种治疗后仍复发的患者。9名患者此前曾接受BCMA靶向CAR-T细胞治疗但癌症进展。15名患者中有12名（80%）响应，意味着癌症迹象至少减少一半。在8名（53%）患者中，血液、尿液和骨髓检测未发现活动性骨髓瘤迹象。\nTriPRIL细胞在部分患者治疗后6个月以上的血液中仍可检测到。该治疗也相对安全，没有严重的细胞因子释放综合征或神经毒性病例。\n“看到这种新疗法在靶向BCMA治疗后癌症复发的患者中起作用，非常引人注目，”Maus说。“同样令人鼓舞的是，我们检测的患者没有表现出针对TriPRIL的免疫反应。”\n由于该研究仅纳入15名患者且随访时间相对较短，研究人员需要更大规模、更长期的研究来确定获益持续多久并识别较少见的副作用。他们正在计划一项纳入更多患者和更长随访时间的II期试验。（生物谷Bioon.com）\n参考文献：\nBenjamin R Puliafito et al., Natural ligand-based CAR T-cell therapy targeting BCMA and TACI for relapsed or refractory multiple myeloma (TriPRIL): a non-randomised, phase 1, first-in-human trial, The Lancet (2026). DOI: 10.1016/s0140-6736(26)01806-4\n版权声明\n本网站所有注明“来源：生物谷”或“来源：bioon”的文字、图片和音视频资料，版权均属于生物谷网站所有。非经授权，任何媒体、网站或个人不得转载，否则将追究法律责任。取得书面授权转载时，须注明“来源：生物谷”。其它来源的文章系转载文章，本网所有转载文章系出于传递更多信息之目的，转载内容不代表本站立场。不希望被转载的媒体或个人可与我们联系，我们将立即进行删除处理。\n87%用户都在用生物谷APP 随时阅读、评论、分享交流 请扫描二维码下载->\n资讯分类\n热点推荐\n医药产业\n制药\n转化医学\n生物产业\n生物研究\n医疗健康\n医疗器械\n最新会议\n查看更多\n空中讲坛\n查看更多\n单细胞代谢组学在肿瘤领域的应用及方案设计\n开播时间: 2026-11-12 13:58\n解码细胞异质性 单细胞测序技术迭代与多组学转化应用\n开播时间: 2026-11-03 13:55\n解锁科研第一桶金：国自然项目申报经验分享\n开播时间: 2026-09-23 13:58\n查看更多",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "3a55cf8755f3f86c",
+    "score": 3.8,
+    "channel": "global",
+    "cluster_key": "target:bnct",
+    "flags": [],
+    "endpoint_verdict": "positive_data",
+    "verdict_basis": "numeric",
+    "confidence": 0.55,
+    "reasoning": "标题提供脑肿瘤复发后BNCT的长期生存数字，但无正文、样本量、终点定义或统计检验，只能视为初步疗效数字。",
+    "verify_todo": [
+      "核实试验名称、患者数、治疗方案和随访时间",
+      "核实OS及一年生存率的计算口径和统计不确定性",
+      "确认报道来源是否为会议报告"
+    ],
+    "article_type": "readout",
+    "title": "脑癌复发后仍能活过3年！日本BNCT公布长期生存数据，近八成患者生存超过1年！",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_408367",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-17T23:59:00+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "378c7b1efd4156f0",
+    "score": 3.8,
+    "channel": "china",
+    "cluster_key": "",
+    "flags": [],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.72,
+    "reasoning": "归入中国栏目；素材汇总12款新药的临床试验许可，主要属于开发启动节点，没有人体疗效或安全性结果，适合作为管线全景而非深度数据稿。",
+    "verify_todo": [
+      "逐项核实CDE默示许可日期、适应证和试验登记号",
+      "区分真正进入人体试验与仍处于临床前阶段的项目"
+    ],
+    "article_type": "landscape",
+    "title": "一周12款1类新药获批临床！国产10款领跑，ADC、三抗、iPSC细胞治疗齐亮相",
+    "url": "https://www.pharnexcloud.com/zixun/zcsp_406407",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "据摩熵医药中国药品审评数据库显示，上周（12月7日—12月13日），国内共有12款1类新药首次获得临床试验默示许可（IND），其中国产新药10款、进口新药2款。图源：摩熵医药-中国药品审评数据库从药物类型来看，本周获批临床的产品以治疗用生物制品为主，涵盖抗体药物、细胞治疗等研发方向，同时还有一款中药1.1类新药取得进展。基石药业、百济神州、和黄医药、诺华、安进等企业均有产品入围。一、国产10款新药首次获批临床本周国产1类新药共有10款产品首次获得临床试验默示许可，涉及抗体药物、细胞治疗及中药等多个领域。抗体药物方面，基石药业的注射用CS5006于12月9日获批临床，拟以单药用于晚期实体瘤。该产品是一款靶向ITGB4的新型ADC，由抗ITGB4人源IgG1抗体、专有亲水性CSL20连接子及拓扑异构酶I抑制剂Exatecan组成，采用半随机偶联方式，平均药物抗体比（DAR）约为4。图源：摩熵医药-全球药物研发数据库临床前研究显示，CS5006能够通过快速、深度的内吞作用，实现对ITGB4阳性肿瘤细胞的特异性杀伤，并借助旁观者效应进一步清除ITGB4阴性细胞，在多种CDX模型中展现出抗肿瘤活性。上海礼邦医药的注射用AP308于12月8日获批临床，拟用于IgA肾病。该产品是一种工程化重组IgA蛋白酶，能够切割IgA1及相关免疫复合物，旨在减少肾小球内IgA免疫复合物沉积，为IgA肾病治疗提供新的研发方向。图源：摩熵医药-全球药物研发数据库此外，锴霖生物KT501注射液、百济神州注射用BG-T0920、和黄医药注射用HMPL-A177，以及上海靶康联耀生物注射用BCT-001也相继取得临床进展。其中，KT501是一款靶向CD19、BCMA和CD3的三特异性T细胞衔接器（TCE），拟用于类风湿关节炎；BG-T0920靶向CD3、CD22和BAFF-R，拟用于弥漫性大B细胞淋巴瘤及其他侵袭性B细胞恶性肿瘤；HMPL-A177为CDCP1/EGFR双抗ADC，拟用于不可切除的局部晚期或转移性实体瘤；BCT-001则拟用于晚期恶性实体瘤。细胞治疗方面，本周有3款产品取得临床进展，分别为无锡济元生物的CG101细胞注射液、河南省华隆生物的HL99自体T细胞注射液，以及深圳普瑞金生物的C2403细胞注射液，均于12月10日获得临床默示许可。其中，CG101是一款通用现货型iPSC来源免疫治疗产品，拟用于复发或难治性急性髓系白血病；HL99主要成分为多重活化T淋巴细胞（MATC），拟用于非鳞状非小细胞肺癌；C2403则拟用于根治性局部治疗后具有高复发风险的三阴性乳腺癌患者辅助治疗。中药领域，重庆希尔安药业的金菊消痤颗粒获得临床默示许可，注册分类为中药1.1类，于12月10日取得进展。二、两款进口1类新药首次在中国获批临床进口1类新药方面，本周共有2款不同品种首次获得中国临床试验默示许可，分别来自诺华和安进。诺华的PAC001注射液于12月8日获批临床，拟用于既往或近期发生心肌梗死的成人患者，以降低非致死性心肌梗死、冠心病死亡及紧急冠状动脉血运重建的风险。图源：摩熵医药-全球药物研发数据库公开资料显示，PAC001的通用名为pacibekitug，是一款抗IL-6单克隆抗体，对IL-6具有较高亲和力，研发方向聚焦于缓解与动脉粥样硬化性心血管疾病（ASCVD）相关的全身炎症。另一款产品为安进的AMG 562，于12月8日获批临床，拟用于活动性难治性类风湿关节炎。该产品是一款半衰期延长的CD3/CD19双特异性抗体。AMG 562对应两个受理号，分别为JXSL2600297和JXSL2600296，按药物品种去重后计为1款。小结一周之内，12款1类新药首次在中国获得临床试验默示许可，其中国产产品占据10款，进口产品为2款。国产1类新药仍是本周临床进展的主要力量。从研发方向来看，抗体药物和细胞治疗产品占据较大比重，覆盖肿瘤、自身免疫性疾病及心血管疾病等多个治疗领域。CS5006、AP308等产品也展现出不同的研发思路，为相关疾病领域带来新的候选药物。扩展阅读：1. 基石药业三特异性抗体CS2009敲定两项一线非小细胞肺癌全球III期临床研究，头对头挑战K药！2. 2026年第49周11.30-12.06国内创新药/改良型新药申请临床/获批临床/申请上市/获批上市数据分析\npacibekitug相关推荐\n同靶点药品：\n淫羊藿素\n癌症疫苗\nCR-001\npacibekitug\nbezisterim\n同适应症药品：\n环孢素\n安沐奇塔单抗\n阿可替尼\n奥妥珠单抗\n度普利尤单抗\n维奈克拉\n索特西普\n达格列净\n紫杉醇\n瑞卡西单抗\n相关靶点：\nIL-6\n相关适应症：\n类风湿关节炎\n心肌梗死\n系统性红斑狼疮\n肾病\n动脉粥样硬化\n自身炎症性疾病\n慢性肾脏疾病\n肾功能不全\n腹主动脉瘤\n相关企业：\nTourmaline Bio Inc\n基石药业*点击下方数字查看更多企业相关数据\n全球药物研发信息\n40条\n中国药品审评信息\n67条\n中国药品批文\n3条\n药品招投标\n182条\n全球临床试验\n51条\n中国临床试验\n27条\n一致性评价\n3条\n美国FDA批准药品\n医药投融资\n药物集中采购\n境内外生产药品备案信息\n查看更多\n百济神州*点击下方数字查看更多企业相关数据\n全球药物研发信息\n92条\n中国药品审评信息\n862条\n中国药品批文\n7条\n药品招投标\n242条\n全球临床试验\n287条\n中国临床试验\n183条\n一致性评价\n1条\n美国FDA批准药品\n3条\n医药投融资\n药物集中采购\n境内外生产药品备案信息\n查看更多\n和黄医药*点击下方数字查看更多企业相关数据\n全球药物研发信息\n11条\n中国药品审评信息\n1条\n中国药品批文\n药品招投标\n23条\n全球临床试验\n中国临床试验\n88条\n一致性评价\n美国FDA批准药品\n医药投融资\n药物集中采购\n境内外生产药品备案信息\n查看更多\n<END>\n*声明：本文由入驻摩熵医药的相关人员撰写或转载，观点仅代表作者本人，不代表摩熵医药的立场。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-15T10:17:55+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "3202e4425a24fa45",
+    "score": 3.8,
+    "channel": "global",
+    "cluster_key": "target:til",
+    "flags": [],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.45,
+    "reasoning": "归入全球栏目；文章围绕三项改善TIL疗效与持久性的策略展开，属于跨研究综述，当前材料未给出单项试验的明确终点结论或完整统计结果。",
+    "verify_todo": [
+      "核实三项研究的设计、样本量及各自终点",
+      "确认哪些结果为会议报告或正式发表",
+      "提取效应量、p值及安全性数据"
+    ],
+    "article_type": "landscape",
+    "title": "How to boost efficacy and prolong the effect of TIL therapy?",
+    "url": "https://www.esmo.org/insights-by-esmo/all-news/how-to-boost-efficacy-and-prolong-the-effect-of-til-therapy",
+    "sources": [
+      "esmo_news"
+    ],
+    "content": "Three studies investigated different strategies to enhance this adoptive cellular therapy involving genetic engineering, persistence of tumour-reactive clonotypes and maintenance of clonal diversity, and a reduction in screening time\nTumour infiltrating lymphocyte (TIL) products naturally contain a diverse repertoire capable of targeting multiple tumour antigens simultaneously, which may be advantageous in terms of efficacy ( JAMA. 2024;332:1924–1935 ). However, limitations of TIL therapy include the lack of antitumour response provided by abundant bystander T cells in the TIL product; even among tumour-reactive T cells, only a proportion are capable of inducing an antitumour response because of poor persistence due to terminal differentiation and exhaustion, leading to a lack of substantial clinical response ( Science. 2020;370:1328–1334 ).\nAt the ESMO Immuno-Oncology & Advanced Therapies Congress 2026 (London, 14–16 December), results from a first-in-human phase I trial of non-viral CRISPR-Cas9 PD-1 knockout TILs in patients with advanced melanoma provide proof of concept that TILs can be genetically modified ( Abstract 98O ).\n“The lack of reliance on a viral vector to modify the TILs avoids the manufacturing complexity, high costs and safety risks associated with viral vectors,” says Dr Michelle Krogsgaard from the New York University Grossman School of Medicine and the New York University Langone Medical Center, NY, USA, commenting on the findings. Ongoing complete responses ≥18 months after infusion were achieved in 2 of 10 patients, and a further 3 patients had stable disease (SD), 1 of whom had an ongoing response at 15 months. No new treatment-related adverse events or serious adverse reactions were reported. Continuing, Krogsgaard says, “It is encouraging that tumour reactivity was correlated to clinical outcomes : intracellular cytokine staining showed that tumour reactivity was highest in patients who had complete response or stable disease.” But, as 4 patients failed to respond to treatment, Krogsgaard suggests that using PD-1 knockout TILs may not be sufficient on its own and that tumour-reactive T cells are still required to induce a response.\nA second study presented at the Congress described the results of longitudinal tracking of T-cell receptor (TCR) clonotypes to elucidate the determinants of long-term clinical benefit ( Abstract 99O ). The data show that persistence of tumour-reactive clonotypes and maintenance of clonal diversity are linked to clinical response, and that phenotypic features and clonotype composition could help predict clinical outcomes. Longitudinal samples, including infusion product and pre- and post-infusion peripheral blood mononuclear cells were tracked in 9 patients who had various clinical responses to adoptive cellular therapy (ACT). In responders, infusion products and early post-infusion samples were consistently enriched for tumour-specific responses, but non-responders had fewer tumour-specific responses in blood prior to treatment and a more rapid decline of tumour-reactive clonotypes after ACT. “The researchers have devised a much-needed quantitative and qualitative means of measuring different clonotypes during ACT, and it is remarkable that some tumour-specific TCR clonotypes were detected more than 6 years since infusion,” comments Krogsgaard. She thinks this is a highly encouraging signal for TIL therapy, but is intrigued why some clonotypes persist while others diminish over time: “What are the characteristics of persistent T-cell clonotypes in terms of differentiation state, TCR affinity and metabolic fitness compared with non-persistent clonotypes, or is there presence of more antigen for these T cells to recognise, or are there inhibitory signals at play?”\nTaking TIL technology a step further, initial phase I trial results of neoantigen-reactive (NAR)-TIL therapy in heavily pre-treated patients with various solid tumours showed antitumour activity for TILs enriched for patient-specific tumour neoantigens, with a partial response and SD each reported in 1 patient ( Abstract 100O ). Of 26 patients screened, 10 had NAR-TILs identified and 5 received treatment. Toxicities were largely consistent with lymphodepletion and high-dose interleukin-2. Commenting on the results, Krogsgaard says, “A key challenge seems to be the difficulty in identifying targets. Here, NAR-TILs were found in only about 38% of patients, which is concerning, and while we presume that the NAR-TILs are tumour-specific, there may be cross-reactivity with non-tumour TCRs. This methodology may require patients to also receive anti-PD-1 therapy to induce TIL expansion.” She thinks a highly positive aspect of the methodology was the replacement of whole-exome sequencing and plasmid-based tandem minigenes (TMGs) with whole-genome sequencing and linear DNA TMGs to reduce the screening time from 12 to 6 weeks, which is important in the advanced cancer setting. “While clinical outcomes are preliminary, with only 2 patients responding to therapy, I think this study represents an important step to more personalised T-cell therapy ,” Krogsgaard adds.\nConcluding, Krogsgaard says, “These studies represent efforts to enhance TIL therapy. Improvements will come from using a combination of techniques to characterise the T cells that provide a good tumour response, alongside the use of genetic engineering to knock out inhibitory checkpoint receptors, such as PD-1 and LAG-3, while also considering long-term persistence of the antitumour response.”",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "en",
+    "published": "2026-12-15T10:07:00Z",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "5ff08cd89e581ebf",
+    "score": 3.7,
+    "channel": "global",
+    "cluster_key": "drug:trastuzumab-deruxtecan-pyrotinib",
+    "flags": [
+      "positive_data",
+      "small_n",
+      "surrogate",
+      "stale"
+    ],
+    "endpoint_verdict": "positive_data",
+    "verdict_basis": "numeric",
+    "confidence": 0.78,
+    "reasoning": "归入全球栏目；Ⅰb/Ⅱ期TROPHY的中间分析报告了较高ORR数字，属于值得跟踪的早期信号，但依据是41例可评估患者的疗效数字而非达到主要终点的统计结论，同时触发小样本、替代终点和时效性扣分。",
+    "verify_todo": [
+      "核实试验注册号、设计、剂量和主要终点",
+      "提取ORR置信区间、确认缓解患者数及随访时间",
+      "核实间质性肺病等安全性事件及QoL数据"
+    ],
+    "article_type": "readout",
+    "title": "First-line trastuzumab deruxtecan plus pyrotinib shows promising antitumour activity in HER2-positive metastatic breast cancer",
+    "url": "https://www.esmo.org/insights-by-esmo/all-news/first-line-trastuzumab-deruxtecan-plus-pyrotinib-shows-promising-antitumour-activity-in-her2-positive-metastatic-breast-cancer",
+    "sources": [
+      "esmo_news"
+    ],
+    "content": "Preliminary data from the phase Ib/II TROPHY study are positive, although safety and impact on quality of life require further investigation\nAn objective response rate (ORR) of 92.7% was reported in an interim analysis of the phase Ib/II TROPHY study , the first trial to evaluate a HER2-targeted antibody–drug conjugate (ADC) – in this case, trastuzumab deruxtecan (T-DXd) – plus a tyrosine kinase inhibitor (TKI) – the irreversible, pan-HER receptor inhibitor pyrotinib – for HER2-positive metastatic breast cancer (mBC) in the first-line setting ( Abstract 99RO ). The data from 41 evaluable patients were presented at the ESMO Asia Congress 2026 (Singapore, 4–6 December). Synergistic antitumour activity between HER2-targeted ADCs and TKIs has previously been suggested by preclinical and clinical studies ( Cancer Res Commun. 2023;3:1927–1939 ; Ann Oncol. 2026;37:341–352 ; Clin Breast Cancer. 2026;26:21–30 ), and both T-DXd and pyrotinib are individually approved and widely used in China as first-line regimens (with pertuzumab or trastuzumab and docetaxel, respectively) in patients with HER2-positive mBC.\nIn TROPHY, a complete response (CR) was observed in 6 patients (14.6%) and a partial response (PR) in 32 patients (78.0%).\nProf. Hee Kyung Ahn from the Samsung Medical Center, Seoul, Korea, says the responses are very encouraging, however, “These are preliminary findings in a small population with a short median follow-up of 10.9 months,” she notes. “A longer follow-up is needed to see whether the addition of pyrotinib can further improve the depth and durability of response, delay the emergence of resistance and improve survival.”\nEvidence of intracranial activity was also found among 7 patients with central nervous system (CNS) metastases who achieved an ORR of 100% (2 CR and 5 PR). According to Ahn, “A focus on patients with CNS metastases would provide additional insights given the high intracranial response rate observed, and the combination should also be tested in a randomised trial against T-DXd monotherapy to see if there is any real efficacy benefit with pyrotinib.”\nIn the TROPHY study , grade ≥3 treatment-related adverse events occurred in 68.9% of patients, and more than 90% of patients experienced diarrhoea (20.0% at grade ≥3). This is substantially higher than the rates of diarrhoea reported in the DESTINY-Breast09 trial with first-line T-DXd plus pertuzumab (55.9% of patients had any-grade diarrhoea and 6.8% grade ≥3) ( N Engl J Med. 2026;394:551–562 ). “In light of these data, the balance between efficacy and safety needs to be carefully considered,” concludes Ahn. “Given that patients can remain on treatment for several years, the impact on quality of life and treatment adherence is especially important, and studies focusing on patient-reported outcomes will help to provide further insights into the feasibility of this regimen.”",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "en",
+    "published": "2026-12-07T09:16:00Z",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "863abd3e6d0dbd46",
+    "score": 3.7,
+    "channel": "global",
+    "cluster_key": "target:cell-free-rna",
+    "flags": [
+      "positive_data"
+    ],
+    "endpoint_verdict": "positive_data",
+    "verdict_basis": "numeric",
+    "confidence": 0.74,
+    "reasoning": "归入全球栏目；91例CAR-T患者的血浆游离RNA特征与一年缓解相关，可能具有患者分层价值，但材料仅给出风险降低80%的数字，没有正式统计检验、验证队列或独立预测性能。",
+    "verify_todo": [
+      "核实Cell Reports Medicine原始论文及研究设计",
+      "提取风险比、置信区间、p值和模型校正变量",
+      "确认是否存在独立外部验证队列",
+      "确认发布日期未知对应的准确发表时间"
+    ],
+    "article_type": "readout",
+    "title": "抽一管血，预判CAR-T细胞疗效：Cell子刊发现血浆游离RNA携带肿瘤微环境信号，高风险患者进展风险降低80%",
+    "url": "http://news.bioon.com/article/b50d96632577.html",
+    "sources": [
+      "bioon_tumor_immunotherapy"
+    ],
+    "content": "抽一管血，预判CAR-T细胞疗效：Cell子刊发现血浆游离RNA携带肿瘤微环境信号，高风险患者进展风险降低80%\n来源：生物谷原创 2026-11-27 14:14\n该遗传特征来自细胞游离RNA——细胞脱落到血流中的遗传物质碎片。研究人员表示，它提供了一窥肿瘤局部环境的机会，而无需进行活检。\n康奈尔大学工程师和丹娜-法伯癌症研究所肿瘤学家发现，血浆中漂浮的RNA携带淋巴瘤肿瘤周围环境的特征信号，该信号与患者一年后是否仍处于缓解期相关。\n在丹娜-法伯癌症研究所接受强效细胞治疗的91名淋巴瘤患者中，治疗前血液中携带特定基因表达特征的患者，癌症进展的可能性远低。根据康奈尔大学和丹娜-法伯的一项新研究，该特征高分患者的进展风险比低分患者低80%。该研究于11月18日发表在《Cell Reports Medicine》期刊上。\n该遗传特征来自细胞游离RNA——细胞脱落到血流中的遗传物质碎片。研究人员表示，它提供了一窥肿瘤局部环境的机会，而无需进行活检。\n这项研究解决了当前一种针对侵袭性血液癌症——大B细胞淋巴瘤——治疗中的一个缺陷。抗CD19 CAR-T细胞疗法——将患者自身免疫细胞工程化改造以猎杀癌症——已经改变了大B细胞淋巴瘤患者的护理。但近一半患者要么无应答，要么在一年内复发。迄今为止，医生几乎没有可靠方法来预测谁会表现良好。\n“CAR-T细胞疗法是过去几十年重大突破之一，但并非每位患者都有应答，”领导该研究的康奈尔大学Duffield工程学院Meinig生物医学工程学院教授Iwijn De Vlaminck说。\nDe Vlaminck实验室博士生、该研究共同第一作者之一Glory Feyisayo Agun说，该治疗的复杂性使结果难以预测。“CAR-T细胞疗法具有较高的总体缓解率，但会随时间下降，而驱动患者应答差异的因素尚未完全理解，”她说。\n读取“邻里环境”\n近期研究指出，肿瘤微环境——围绕肿瘤的免疫细胞、结构细胞和血管细胞的混合物——是一个关键因素。之前的一项研究基于活检样本将淋巴瘤分为三种原型。具有“淋巴结样”环境的肿瘤在CAR-T治疗中表现更好。另外两种——一种以耗竭T细胞为主，一种以滤泡巨噬细胞和辅助细胞为主——与治疗失败相关。\n“如果你分析患者的骨髓组织，你可以捕捉到应答特征，”De Vlaminck说。“你可以采集组织和活检，但那是相当侵入性的。”\n他的团队想知道抽血能否完成同样的工作。“血浆中循环的RNA可能提供信号，为你打开一扇不仅通往免疫系统、还可能通往组织的窗口，”他说。“优势在于你可以非侵入性地采样。”\n研究人员分析了来自三个独立组的接受特定CAR-T细胞治疗产品患者治疗前采集的血浆。患者中位年龄为65岁。\n淋巴结样特征清晰显现。应答者在血浆RNA中的评分高于无应答者，与早期活检研究在肿瘤组织中的发现一致。在三个组中，评分高于中位数的患者生存期显著更长。\n该信号在血液中循环的免疫细胞中不存在——团队在匹配样本中进行了检查。这表明血浆RNA反映的是组织本身的活动，而非血液细胞组成的变化。\n“我们在循环细胞中没有看到这一点，”Agun说。“这是首次看到血浆作为肿瘤环境代理指标的情况之一。”\n“能够从血液而非组织中获取它——在我们看来是一项重大进展，因为它是微创的，”De Vlaminck说。\n一个明显的担忧是，该特征只是衡量患者有多少癌症。研究人员对照了肿瘤负荷的标准代理指标——乳酸脱氢酶，发现在化疗准备前没有显著相关性。在统计模型中，该评分也比临床因素更好地预测应答。他们还进行了其他几项测试，表明该特征对CAR-T应答具有特异性。\n下一步\n作者表示，该模型需要在更大规模、多机构队列中验证。这些发现尚未被证明能改变患者结局。\n“该研究聚焦于特定患者群体，”Agun说。“下一步是将其扩展到其他接受CAR-T治疗的患者。再下一步是在队列中验证，并观察这是否在不同背景下可重复。”\n如果发现成立，作者设想两种用途。医生可以在输注前识别具有不利肿瘤环境的患者，或许可以为他们提供旨在重塑该环境的额外治疗，如靶向放疗或针对巨噬细胞的药物。血液检测还可以在给予CAR-T细胞之前确认此类干预是否有效。\n“这种方法有超越淋巴瘤的潜力，”共同第一作者、博士Conor Loy说。他是Romix Biosciences的联合创始人，这是一家结合细胞游离RNA和AI推进精准医学的生物技术初创公司。“这项技术可以帮助指导治疗决策，将患者匹配到适合他们的治疗，并帮助医生选择与免疫疗法配对的治疗。”（生物谷Bioon.com）\n参考文献：\nConor Loy et al., Cell-free RNA signatures derived from the tumor microenvironment predict outcomes of CAR T therapy in large B cell lymphoma, Cell Reports Medicine (2026). DOI: 10.1016/j.xcrm.2026.103176.\n版权声明\n本网站所有注明“来源：生物谷”或“来源：bioon”的文字、图片和音视频资料，版权均属于生物谷网站所有。非经授权，任何媒体、网站或个人不得转载，否则将追究法律责任。取得书面授权转载时，须注明“来源：生物谷”。其它来源的文章系转载文章，本网所有转载文章系出于传递更多信息之目的，转载内容不代表本站立场。不希望被转载的媒体或个人可与我们联系，我们将立即进行删除处理。\n87%用户都在用生物谷APP 随时阅读、评论、分享交流 请扫描二维码下载->\n资讯分类\n热点推荐\n医药产业\n制药\n转化医学\n生物产业\n生物研究\n医疗健康\n医疗器械\n最新会议\n查看更多\n空中讲坛\n查看更多\n单细胞代谢组学在肿瘤领域的应用及方案设计\n开播时间: 2026-11-12 13:58\n解码细胞异质性 单细胞测序技术迭代与多组学转化应用\n开播时间: 2026-11-03 13:55\n解锁科研第一桶金：国自然项目申报经验分享\n开播时间: 2026-09-23 13:58\n查看更多",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "6261e70018e93428",
+    "score": 3.5,
+    "channel": "china",
+    "cluster_key": "",
+    "flags": [
+      "not_clinical",
+      "stale"
+    ],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.95,
+    "reasoning": "归入中国栏目；该文是心血管创新中药研发盘点，虽列出若干注册研究，但没有完整读出或明确统计结论，且发布已超过一周。",
+    "verify_todo": [
+      "核实盘点所列19项试验的注册号、阶段及是否已有结果",
+      "核实文中提到的随机对照研究是否正式发表"
+    ],
+    "article_type": "landscape",
+    "title": "心血管疾病中药研发情况盘点：1类中药18个、2类中药5个，74%临床集中在II期",
+    "url": "https://www.pharnexcloud.com/zixun/sd_403501",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "心血管疾病中成药市场洞察报告\n心血管疾病中成药市场洞察报告\n*本文内容节选自心血管疾病中成药市场洞察报告，若您对全文感兴趣，欢迎下载完整报告！\n摩熵咨询\n心血管疾病\n中药市场\n中药研发\n33页\n免费下载\n2020—2025年，18个1类中药与5个2类中药相继申报心血管疾病相关临床，2024年申报数量达到峰值；2020—2026年9月，19项创新中药临床试验完成登记，其中74%集中在II期；2025年，首批3项III期临床试验登记出现——沉默多年的心血管中药创新研发，正在以“1类复方制剂＋颗粒剂”为主力阵容重回活跃期，并以清达颗粒对照缬沙坦、芪参颗粒改善NT-proBNP等随机对照研究，探索基于现代医学指标的循证路径。摩熵咨询发布的《心血管疾病中成药市场洞察报告》，依托摩熵医药数据库的中国药品审评、临床试验、药品批文数据库，对心血管疾病相关中药的研发情况进行了系统盘点：从临床申请审评概览到1类、2类申报品种清单，从19项临床试验登记到代表性研究的核心数据，为医药企业立项评估与管线对标提供了完整的数据底座。一、临床申请审评概览：2024年申报达峰，1类复方颗粒剂为主回顾近年申报情况，心脑血管相关中药新药临床申报在2024年达到峰值（8个），整体以1类创新中药和复方口服制剂为主，颗粒剂是最主要的开发剂型。数据来源：摩熵医药-中国药品审评数据库从剂型分布看，申报以口服剂型为主，但仍有注射剂类新药申报。其中颗粒剂占比最高（43.5%），其次为片剂（21.7%），两者合计占比65.2%；注射剂占比8.7%，其余为胶囊剂、口服液体剂、丸剂及其他剂型。从单方/复方分布看，复方制剂占据主导地位，占比87.0%，单方制剂仅占13.0%。从注册类型看，1类中药（中药创新药）占比78.3%，显著高于2类中药（中药改良型新药）的21.7%，无3类（古代经典名方制剂）、4类（同名同方药）中药申报临床；注射剂全为单方1类新药。二、1类与2类临床申请：品种清单与获批情况（一）1类中成药：累计18个药品申报临床，心血管疾病治疗药为主2020—2025年间，累计18个1类中成药申报临床，2024年申报药品数量达到峰值（7个），以心血管疾病治疗药为主。数据来源：摩熵医药-中国药品审评数据库从ATC分类看，心血管疾病治疗药领域申报品种包括T89（Compound Danshen Dripping Pill）、补肾和脉颗粒、景红颗粒、静脉炎颗粒、芪参颗粒、芪红固本颗粒、五味益心颗粒、仙茜颗粒、心阳片（均为1.1类中药复方制剂），以及注射用丹酚酸A、注射用羟基红花黄色素A（1.2类提取物及其制剂）；血脂调节剂领域包括丹香颗粒（1.1类）与苦丁茶皂苷片、苦丁茶总皂苷提取物（1.2类）；抗高血压药领域包括清达颗粒、藤参降压颗粒（均为1.1类）；其他心脑血管与血液系统药物领域包括CRA、CRA片（均为1.2类）。绝大多数品种已获批准临床（默示许可）。（二）2类中成药：累计5个2.3类中药获临床试验默示许可2022—2025年间，累计5个2.3类中药（中药增加功能主治）获临床试验默示许可，均为心血管疾病治疗药，年度分布为2022年2个、2024年1个、2025年2个。数据来源：摩熵医药-中国药品审评数据库具体品种为大株红景天胶囊、冠心宁片、芪参益气滴丸、血府逐瘀口服液、松龄血脉康胶囊，审评结论均为批准临床（默示许可），相关申报药品数量总体不高。三、临床登记与上市情况：中期验证为主，新批文竞争激烈（一）临床登记：19项试验、74%集中于II期据摩熵医药数据库统计，2020—2026年9月，符合筛选条件的创新中药临床试验共19项，年度登记数量呈波动变化，2025年达到峰值（6项）；ATC分类上，心血管疾病治疗药累计登记13项、占比约68%。数据来源：摩熵医药-中国临床试验数据库从临床分期看，II期试验累计登记14项、占比约74%，I期和III期分别登记2项、3项；2020—2024年登记试验以I/II期为主，2025年首次出现III期临床试验登记，共3项，部分品种已进入后期临床开发阶段。注：临床试验仅统计符合筛选条件的创新药登记项目，与审评申请数据在注册类别、统计单位及纳入状态方面存在差异，不宜直接比较数量。（二）上市情况：批文集中于2020—2021年，大部分产品竞争环境激烈从批文分布看，2020—2025年获批上市批文集中于2020—2021年。按ATC分类，心血管疾病治疗药占比约95.2%，其他心脑血管与血液系统药物占约4.8%；按剂型分布，片剂与胶囊剂各占约38.1%，丸剂与颗粒剂各占约9.5%，注射剂占约4.8%；按单方/复方分布，复方占约85.7%，单方占约14.3%。数据来源：摩熵医药-中国药品批文数据库从竞争格局看，期间批文都为非首次上市品种，绝大部分为非独家产品（约95.2%）；对应14个品种中，约57.1%的品种同品种生产企业数量达50家及以上，约28.6%为10—49家，仅约14.3%不足10家，大部分产品竞争环境激烈。其中，通心舒胶囊当前MAH并非该品种首家MAH，首家MAH产品2002年上市后于2015年退市，当前MAH产品2020年上市。四、代表性临床试验：以现代医学指标验证中药价值（一）清达颗粒：与标准西药对比验证降压效果及停药后续效应清达颗粒为临床经验方创新转化品种。其已发表随机对照研究（ChiCTR2000033890）为多中心、随机、双盲、双模拟、阳性对照、非劣效研究，纳入552例低中危1级高血压患者，1:1分配至清达颗粒组（5g，每日2次）与缬沙坦组（80 mg，每日1次），治疗4周、停药随访4周。数据来源：摩熵医药-中国临床试验数据库治疗期结果显示，两组诊室血压及动态血压均有所降低，除夜间收缩压降低幅度在缬沙坦组更大（P=0.03）外，其余指标组间差异均无统计学意义；停药随访4周后，清达颗粒组各项血压指标仍略有下降，而缬沙坦组各项指标均有所回升，组间差异具有统计学意义（P＜0.05），提示清达颗粒可能具有一定的降压后续效应。其II期注册临床（CTR20244433）针对1级高血压中医辨证属肝阳上亢证者。（二）芪参颗粒：随机双盲研究证实改善NT-proBNP水平及生活质量芪参颗粒治疗慢性心力衰竭的随机双盲安慰剂对照研究（NCT03027375）在3中心开展，200例随机入组、191例纳入分析，研究对象为NYHA Ⅱ—Ⅳ级且NT-proBNP≥450 pg/mL的慢性心衰患者，在常规治疗基础上治疗12周。主要终点方面，治疗12周后NT-proBNP下降≥30%的患者比例，芪参颗粒组为50%、较安慰剂组的32%提高18.0个百分点（P=0.011），直接支持核心疗效结论；生活质量方面，芪参颗粒组MLHFQ评分由68.3分降至37.9分，安慰剂组由67.7分降至50.7分，体现患者报告结局的改善。其II期注册临床（CTR20254652）针对冠心病射血分数降低的慢性心力衰竭（气虚瘀毒证）。（需要说明的是，上述已发表临床研究与当前注册II期试验为不同研究项目，相关产品处方、工艺及技术关联有待进一步核实。）结语18个1类品种、5个2类品种、19项临床试验、3项III期登记——心血管中药创新研发的“中期验证”特征清晰可见：立项以复方口服制剂和颗粒剂为主，验证以II期为主要战场，突破以现代医学指标为评价语言。当清达颗粒的降压后续效应与芪参颗粒的NT-proBNP改善相继获得随机对照数据支持，心血管中药正在从“经验医学”走向“循证赛道”。资料来源：1. 摩熵医药数据库2. Pharmacological Research, 2024, 200:1070523. Frontiers in Pharmacology. 2022;13:10177344. 摩熵咨询《心血管疾病中成药市场洞察报告》相关拓展阅读：1. 心血管疾病中成药报告｜五大病种管理路径、四类ATC分类与代表中成药应用盘点2. 心血管疾病中成药市场格局：590亿存量市场下，头部品种和渠道变化全梳理3. 2026心血管疾病中成药行业总结与展望：疾病负担、创新研发与市场格局以上内容均来自摩熵咨询《2026年心血管疾病中成药市场洞察报告》，如需查看或下载完整版报告，可点击！\n缬沙坦相关推荐\n同靶点药品：\n厄贝沙坦\n阿利沙坦酯\n美阿沙坦钾\n缬沙坦\n坎地沙坦酯\n氯沙坦\n奥美沙坦酯\n奥美沙坦酯 + 苯磺酸氨氯地平\n替米沙坦\n厄贝沙坦 + 氢氯噻嗪\n同适应症药品：\n厄贝沙坦\n他达拉非\n达格列净\n来那度胺\n马昔腾坦\n司美格鲁肽\n吡非尼酮\n环孢素\nDeramiocel\n奥氟格列隆\n相关靶点：\nAGT\nAGTR1\n相关适应症：\n心脏衰竭\n高血压\n心力衰竭\n胰岛素抵抗综合征\n原发性高血压\n<END>\n*声明：本文由入驻摩熵医药的相关人员撰写或转载，观点仅代表作者本人，不代表摩熵医药的立场。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-09T17:19:51+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "a071d46da076bb84",
+    "score": 3.4,
+    "channel": "global",
+    "cluster_key": "target:btk",
+    "flags": [],
+    "endpoint_verdict": "unclear",
+    "verdict_basis": "none",
+    "confidence": 0.45,
+    "reasoning": "ASH 2026标题涉及多种BTK抑制剂组合在CLL中的进展，但没有正文、试验设计或终点统计，适合作为横向线索而非独立数据读出。",
+    "verify_todo": [
+      "核实涉及的具体试验和方案名称",
+      "提取PFS、ORR及安全性结果",
+      "确认是否为全体会议报告及是否已有正式全文"
+    ],
+    "article_type": "landscape",
+    "title": "<![CDATA[ASH 2026: Pirtobrutinib, Acalabrutinib Combos Advance CLL Care]]>",
+    "url": "https://www.targetedonc.com/view/ash-2026-cll-pirtobrutinib-majic-amplify-leukemia-acalabrutinib",
+    "sources": [
+      "targeted_oncology"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "en",
+    "published": "2026-12-17T18:00:00+00:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "2b8067b72d40e747",
+    "score": 3.4,
+    "channel": "china",
+    "cluster_key": "drug:HL99",
+    "flags": [],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.35,
+    "reasoning": "HL99获准开展临床属于启动开发节点，标题没有人体疗效或终点统计结论，因而数据成熟度有限。发布日期未知，需核实靶点、适应证、试验阶段及所谓“中原首创”的具体依据。",
+    "verify_todo": [
+      "核实HL99的靶点、分子类型、适应证和申办方",
+      "核实中国IND批准信息及是否已有注册试验记录",
+      "核实“中原细胞创新”所对应的首创性声明"
+    ],
+    "article_type": "milestone",
+    "title": "媒体聚焦｜HL99 IND 获批临床，见证中原细胞创新力量",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_408526",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "2dfaced2af8e576f",
+    "score": 3.2,
+    "channel": "global",
+    "cluster_key": "target:extracellular-vesicles",
+    "flags": [],
+    "endpoint_verdict": "unclear",
+    "verdict_basis": "none",
+    "confidence": 0.48,
+    "reasoning": "标题显示SAKK 16/14为ⅢA期随机试验并涉及非小细胞肺癌新辅助治疗及生物标志物，但无正文数据，无法判断主要终点结论。",
+    "verify_todo": [
+      "核实试验登记号、样本量及治疗组设计",
+      "提取无病生存、病理缓解和细胞外囊泡标志物结果",
+      "确认是否为会议摘要或全文发表"
+    ],
+    "article_type": "readout",
+    "title": "细胞外囊泡作为预后生物标志物：一项ⅢA期（N2）非小细胞肺癌新辅助化疗联合免疫治疗临床试验结果（SAKK 16/14）",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_408372",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-17T21:00:00+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "bc9403ac24b39b4c",
+    "score": 3.2,
+    "channel": "china",
+    "cluster_key": "drug:daraxonrasib",
+    "flags": [],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.45,
+    "reasoning": "归入中国栏目；Daraxonrasib启动中国临床试验属于开发里程碑，但素材没有试验阶段、注册号、入组规模或人体结果，且发布日期未知。",
+    "verify_todo": [
+      "核实NCT或CDA登记号、试验阶段和申办方",
+      "确认中国首批入组日期、主要终点及样本量",
+      "核实中国主要站点及全球同步开发状态"
+    ],
+    "article_type": "milestone",
+    "title": "国内开启Daraxonrasib(RMC-6236)临床试验",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_408377",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "d0d448c99a2d0386",
+    "score": 3.2,
+    "channel": "china",
+    "cluster_key": "target:mcl",
+    "flags": [
+      "positive_data"
+    ],
+    "endpoint_verdict": "positive_data",
+    "verdict_basis": "textual",
+    "confidence": 0.35,
+    "reasoning": "标题涉及初治MCL无化疗方案的MAIC疗效差异分析，但依据是探索性疗效数字而非预设主要终点的统计结论，研究设计和样本量亦未披露。发布日期未知，需核实研究性质、终点定义及完整结果。",
+    "verify_todo": [
+      "核实研究是否为回顾性分析或前瞻性研究，以及样本量、对照方式和主要终点",
+      "核实疗效差异是否有预设统计检验、置信区间或校正方法",
+      "核实MAIC方法、混杂控制及结论的外部验证情况"
+    ],
+    "article_type": "readout",
+    "title": "沈建箴教授：循证破局，范式进阶——MAIC分析探索疗效差异，无化疗方案为初治MCL一线治疗提供循证参考",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/zjgd_408321",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "9b006a0c7a39c1f2",
+    "score": 3.2,
+    "channel": "china",
+    "cluster_key": "drug:SYS6070",
+    "flags": [],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.4,
+    "reasoning": "SYS6070获得中国临床试验批准是早期开发里程碑，依据的是监管许可而非疗效数字或终点统计结论。若其双特异性机制覆盖临床需求有限的适应证，可能具备后续跟踪价值。发布日期未知，需核实靶点、机制和试验设计。",
+    "verify_todo": [
+      "核实SYS6070的靶点组合、适应证及作用机制",
+      "核实获批试验阶段、注册号、样本量和主要终点",
+      "核实国内竞争格局及该项目的首创性"
+    ],
+    "article_type": "milestone",
+    "title": "石药集团SYS6070注射液（双特异性抗体）在中国获临床试验批准",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_408344",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "77de6c6f95e7e195",
+    "score": 3.1,
+    "channel": "china",
+    "cluster_key": "drug:jiangu-gut-joint-particles",
+    "flags": [],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.93,
+    "reasoning": "事件仅为中药1.1类新药获得临床试验许可，属于启动临床的早期里程碑，尚无患者数据或终点结论。",
+    "verify_todo": [
+      "核实获批临床试验的登记号、试验分期和主要终点",
+      "核实拟开展试验的目标样本量"
+    ],
+    "article_type": "milestone",
+    "title": "以岭药业中药1.1类新药健骨关节颗粒获批临床，主攻膝骨关节炎肾虚络瘀证",
+    "url": "https://www.pharnexcloud.com/zixun/zcsp_408144",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "12月17日，以岭药业发布公告，全资子公司北京以岭药业自主研发的中药1.1类新药健骨关节颗粒近日获得国家药监局核准签发的《药物临床试验批准通知书》，拟用于治疗膝骨关节炎肾虚络瘀证。图源：以岭药业企业公告继芪秦通痹片获批上市后，以岭药业在骨骼肌肉系统疾病领域再添一款创新中药。同时，公司还有多款中药1类新药处于临床研发阶段，创新药管线持续丰富。一、直指膝骨关节炎！以岭药业新药获批临床健骨关节颗粒是以岭药业自主研发的中药1.1类新药，具有补肾健骨、活血通络、舒筋止痛的功效，拟用于治疗膝骨关节炎肾虚络瘀证。根据公告，该药适用症状包括关节疼痛、肿胀、关节僵硬、活动不利，以及腰膝酸软、头晕目眩、耳鸣、倦怠乏力、肢体麻木等，舌质暗或有瘀斑，脉沉。从研发进度来看，健骨关节颗粒的临床试验申请（受理号：CXZL2600106）于2026年10月获得CDE承办，并于同年12月获得临床试验默示许可，此次正式取得《药物临床试验批准通知书》，研发进程再进一步。图源：摩熵医药-中国药品审评数据库在骨骼肌肉系统疾病中成药领域，以岭药业已有产品率先实现上市。今年11月，公司自主研发的中药1类新药芪秦通痹片获批上市，用于治疗类风湿关节炎风寒湿痹证。从芪秦通痹片到健骨关节颗粒，以岭药业正逐步拓展类风湿关节炎、膝骨关节炎等疾病领域的创新中药布局。二、还有7款中药1类新药储备！多款已进入Ⅱ、Ⅲ期临床据摩熵医药数据库显示，在中药1类新药领域，以岭药业还有7款产品处于获批IND及以上阶段，覆盖呼吸系统疾病等多个治疗领域。\n石家庄以岭药业股份有限公司全球新药研发阶段分布\n可直接点击跳转到数据库免费查看最新数据详细信息\n图源：摩熵医药-中国药品审评数据库其中，芪龙定喘片于2026年7月29日进入Ⅱ期临床，拟用于治疗慢性阻塞性肺疾病；连花御屏颗粒于2025年7月21日进入Ⅱ期临床，拟用于治疗普通感冒；藿夏感冒颗粒则于2025年9月22日进入Ⅲ期临床，同样拟用于普通感冒。整体来看，以岭药业多款中药1类新药已进入临床中后期阶段，研发管线覆盖多个疾病领域，后续研发及上市转化进展值得关注。结语从骨骼肌肉系统疾病领域的新药布局，到呼吸系统疾病等领域的多款在研品种，以岭药业正持续推进中药创新药研发。此次健骨关节颗粒获批临床，进一步丰富了公司的创新药管线。随着现有在研品种陆续推进，公司中药创新药储备及后续研发进展值得持续关注。\n石家庄以岭药业股份有限公司过评汇总分布\n可直接点击跳转到数据库免费查看最新数据详细信息\n参考来源：[1] CDE/NMPA官网[2] 摩熵医药（原药融云）数据库扩展阅读：1. 以岭药业两款中药新药同步获批：芪秦通痹片剑指类风湿关节炎，半夏白术天麻汤颗粒激活经典名方2. ‌以岭药业中药1.1类新药小儿连花感冒颗粒获批上市，瞄准4-12岁儿童风热感冒赛道‌，管线持续扩容中3. 以岭药业中药1.1类新药芪龙定喘片获批临床，剑指百亿慢阻肺市场，19款产品矩阵夯实龙头地位\n健骨关节颗粒*点击下方数字查看更多药品相关数据\n全球药物研发信息\n1条\n中国药品审评信息\n1条\n中国药品批文\n药品招投标\n全球临床试验\n中国临床试验\n一致性评价\n美国FDA批准药品\n查看更多\n石家庄以岭药业股份有限公司*点击下方数字查看更多企业相关数据\n全球药物研发信息\n25条\n中国药品审评信息\n266条\n中国药品批文\n78条\n药品招投标\n4253条\n全球临床试验\n14条\n中国临床试验\n96条\n一致性评价\n6条\n美国FDA批准药品\n医药投融资\n药物集中采购\n境内外生产药品备案信息\n查看更多\n<END>\n*声明：本文由入驻摩熵医药的相关人员撰写或转载，观点仅代表作者本人，不代表摩熵医药的立场。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-18T10:06:16+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "62e44116b15d5382",
+    "score": 2.8,
+    "channel": "global",
+    "cluster_key": "drug:taletrectinib",
+    "flags": [],
+    "endpoint_verdict": "unclear",
+    "verdict_basis": "none",
+    "confidence": 0.3,
+    "reasoning": "归入全球栏目；素材是药物耐受性与用药沟通的讨论性内容，未提供可核验的疗效数字、统计检验或明确终点结论，因此不足以作为数据读出报道。",
+    "verify_todo": [
+      "核实原始试验名称、样本量、对照设计及安全性数据",
+      "核实是否存在正式终点统计结论"
+    ],
+    "article_type": "landscape",
+    "title": "<![CDATA[Taletrectinib Tolerability, Counseling, and Final Takeaway ]]>",
+    "url": "https://www.targetedonc.com/view/taletrectinib-tolerability-counseling-and-final-takeaway",
+    "sources": [
+      "targeted_oncology"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "en",
+    "published": "2026-12-15T17:36:17+00:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "d8135a667861468d",
+    "score": 2.8,
+    "channel": "china",
+    "cluster_key": "",
+    "flags": [
+      "not_clinical"
+    ],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.95,
+    "reasoning": "归入中国栏目；内容是细胞与基因治疗监管政策及行业转化框架分析，没有具体临床试验读出，不符合本雷达的核心数据筛选范围。",
+    "verify_todo": [],
+    "article_type": "landscape",
+    "title": "818号令与CGT政策体系全解析：双轨监管、1+5+N与临床转化法定闭环",
+    "url": "https://www.pharnexcloud.com/zixun/sd_404692",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "818及其配套政策下，CGT行业发展趋势分析\n818及其配套政策下，CGT行业发展趋势分析\n*本文内容节选自818及其配套政策下，CGT行业发展趋势分析，若您对全文感兴趣，欢迎下载完整报告！\n摩熵咨询\n细胞与基因治疗（CGT）\n生物医学技术\n818政策\n50页\n免费下载\n一部行政法规，第一次把“临床研究—审查批准—临床应用—收费—持续监管”串成完整闭环；企业第一次以法定发起主体的身份站上主导位置；医院里的“医疗技术”与药厂里的“药品”，第一次被清晰划入两条互不混淆的监管轨道。2025年9月28日公布的818号令，连同2026年集中落地的配套制度，把CGT行业过去依靠试行办法、备案管理与“以研代商”灰色空间维系的转化路径，整体搬进法治化、标准化、双轨化的新框架。读懂这套政策体系，已经成为项目选路、合规实施与估值判断的第一道门槛。摩熵咨询发布的《818及其配套政策下，CGT行业发展趋势分析》研究报告，依托摩熵医药数据库与摩熵咨询的行业研究方法，围绕818号令及配套政策对细胞与基因治疗（CGT）行业的影响，从政策体系、商业模式、行业趋势和博鳌乐城实践四个方面展开研究。整合研发与上市产品数据、临床研究备案项目、企业合作案例及医疗机构布局，系统梳理了818号令的出台背景、配套制度、双轨监管安排与项目准入边界。本文内容摘自该报告，从政策升级动因、监管框架演进、法定闭环、“1+5+N”制度体系与818／828号令对比五个层面，呈现这套新规的完整逻辑。一、政策出台的产业背景：CGT从萌芽期走向商业化加速，监管升级成为必然（一）50多年发展历程：从探索期、曲折发展期到爆发期，仍处于相对萌芽阶段从CGT自身的发展历程看，行业经历了探索期、曲折发展期和爆发期，但与化药、大分子及小分子靶向药相比仍处于萌芽期。20世纪70年代起，基因载体技术、基因克隆技术、基因编辑技术和各种细胞治疗技术不断突破、成熟，为CGT发展奠定基础；1990—2012年，全球开展大量临床试验，基因治疗取得初步成功，但技术仍存在较大安全风险；2013年CRISPR/CAS9基因编辑技术成功发明，基因治疗的有效性和安全性均有所提高，推动行业迎来发展高潮；2017年美国首款基因疗法和细胞疗法获批上市，被视为CGT商业化元年。（二）细分赛道研发格局：CAR-T断层领先，大量赛道呈现“海外已验证、国内空白”CAR-T持续放量，AAV、ASO核酸药物陆续获批，未来CGT行业有望迎来分层式全面爆发，也需要更系统、前瞻和动态的监管体系。据摩熵医药数据库显示，CAR-T全球管线2850个、国内1613个，体量断层领先；全球17款、国内9款获批，是唯一在国内外同时实现大规模商业化的CGT细分。数据来源：摩熵医药-全球药物研发数据库大量细分赛道呈现“海外已验证、国内空白”的格局：溶瘤病毒、TCR、TIL、通用型同种异体细胞、间充质干细胞、CIL等已在海外商业化落地，国内仍处临床阶段；CAR-NK则是唯一全球尚未商业化的赛道。（三）CAR-T商业化验证：头部产品放量既证明价值，也倒逼全链条监管升级CAR-T头部产品持续放量，Carvykti、Yescarta和Breyanzi已进入十亿美元级产品行列，三款产品共同构成全球CAR-T商业市场的核心主体，验证了CGT的临床价值与商业潜力，并带动生产、CDMO、医疗服务及支付体系协同发展。但CAR-T高度个体化、全流程耦合和长期风险的特征，也要求监管从单一产品审批，转向覆盖全生命周期、全链条和风险分级的分类监管。CAR-T上市产品（12款）及简介数据来源：摩熵医药-全球药物研发数据库二、818号令出台前的制度背景：药品注册与医疗技术管理并行，但医疗技术转化制度长期缺位在818号令出台前，我国实际上已经存在“药品注册路径＋医疗技术路径”两套监管思路。药品路径已形成较成熟的制度链条：药学与非临床研究→IND→分期临床试验→NDA／BLA→上市许可→上市后监管；医疗技术路径则主要依靠干细胞临床研究办法、体细胞治疗征求意见稿、医疗技术临床应用管理办法及各类技术原则支撑。沿时间线看，2009年《允许临床应用的第三类医疗技术目录》将自体免疫细胞治疗技术归入第三类医疗技术目录，《医疗技术临床应用管理办法》将基因治疗技术归入第三类医疗技术目录；2015年《关于取消非行政许可审批事项决定》取消第三类医疗技术临床应用准入审批；2017年《细胞治疗产品研究与评价技术指导原则（试行）》明确细胞疗法和基因疗法按生物制品管理，同年《干细胞临床研究管理办法（试行）》提出干细胞治疗临床研究的申报要求；2019年《体细胞治疗临床研究和转化应用管理办法（试行）》允许体细胞疗法在备案医疗机构应用；2020—2023年，《药品注册管理办法》《免疫细胞治疗产品临床试验技术指导原则（试行）》《人源干细胞产品药学研究与评价技术指导原则（试行）》《基因修饰细胞治疗产品非临床研究技术指导原则（试行）》等密集发布。两条路径并行演进的结果是：药品路径越来越成熟，医疗技术路径却仍停留在“研究可以备案、应用缺少统一转化制度”的状态。随着CAR-T商业化放量、细胞与基因治疗技术不断突破，这种制度落差已经难以支撑产业下一阶段的发展，818号令的出台因此具有必然性。三、818号令与“1+5+N”：从行政法规到分类化、可操作的全流程监管体系（一）818号令的核心突破：首次建立医疗技术转化的法定闭环818号令首次将相对分散、以试行办法和备案管理为主的医疗技术路径上升为国家行政法规，首次建立医疗技术转化的法定闭环，初步打通“临床研究—审查批准—临床应用—收费—持续监管”的完整链条。临床研究完成后，安全、有效且符合伦理要求的生物医学新技术，可以向国家卫健委申请临床转化应用；经批准后，符合条件的医疗机构可以开展应用并按规定收费。报告将这一变化概括为：生物医学新技术管理由“研究备案”进一步延伸至“转化审批”和“应用后再评估”。（二）“1+5+N”制度体系：统一基本规则，专项指引实施差异化管理“1”项上位法规，即《生物医学新技术临床研究和临床转化应用管理条例》，明确临床研究、转化应用及监督管理的总体规则；“5”类通用配套制度，分别规范临床转化应用审批、技术风险分级、临床研究备案服务、新技术界定、备案清单及转化应用申报等关键环节；“N”项专项技术指引，首批发布14项备案指引，覆盖基因治疗、体细胞治疗、干细胞、脑机接口、异种移植、组织工程等前沿技术。这一体系既统一了基本规则，又通过专项指引实施差异化管理，推动生物医学新技术由原则监管走向分类化、可操作的全流程管理。四、818号令三阶段全流程：临床研究备案、转化审批、应用收费与再评估报告将818号令下的全流程监管分为三个阶段，并给出各阶段的参与主体、机构条件、时限、费用与监管要求。三个阶段前后衔接，构成从实验室研究到临床应用、再到持续监督的完整闭环。（一）第一阶段：临床研究实行备案制，放开主体、强化事后监管参与主体为我国境内依法成立的法人，不再局限于医疗机构，既可由医疗机构发起IIT，也可由生物医药企业发起IST。临床研究机构必须为三级甲等医疗机构，并具备符合要求的临床研究学术委员会和伦理委员会。项目通过学术与伦理审查后，临床研究机构应在5个工作日内向卫健委备案。监管上强化事后监督，国家卫健委可对已备案研究开展监督评估，发现技术或伦理风险时，可要求暂停、调整或终止。费用上明确，临床研究阶段不得向受试者收取与生物医学新技术临床研究有关的费用。报告同时提示，条例还对非临床研究基础、备案变更、记录与材料保存时限、第三方技术机构支持、定期报告以及暂停／终止情形作出特别规定。配套文件为《生物医学新技术临床研究备案服务指南及咨询途径》《生物医学新技术风险分级指南》。其核心导向是放开主体、强化备案管理，首次明确企业可以作为新技术临床研究发起主体，同时强化事后监管与风险防控。（二）第二阶段：临床转化实行审批制，建立通道并明确时限申请主体为临床研究发起机构，可以是医疗机构，也可以是生物医药企业。准入逻辑是完成临床研究并证明安全、有效、符合伦理后，方可申请临床转化应用。审批流程上，国家卫健委受理申请后5个工作日内转交专业机构评估，自收到评估意见之日起15个工作日内作出决定。配套文件为《生物医学新技术临床转化应用审批工作规范（试行）》《生物医学新技术临床转化应用申报指南》。其制度意义在于建立审批通道并明确时限，确保临床研究向转化应用顺畅过渡。（三）第三阶段：临床应用允许规范收费，同时强化再评估与退出医疗机构开展临床应用，可以按照规定收取费用；同时建立再评估机制，对应用过程中的安全性、有效性和风险状况持续跟踪。高风险技术批准后5年内、中风险3年内、低风险1年内，只能在参与临床研究的机构内应用；期满未出现技术安全性、有效性认识上的改变，或者再评估证实获益远大于风险的，其他符合条件的医疗机构方可展开临床应用。对出现严重不良反应或不可控风险、经评估不能保证安全有效的已批准技术，监管机关有权决定禁止临床应用。配套文件为《生物医学新技术临床转化应用审批工作规范（试行）》。其核心导向是允许规范收费、强化再评估，并建立退出机制以保障安全有效。五、临床转化应用审批与申报：准入范围、申请条件、职责分工和办理时限（一）审批范围与排除情形：只覆盖清单内、高度个性化或罕见病技术，器械不纳入审批范围限定为已列入《生物医学新技术临床研究备案指导清单》的生物医学新技术，并须满足下列情形之一：一是个性化程度高，国内尚没有使用同类机制原理的药品获得上市许可或者已启动确证性临床试验；二是用于治疗罕见病，国内尚没有使用同类机制原理、针对相同适应症的药品获得上市许可或者已启动确证性临床试验。对符合《医疗器械监督管理条例》医疗器械定义的，应按医疗器械法规注册管理，不纳入生物医学新技术临床转化应用审批范围。（二）申请条件：依法备案并完成研究、证明安全有效且符合伦理、多中心获得一致结论生物医学新技术申请临床转化应用，应当同时具备三项条件：经依法备案并完成生物医学新技术临床研究；临床研究证明该技术安全、有效，符合伦理原则；在临床研究阶段，经多中心参与，遵守临床应用操作规范独立实施该技术，获得一致的安全性、有效性结论。（三）职责分工与办理时限：形式审查、专业评估、部门审核三级衔接国家卫生健康委负责全国临床转化应用审批和监督管理；中国生物技术发展中心（生物中心）承担申请评估，并协同配合应用后再评估；国家卫生健康委医疗管理服务指导中心（医管中心）承担应用后再评估，并协同配合机构和人员资质、临床应用操作规范评估；县级以上卫生健康部门负责本行政区域临床转化应用监督管理。办理环节与时限为：形式审查5个工作日，由卫健委受理窗口负责材料齐全性审查；专业机构评估无明确时间，由生物中心＋医管中心负责材料核查、技术评估和伦理评估；部门审核15个工作日，由国家卫健委作出最终审批决定。（四）获批后风险分级管理：按5年、3年、1年限定机构使用，并纳入持续再评估高风险、中风险、低风险技术分别设置5年、3年、1年的机构限定使用期限，仅限原临床研究机构（含多中心）使用，每年上报应用情况和安全性数据，获批后实施限制管理并纳入持续再评估。风险等级不同，审查严格程度、随访要求和再评估节点也不同，后文将单独展开。（五）临床转化应用申报指南：标准流程约4—7个月，承办时限20个工作日《生物医学新技术临床转化应用申报指南》是申报实操依据，可帮助申报人员判断项目申报资格、明确材料要求、掌握审评节点与申诉时限、对齐评审重点、厘清主体责任，减少试错成本。指南载明实施主体为中华人民共和国国家卫生健康委员会，承办时限为20个工作日，依法进行评估另需时间不计算在该时限内。专家评估时间根据技术复杂程度而定，一般预计3—6个月，加上部门审核时间，标准流程整体约4—7个月。六、生物医学新技术界定与临床研究备案：先判路径，再按规则备案（一）四步界定逻辑：关键不在技术是否前沿，而在个性化程度与药品／器械属性能否走“生物医学新技术”路径，关键不在于是否使用了前沿生物技术，而在于项目是否具有高度个性化、是否适合按药品或器械管理，以及是否符合备案清单与转化应用界定条件。临床研究阶段，医疗机构参照《临床研究备案指导清单》自主判定归属，纳入清单的前沿技术可按818号令备案，符合药械定义的项目须按《药品管理法》《医疗器械监督管理条例》推进注册；临床转化应用阶段则增设门槛，仅限高度个性化疗法，或罕见病领域暂无同类机制药品上市／进入确证性Ⅲ期临床的技术，符合医疗器械定义的产品不得纳入转化审批。（二）三类项目的典型特征与监管路径判定为生物医学新技术的项目，典型特征是创新性强、个性化程度高，临床前／临床研究阶段可参考备案指导清单，后期转化应用需满足个性化及临床需求条件，适用阶段为“早期备案研究、后期按条件转化”；判定为药品的项目，标准化程度较高，可按药品研发路径开展，需依法开展临床试验和上市注册；判定为医疗器械的项目，符合医疗器械定义，以器械／设备／材料方式发挥作用，应按器械法规注册。三类项目从研究到应用的监管主体、申报路径和收费方式由此清晰区分。（三）临床研究备案服务指南：非临床研究前置、唯一系统申报、补正与不予备案情形明确开展生物医学新技术临床研究前，应当依法开展实验室研究、动物实验等非临床研究；经非临床研究证明该技术安全、有效的，方可开展临床研究。备案的法定主体是国家卫健委，材料受理、技术审核事务委托中国生物技术发展中心执行。指南统一明确备案实操路径，打通法规落地“最后一公里”：唯一申报载体为国家医学研究登记备案信息系统，规范线上填报路径；清晰界定申报主体、填报人和材料递交窗口，中国生物技术发展中心作为卫健委受托技术支撑单位接收材料；完整公示咨询渠道、沟通方式和材料补正流程。指南适用于已列入《生物医学新技术临床研究备案指导清单》的生物医学新技术，且满足下列要求之一、以判断安全性、有效性，明确适用范围、操作流程、技术要点等的活动：直接对人体进行操作；对离体的细胞、组织、器官等进行操作，后植入或者输入人体；对人的生殖细胞、合子、胚胎进行操作，后植入人体使其发育；以及国务院卫生健康部门规定的其他方式。七、风险分级与14条备案指引：用“统一骨架＋分类参数”实现宽进严管（一）三级风险分级：操作复杂度、可逆性、公共卫生与伦理影响共同决定监管强度风险分级基于技术操作复杂程度、对人体影响是否可逆、公共卫生与社会伦理影响等核心维度。风险越高，监管越强调审慎准入与持续监督。高风险技术审查最严格，机构锁定期5年，长期严格随访，再评估要求为5年后确认获益大于风险；中风险技术审查常规严格度，机构锁定期3年，常规随访，3年后确认获益大于风险；低风险技术审查差异化，机构锁定期1年，一般随访，1年后确认获益大于风险。理解高、中、低风险的判定标准和红线，能够帮助研发者、投资者和医疗机构评估项目风险、规划商业布局。（二）14条备案指引：把原则性规定翻译成可执行的备案门槛配套“操作手册”覆盖5大领域17个子类，均仅适用“不以药品／医疗器械注册为目的”的临床研究：基因治疗新技术1份指引合并4个子类，细胞及其衍生物治疗新技术6份，组织器官治疗新技术2份，微生物治疗技术3份，脑机接口新技术2份。8个核心内容模块覆盖前言、适用范围、总体考虑、机构和人员条件、受试物制备与质控、非临床研究、临床研究等。通过划准入线、细化特殊伦理、统一尺度，指引把三甲、学术＋伦理双委员会、PI执业医师＋高级职称、GCP培训、质量受权人等固化为可核查条件，并针对儿童、子代、神经数据、跨物种感染等风险给出专门审查要点，让不同机构、不同技术在同一框架下界定与备案，压缩自由裁量和重复研究空间。八、818与828号令对比：双轨制下“药术分家”，项目选路决定商业化节奏国务院先后发布的第818号令和第828号令，共同构建了中国CGT领域的“双轨制”监管体系，标志着我国细胞治疗正式迈入“合规＋创新”双轮驱动的发展期。“双轨制”监管体系，实现“药术分家”：818号令由国家卫健委负责监管，聚焦细胞治疗、基因治疗、再生医学等生物医学新技术的临床研究与转化应用，是我国首部专门规范生物医学新技术临床实施的行政法规；828号令由国家药监局监管，针对可标准化、规模化生产的细胞和基因治疗产品，规范药品注册与上市销售，适配规模化推广场景。前者管的是医院的“医疗技术”，后者管的是药厂的“药品”，分工明确、互不混淆。对企业而言，两条路径并行意味着必须为自己的项目明确选择一条主力通道，而不是“两头下注”：《界定指导原则（暂行）》把“个性化、不可规模化”的技术导向卫健委技术路径，把“标准化、可量产”的产品导向NMPA药品路径。这一判断，直接决定后续临床资源组织、制备质控体系、收费方式与商业化节奏。结语从818号令之前两套思路长期并行、医疗技术路径缺少统一转化制度，到“1+5+N”体系把原则监管推进到分类化、可操作的全流程管理，再到818与828号令实现“药术分家”，CGT行业的制度底座在一年多时间里被重新浇筑。企业首次成为法定发起主体、临床研究阶段禁止向受试者收费、获批转化后方可规范收费、高风险技术锁定原机构5年——每一条都在重写项目的现金流模型与竞争壁垒。这也正是摩熵咨询《818及其配套政策下，CGT行业发展趋势分析》报告由政策体系切入，进而展开商业模式、行业趋势与博鳌乐城实践分析的逻辑起点：路径选对了，后续的收入结构、临床资源与转化承接能力才有讨论的基础。资料来源：1. 摩熵咨询《818及其配套政策下，CGT行业发展趋势分析》；2. 摩熵医药数据库；3. 各企业2024及2025年财报、公开渠道信息；4. 国家药监局、CDE、国家卫健委、中国生物技术发展中心等官网公开数据；5. 《生物医学新技术临床转化应用审批工作规范（试行）》；6. 《生物医学新技术与药品、医疗器械界定指导原则（暂行）》；7. 《生物医学新技术临床研究备案服务指南》；8. 《生物医学新技术风险分级指南》。相关拓展阅读：1. CGT商业化模式变化｜药品型、医疗技术联合转化、平台服务与区域生态2. 818号令后CGT行业发展趋势研究｜149项备案、1033项IIT与区域分布3. 博鳌乐城58项CGT技术清单：13个疾病领域、适应症与公开价格全解析以上内容均来自摩熵咨询《818及其配套政策下，CGT行业发展趋势分析报告》，如需查看或下载完整版报告，可点击！\n<END>\n*声明：本文由入驻摩熵医药的相关人员撰写或转载，观点仅代表作者本人，不代表摩熵医药的立场。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-14T10:43:20+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "37804ecd12ebc528",
+    "score": 2.6,
+    "channel": "china",
+    "cluster_key": "target:til",
+    "flags": [
+      "small_n",
+      "single_arm"
+    ],
+    "endpoint_verdict": "positive_data",
+    "verdict_basis": "numeric",
+    "confidence": 0.58,
+    "reasoning": "报道以一名复发宫颈癌患者和单例缓解描述国产TIL项目进入II期，个案疗效不能代表试验终点，且缺少正式统计结论。",
+    "verify_todo": [
+      "核实药物名称、试验登记号和计划样本量",
+      "区分病例报告与II期队列数据",
+      "核实主要终点及实际入组进度"
+    ],
+    "article_type": "readout",
+    "title": "完全缓解超14个月——国产首个TIL新药冲进关键II期，复发转移患者有希望了",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_408368",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "一位多线治疗全都失败的复发宫颈癌患者，肝上的靶病灶有71.57毫米。 医生从她自己的肿瘤里，\"抓\"出了一批原本就在癌巢里跟癌细胞贴身肉搏过的免疫细胞，在体外扩编成一支大军，再输回她体内。 第12周复查，影像上那个71.57毫米的病灶——。\n<END>\n*版权声明：本网站所转载的文章，均来自互联网，旨在传递更多信息。鉴于互联网的开放性和文章创作的复杂性，我们无法保证所转载的所有文章均已获得原作者的明确授权。如果您是原作者或拥有相关权益，请与我们联系，我们将立即删除未经授权的文章。本网站转载文章仅为方便读者查阅和了解相关信息，并不代表我们认同其观点和内容。读者应自行判断和鉴别转载文章的真实性、合法性和有效性。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-17T23:59:00+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "75a47cca06e5fcae",
+    "score": 2.6,
+    "channel": "china",
+    "cluster_key": "drug:sys6088",
+    "flags": [
+      "preclinical"
+    ],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.94,
+    "reasoning": "SYS6088获得美国开展临床试验的许可，属于开发里程碑；现有依据主要为临床前模型结果，尚无人体安全性或疗效数据。",
+    "verify_todo": [
+      "核实FDA IND状态、拟开展试验分期及登记号",
+      "核实首个人体试验的主要终点和计划样本量",
+      "确认中美临床开发时间表"
+    ],
+    "article_type": "milestone",
+    "title": "石药集团PD-1/VEGFA/CTLA-4三特异性抗体SYS6088获FDA批准临床。主攻晚期/转移性实体瘤",
+    "url": "https://www.pharnexcloud.com/zixun/zcsp_406408",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "12月14日，石药集团（1093.HK）宣布，集团自主研发的SYS6088注射液已获得美国食品药品监督管理局（FDA）批准，可在美国开展临床试验。 此前，该产品已于2026年10月获得中国国家药品监督管理局（NMPA）批准开展临床试验，本次获批的临床适应症为晚期/转移性实体瘤。图源：石药集团企业公告SYS6088是一款重组人源化 PD-1/VEGFA/CTLA-4三特异性抗体，通过同时靶向肿瘤免疫微环境中的三个关键靶点，探索多通路协同抗肿瘤的治疗策略。一、三靶点协同，探索肿瘤免疫治疗新路径SYS6088可同时结合T细胞表面的PD-1、CTLA-4，以及肿瘤微环境中的VEGFA，从多个环节发挥抗肿瘤作用。其中，PD-1和CTLA-4双重阻断有助于解除T细胞受到的免疫抑制，逆转T细胞耗竭，恢复其抗肿瘤活性；与此同时，通过抑制VEGFA，可干预肿瘤血管生成，改善肿瘤免疫微环境。图源：摩熵医药-全球药物研发数据库此外，该产品还可在免疫启动阶段促进T细胞活化与扩增，形成免疫调节与抗血管生成相结合的协同抗肿瘤效应。在分子设计方面，SYS6088还对可结晶片段（Fc）进行了改造，旨在降低潜在毒性风险，并延长药物半衰期。二、临床前研究显示多种肿瘤模型抗肿瘤活性据石药集团披露，临床前研究显示，SYS6088具有较广泛的潜在适应症，在多种恶性肿瘤模型中均表现出显著的抗肿瘤作用及良好的安全性，显示出进一步临床开发的潜力。据摩熵医药数据库显示，SYS6088已于2026年10月获得中国国家药品监督管理局（NMPA）批准开展临床试验，本次获批的临床适应症为晚期/转移性实体瘤。图源：摩熵医药-全球药物研发数据库此次获得FDA临床试验许可，意味着SYS6088的国际临床开发取得进一步进展。随着后续临床研究推进，其在晚期/转移性实体瘤治疗中的安全性与有效性仍有待进一步验证。参考来源：[1] CDE/NMPA官网[2] 摩熵医药（原药融云）数据库扩展阅读：1. 石药集团首款三抗SYS6088与ADC新药SYS6062同日获批临床，晚期实体瘤布局双线加速2. 石药集团‌1类新药SYS6069获批临床拟攻恶性实体瘤，ADC管线扩至14款、5款冲刺III期3. 石药集团牵手康方生物：B7-H3 ADC SYS6043联合PD-1/VEGF双抗依沃西，国内联合疗法临床正式启动\n石药集团*点击下方数字查看更多企业相关数据\n全球药物研发信息\n125条\n中国药品审评信息\n2394条\n中国药品批文\n954条\n药品招投标\n54937条\n全球临床试验\n323条\n中国临床试验\n605条\n一致性评价\n263条\n美国FDA批准药品\n医药投融资\n药物集中采购\n境内外生产药品备案信息\n查看更多\n<END>\n*声明：本文由入驻摩熵医药的相关人员撰写或转载，观点仅代表作者本人，不代表摩熵医药的立场。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-15T17:56:50+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "382fef0ca1df003f",
+    "score": 2.5,
+    "channel": "china",
+    "cluster_key": "",
+    "flags": [
+      "not_clinical"
+    ],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.45,
+    "reasoning": "该条目是多个品种获批的汇总盘点，没有针对单一候选药的试验设计、疗效结果或终点统计结论，可作为监管环境素材而非深度临床数据选题。发布日期未知，具体统计口径及品种清单需核实。",
+    "verify_todo": [
+      "核实1217和74分别对应的统计口径与年度范围",
+      "核实所列创新药类别、批准类型及是否有明确临床读出",
+      "核实原始监管报告或年度报告出处"
+    ],
+    "article_type": "landscape",
+    "title": "1217 II 74个品种新获批准，含化1类等！",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_408343",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "564c8ec4557f5580",
+    "score": 2.4,
+    "channel": "china",
+    "cluster_key": "weekly-innovative-drug-report",
+    "flags": [
+      "not_clinical"
+    ],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.93,
+    "reasoning": "属于创新药申请与获批的周度盘点，主体为IND审批和管线统计，未提供可深挖的试验终点或疗效数据。",
+    "verify_todo": [],
+    "article_type": "landscape",
+    "title": "2026年第50周12.07-12.13国内创新药/改良型新药申请临床/获批临床/申请上市/获批上市数据分析",
+    "url": "https://www.pharnexcloud.com/zixun/bg_406965",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "摩熵咨询医药行业观察周报（2026.12.07-2026.12.13）\n摩熵咨询医药行业观察周报（2026.12.07-2026.12.13）\n*本文内容节选自摩熵咨询医药行业观察周报（2026.12.07-2026.12.13），若您对全文感兴趣，欢迎下载完整报告！\n摩熵咨询\n仿制药\n行业政策法规\n创新药/改良型新药\n22页\n免费下载\n1.1.1 总体概况根据摩熵医药数据库统计，2026.12.07-2026.12.13期间共有125个创新药/改良型新药临床申请/上市申请获国家药品监督管理局药品审评中心（CDE）承办（按受理号统计，不含补充申请）。其中国产药品受理号104个，进口药品受理号21个。本周共计29款创新药/改良型新药临床试验申请获得“默示许可”，包括化学药7款，生物药21款，中药1款。其中值得注意的有：（1）注射用AP3082026年12月08日，CDE官网公示：礼邦医药申报的注射用AP308获得临床试验默示许可，用于治疗IgA肾病。公开资料显示，AP308基于源自人体共生菌Thomasclavelia ramosa的IgA蛋白酶开发，可切割IgA1、半乳糖缺陷型IgA1（Gd-IgA1）、多聚IgA及IgA免疫复合物，并可直接清除于肾小球的IgA免疫复合物及补体C3沉积；在临床前研究中可于数分钟内起效，且不影响IgG、IgM等其他免疫球蛋白。（2）KT501注射液2026年12月09日，CDE官网公示：锴霖生物申报的KT501注射液获得临床试验默示许可，用于类风湿关节炎。公开资料显示，KT501是一款CD19/BCMA/CD3三特异性TCE，通过同时靶向CD19和BCMA覆盖不同阶段的B细胞，并利用CD3掩蔽设计，旨在增强B细胞清除的同时控制细胞因子释放。（3）注射用CS-50062026年12月09日，CDE官网公示：基石药业申报的注射用CS-5006获得临床试验默示许可，用于治疗晚期实体瘤。公开资料显示，CS5006是一款靶向新靶点ITGB4的ADC，由抗ITGB4人源IgG1抗体、基石药业专有的亲水性CSL20连接子，以及临床验证的拓扑异构酶I抑制剂Exatecan组成，采用半随机偶联，平均药物抗体比（DAR）值约为4。该产品兼具广谱强效的抗肿瘤活性与良好的安全性和PK特征。本周1款新药获批上市。2026年12月10日国家药品监督管理局发布药品批准证明文件送达信息：国家药品监督管理局批准上海复星医药申报的奥吡卡朋胶囊上市，该药适用于治疗接受左旋多巴/多巴脱羧酶抑制剂治疗后仍存在控制不佳的成人帕金森病患者，改善剂末现象（症状波动）。公开资料显示，奥吡卡朋是一种第三代儿茶酚-O-甲基转移酶（COMT）抑制剂，也是全球首个每日仅需睡前服用一次的COMT抑制剂。该药通过抑制左旋多巴在外周的代谢，提高左旋多巴血浆水平，从而延长药效，改善患者的运动症状波动。1.1.2 本周获批临床创新药/改良型新药信息速览（不含补充申请）备注：（1）此处未包括补充申请之情形；（2）此处所列创新药/改良型新药，主要是指CDE受理批准的1类、2类、5.1类以及生物制品3.1类和3.2类。（3）更多获批临床信息及研发进展详情及相关靶点全局分析等，可通过摩熵中国药品审评数据库获取并下载EXCEL表格。1.1.3 本周获批上市创新药信息速览备注：（1）此处所列新药，主要是指国家药品监督管理局（NMPA）首次批准在中国上市的药品，包括新分子实体（以及包含有新分子实体的复方）、生物药、中药和疫苗。其中，新分子实体主要是化药注册分类下的1类(境内外均未上市的创新药)、5.1类(境外上市的原研药申请在国内上市);生物药主要为NMPA首次批准的国产及进口生物药;不包括生物类似物、新适应症、新剂型。（2）更多信息如获批临床品种相关靶点、研发企业、全球上市及研发进展及相关靶点全局分析等，可通过摩熵医药数据库获取并下载EXCEL表格。同期事件：1. 2026年第50周12.07-12.13国内仿制药/生物类似物申报/审批数据分析2. 2026年第50周12.07-12.13国内医药大健康行业政策法规汇总3. 2026年第50周12.07-12.13全球创新药研发概览以上内容均来自｛ 摩熵咨询医药行业观察周报(2026.12.07-2026.12.13) ｝，如需查看或下载完整版报告，可点击！\n奥吡卡朋相关推荐\n同靶点药品：\n奥吡卡朋\n恩他卡朋\n同适应症药品：\n环孢素\nbuntanetap\n依维莫司\n利拉鲁肽\n利斯的明\n普拉克索\n奥吡卡朋\n人脐带间充质干细胞\n托泊替康\n利鲁唑\n相关靶点：\nCOMT\n相关适应症：\n帕金森病\n相关企业：\nAmneal Pharmaceuticals Inc\nNeurocrine Biosciences Inc\n复星万邦（江苏）医药集团有限公司\n<END>\n*声明：本文由入驻摩熵医药的相关人员撰写或转载，观点仅代表作者本人，不代表摩熵医药的立场。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-16T09:51:16+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "db33c26a96d60e4b",
+    "score": 2.2,
+    "channel": "china",
+    "cluster_key": "drug:yysw001",
+    "flags": [
+      "preclinical"
+    ],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.95,
+    "reasoning": "报道核心为JAK1候选药获得临床试验批准，依据主要为临床前抗炎和安全性描述，尚无人体临床数据。",
+    "verify_todo": [
+      "核实临床试验登记号、分期和首个临床研究方案",
+      "核实申报主体及适应症"
+    ],
+    "article_type": "milestone",
+    "title": "我校自主研发的抗类风湿关节炎创新药YYSW001获批临床试验",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_408520",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "CPU近日，我校药学院李志裕教授、卞金磊教授团队自主研发的化药1类创新药YYSW001片获得国家药品监督管理局颁发的《药物临床试验批准通知书》（编号：2026LP03853），获准开展类风湿关节炎适应症临床试验。该品种由我校与一又生物（上海）有限公司、梦阳药业（上海）有限公司联合申报。类风湿关节炎致残风险高、病程长，临床亟需兼顾疗效与长期用药安全性的创新药物。针对这一需求，研究团队通过基于结构的药物设计与成药性优化，发现了具有自主知识产权的高选择性口服JAK1抑制剂YYSW001。该分子具有优良的靶点选择性和药代动力学性质，在临床前研究中表现出良好的抗炎及关节保护作用。此外，该品种在免疫检查点抑制剂（ICI）相关心肌炎等严重免疫相关不良反应干预方面也具有研究潜力，有望为肿瘤免疫治疗相关重大临床难题提供新的解决思路。目前，该品种核心化合物专利已在中国、美国、日本、加拿大、澳大利亚、南非等多个国家及地区获得授权，为后续国际化开发奠定了基础。2022年，该成果以5000万元合同金额实现转化，经过四年校企联合攻关，成功从实验室走向临床开发阶段。近年来，学校深入实施有组织科研“兴药行动计划”，围绕新药创制优化科研布局，将成果培育、知识产权保护和产业转化贯穿新药研发全过程，不断完善校企联合开发机制，加快具有自主知识产权的创新药物进入临床研究。YYSW001获批临床试验，是学校持续加强创新策源能力和科技成果转化体系建设的又一重要成果。来源 | 科学技术研究院编辑 | 周倩\n<END>\n*版权声明：本网站所转载的文章，均来自互联网，旨在传递更多信息。鉴于互联网的开放性和文章创作的复杂性，我们无法保证所转载的所有文章均已获得原作者的明确授权。如果您是原作者或拥有相关权益，请与我们联系，我们将立即删除未经授权的文章。本网站转载文章仅为方便读者查阅和了解相关信息，并不代表我们认同其观点和内容。读者应自行判断和鉴别转载文章的真实性、合法性和有效性。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-18T08:48:00+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "a68c40c3d4161e73",
+    "score": 2.2,
+    "channel": "global",
+    "cluster_key": "",
+    "flags": [
+      "not_clinical",
+      "stale"
+    ],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.95,
+    "reasoning": "归入全球栏目；内容聚焦资源有限地区癌症诊疗可及性和项目设想，没有可评估的临床数据读出，且已非近日。",
+    "verify_todo": [],
+    "article_type": "landscape",
+    "title": "Working towards more equitable cancer care, one local challenge at a time",
+    "url": "https://www.esmo.org/insights-by-esmo/all-news/working-towards-more-equitable-cancer-care-one-local-challenge-at-a-time",
+    "sources": [
+      "esmo_news"
+    ],
+    "content": "Across Asia, Africa, and South America, six recipients of the 2026 ESMO Leadership and Career Development Award are investigating barriers to diagnosis, safe treatment and continuing cancer care. Their locally led projects could strengthen cancer services in resource-constrained settings and generate evidence and lessons for other health systems facing similar challenges.\nA simple medical appointment can be life changing. For example, a breast examination can raise suspicion of cancer. But what happens next depends on the tests and care a patient can access.\nIn South Sudan, a doctor wants to train colleagues to recognise warning signs of breast cancer; in Tanzania, an oncologist hopes to identify patients at risk of severe chemotherapy reactions before treatment begins.\nAcross three continents, five oncologists and a doctor aspiring to specialise in oncology, are investigating these gaps supported by the 2026 ESMO Leadership and Career Development Award . Their projects address early diagnosis, safer treatment, affordability, and remote care. Each starts with a problem encountered in practice and may produce findings relevant to other health systems.\nWhy does early cancer detection depend on diagnostic capacity?\nRecognising possible signs of cancer is only one step in the early detection process. Without timely referrals and diagnostic tests, even an early warning sign may not lead to an early diagnosis. At Juba Teaching Hospital in South Sudan , Dr Buga Charles George Kenyi , an early-career doctor, wants junior doctors and students training to become clinical officers (healthcare professionals who assess and treat patients) to learn how to examine women for signs of breast cancer . Many women, he says, reach cancer services after the disease has advanced, when treatment is harder, costlier or unavailable locally.\nClinical breast examination requires no expensive equipment. Kenyi hopes to strengthen referrals and record where delays occur between a woman’s first symptoms and her diagnosis. Kenyi is the first medical doctor from Logwerle, a village in South Sudan’s Central Equatoria State. He studied medicine in Cuba before returning to his home country. With support from the 2026 ESMO Leadership and Career Development Award, he will train with oncology specialists in Milan, Italy, with the aim of bringing new clinical skills and a teaching model back to Juba. “I will not learn oncology only for myself. I will bring it back and teach it,” he says.\nAt Needle Hospital in Hargeisa, Somaliland , most cancer patients arrive with advanced disease, according to clinical oncologist Dr Gebrekirstos Hagos . Limited diagnostic services and too few oncology staff complicate the decisions that follow. His one-year project aims to strengthen pathology services and bring surgeons, radiologists, pathologists, and other specialists together to review cases and plan care.\nHagos also intends to train health professionals, expand prevention and screening activities including HPV vaccinations, and lay the groundwork for a cancer registry. Records of the cancers seen locally could help clinicians plan services and give policymakers evidence from the population they serve. He hopes those records will eventually inform national cancer control planning , beginning with what his hospital actually sees.\nWhat delays diagnosis and disrupts cancer treatment? Cancer care can be interrupted at several points. A patient may struggle to reach specialist assessment before diagnosis, while someone already diagnosed may find the financial demands of treatment too hard and cannot continue care.\nTwo projects in Nepal examine those different barriers.\nA persistent mouth ulcer or white patch can be a warning sign of oral cancer. For someone in rural Nepal, having it examined by a specialist may mean a long, costly journey. Dr Vivek Ghosh , a radiation oncologist at Birat Cancer Institute, Birat Medical College Teaching Hospital in Biratnagar, says late diagnosis “frequently results in patients losing the opportunity for potentially curative treatment”. With support from the 2026 ESMO Leadership and Career Development Award, Ghosh will train community health workers to photograph suspicious oral lesions, particularly in people with risk factors such as tobacco or betel nut use. Specialists will review the images and refer those needing further investigation. Ghosh wants to “bring the specialist’s eyes closer to the patient”. The study will test the approach’s feasibility and diagnostic accuracy . The images cannot themselves confirm cancer, but the model could offer lessons for other communities where specialist access is limited.\nFor patients who do receive a diagnosis, the cost of coming back for treatment can pose another obstacle. At Nepal’s Patan Academy of Health Sciences, medical oncologist and assistant professor Dr Rajani Jha sees people with breast cancer struggling to afford their recommended treatment. “Can the patient actually access, afford, and complete that treatment?”, she asks. Travel, lost earnings, and medical bills can accumulate over months of care, making a medically sound treatment plan still impossible for a patient to follow. Jha’s prospective study will examine financial toxicity , the financial strain associated with cancer care, and develop breast cancer treatment pathways adapted to available resources. She hopes to identify patients at risk of abandoning treatment before care is interrupted. Resource-stratified care, she emphasises, “does not mean compromising the quality of treatment. It means delivering the best evidence-based care possible within the realities of available resources, without losing sight of individual patient needs and dignity”.\nCan remote symptom monitoring support care between hospital visits?\nFor patients undergoing treatment but living far from cancer services, seeking advice about a new symptom can itself require time, travel and money. Remote symptom monitoring could provide another way to stay in contact with clinical teams between hospital visits, but only if reported symptoms can be assessed and acted on.\nThat challenge is particularly visible in Peru’s high-altitude Apurímac region , where even asking a nurse about a new symptom can mean an expensive journey. Medical oncologist Dr Gustavo Sandival Ampuero Gasa , working with Hospital Regional Guillermo Díaz de la Vega in Abancay, is developing PRO-ÁCT Andes to help patients in remote communities stay in contact with clinical teams.\n“In our region, we have the clinical knowledge, the drive, and a deep understanding of our community's needs, but we have historically lacked the financial support required to build new pathways of care,” he says. Under the project, patients will send WhatsApp voice messages in Spanish or Quechua. Artificial intelligence will help process the reports for nursing staff, who will assess symptoms and decide what follow-up is needed. The aim is to extend oncology and palliative support and reduce treatment abandonment.\nThe approach still needs testing. But it starts with a familiar way of communicating and gives patients room to describe symptoms in Quechua, a language in which some may feel more comfortable explaining how they feel. Whether it helps people stay in care will depend on what happens after a message arrives, if a nurse is able to assess it, and if services are able to respond.\nHow genetic testing could make chemotherapy safer in resource-limited settings\nSome chemotherapy drugs can cause severe toxicity in patients whose bodies cannot process them normally. Genetic testing before treatment can help identify that risk, giving clinicians evidence to adjust the dose or consider another therapy before serious complications occur.\nThat is the opportunity oncologist Mariam Uledi is investigating at Bugando Medical Centre, a regional referral hospital in Tanzania’s Lake Zone . She has seen patients suffer severe side effects from chemotherapy, interrupting treatment or even requiring extensive hospital care, and wants to find out how testing before treatment could help clinicians anticipate some of those reactions.\nHer study focuses on fluoropyrimidines, including fluorouracil and capecitabine, commonly used to treat gastrointestinal cancers. The enzyme dihydropyrimidine dehydrogenase (DPD) helps the body break down these drugs. Certain variants in the DPYD gene impair its activity, increasing the risk of severe diarrhoea and dangerously low white blood cell counts that leave patients vulnerable to infection. Testing for DPD deficiency before treatment can guide dose adjustments or, in some cases, a different therapy.\nPre-treatment testing for DPD deficiency was recommended by the European Medicines Agency (EMA) in 2020 . Uledi aims to establish DPYD genetic testing at Bugando and train the clinical and laboratory staff to deliver it. The 2026 ESMO Leadership and Career Development Award protects her time for research previously squeezed around crowded clinics and wards. Her plans include clinical workflows so test results can inform prescribing decisions. There is another reason to carry out the work locally. “Current testing guidelines are based mainly on European populations, and very little is known about how common these variants are in African patients. Our research will help fill that gap,” Uledi says. For her, “one well-chosen test, delivered properly, is precision oncology”.\nCan local research advance global cancer equity?\nThe six projects supported by the 2026 ESMO Leadership and Career Development Award address questions that cancer services around the world also face: how to recognise cancer sooner, make treatment safer, and help people remain in care despite challenging settings. “We should not always be recipients of evidence generated elsewhere; we can also generate evidence that shapes international practice,” says Dr Rajani Jha.\nInsights might at first seem local, but their findings could have implications far beyond the hospitals where the studies begin. Genetic data from Tanzania could add evidence about patients poorly represented in existing research; records from Somaliland could reveal where local cancer services need strengthening. Work in Nepal and Peru may show which referral approaches, treatment affordability, and symptom monitoring are practical, and what staffing and support are needed.\nOther hospitals could use these findings to test similar approaches, and ease financial pressures on families and health services, although their effectiveness would still need to be evaluated in each setting.\nFor oncologists and doctors pursuing an impactful career in oncology, the 2026 ESMO Leadership and Career Development Award, gives them the time , mentorship and international connections to turn questions arising from their own practice into research they can lead and share more widely. For Kenyi, that opportunity is deeply personal: “This award means someone trusts me to build something, not only to survive in a hard system.”",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "en",
+    "published": "2026-12-10T08:55:00Z",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "a1429a87347af778",
+    "score": 2.0,
+    "channel": "china",
+    "cluster_key": "drug:qls7402",
+    "flags": [
+      "preclinical",
+      "stale"
+    ],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.8,
+    "reasoning": "归入中国栏目；国产长效siRNA项目获得临床试验许可属于早期里程碑，但组合减重和防反弹依据均来自临床前研究且已非近日，因此按仅动物或体外数据限制评分。",
+    "verify_todo": [
+      "核实具体靶点、Ⅰ期注册号及实际启动状态",
+      "确认是否存在任何已披露的人体药代或安全性数据",
+      "核实临床前减重效果对应的模型和量化结果"
+    ],
+    "article_type": "milestone",
+    "title": "齐鲁制药长效siRNA减重药QLS7402获批临床：GalNAc靶向调节脂肪代谢，探索联用GLP-1与防反弹！",
+    "url": "https://www.pharnexcloud.com/zixun/zcsp_404690",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "12月7日，齐鲁制药自主研发的肥胖治疗药物QLS7402注射液获得国家药品监督管理局（NMPA）临床试验批准。图源：CDE官网QLS7402是一款长效小干扰RNA（siRNA）药物，采用齐鲁制药自主研发的GalNAc肝靶向递送系统。与GLP-1类药物主要通过抑制食欲、减少进食量实现减重不同，QLS7402拟通过调节脂肪代谢发挥作用，拟开发注射频率为每3个月或每6个月皮下给药一次，探索长效体重管理新方案。一、不靠抑制食欲，探索减重新机制QLS7402的差异化之处在于其作用机制。作为一款长效siRNA药物，该药采用GalNAc肝靶向递送系统，通过肝脏靶向递送发挥作用，拟通过调节脂肪代谢实现减重，为肥胖治疗提供不同于GLP-1类药物的新思路。图源：摩熵医药-全球药物研发数据库除了单药减重潜力，QLS7402在联合治疗方面也展现出一定前景。临床前研究显示，在低剂量GLP-1类药物基础上联合QLS7402，可进一步增强减重效果，并有望在维持减重疗效的同时降低GLP-1类药物的使用剂量，从而减少剂量相关不良反应。此外，QLS7402还有望帮助患者在GLP-1类药物停药后维持体重、延缓体重反弹。若相关效果得到后续临床研究验证，有望为改善现有减重治疗停药后体重反弹等问题提供新的思路。二、齐鲁制药加码siRNA，创新药管线持续拓展QLS7402的临床获批，也进一步体现了齐鲁制药在小核酸药物领域的研发进展。摩熵医药数据库显示，今年以来，公司有超20款1类新药首次批准临床。图源：摩熵医药-中国药品审评数据库该药采用公司自主研发的GalNAc肝靶向递送系统，涉及小核酸药物分子设计、化学修饰、靶向递送等关键技术。目前，项目组正在积极推进Ⅰ期临床研究相关工作。在小核酸药物领域，齐鲁制药已有多个自主研发的siRNA药物进入临床阶段，覆盖代谢性疾病、补体介导疾病等多个治疗领域，并建立了涵盖早期发现、临床开发及规模化生产的研发与产业化体系。\n齐鲁制药有限公司全球新药研发阶段分布\n可直接点击跳转到数据库免费查看最新数据详细信息\n齐鲁制药有限公司过评汇总分布\n可直接点击跳转到数据库免费查看最新数据详细信息\n结语此次QLS7402获批临床，意味着齐鲁制药进一步将小核酸技术拓展至肥胖治疗领域。其拟开发的每3个月或每6个月皮下注射一次的给药方案，以及与GLP-1类药物联用的潜力，为肥胖长期管理提供了新的研发方向，后续临床进展值得关注。参考来源：[1] CDE官网[2] 摩熵医药（原药融云）数据库扩展阅读：1. 齐鲁制药双线突破：1类新药QLS2416获批临床布局自免赛道，3款产品新进2026国家医保目录2. 全球首款Claudin6 ADC！齐鲁制药QLS5132启动III期临床，7款ADC管线全面推进3. 齐鲁制药泊那替尼片获批上市拿下国内第2家第三代BCR-ABL抑制剂资质，T315I突变CML用药格局再扩容\n泊那替尼相关推荐\n同靶点药品：\n吡非尼酮\n替莫唑胺\n达沙替尼\n贝伐珠单抗\n奥雷巴替尼\n雷珠单抗\n舒尼替尼\n伊马替尼\n替恩戈替尼\n阿昔替尼\n同适应症药品：\n宗艾替尼\n硼替佐米\n多西他赛\n泊马度胺\n美凡厄替尼\n奥雷巴替尼\n紫杉醇\n伊布替尼\n曲妥珠单抗\n利妥昔单抗\n相关靶点：\nRET\nVEGFR\nFGFR\nFLT3\nABL\nBCR\nc-Kit\nSRC\nPDGFR\nTEK\n相关适应症：\n子宫内膜癌\n胶质母细胞瘤\n非小细胞肺癌\n急性髓系白血病\n实体瘤\n恶性肿瘤\n胃肠道间质瘤\n急性B淋巴细胞白血病\n甲状腺髓样癌\n相关企业：\nIncyte Corp\nMedison Pharma Ltd\nQLS7402*点击下方数字查看更多药品相关数据\n全球药物研发信息\n1条\n中国药品审评信息\n1条\n中国药品批文\n药品招投标\n全球临床试验\n1条\n中国临床试验\n一致性评价\n美国FDA批准药品\n查看更多\n齐鲁制药*点击下方数字查看更多企业相关数据\n全球药物研发信息\n149条\n中国药品审评信息\n2083条\n中国药品批文\n605条\n药品招投标\n66260条\n全球临床试验\n234条\n中国临床试验\n600条\n一致性评价\n367条\n美国FDA批准药品\n84条\n医药投融资\n药物集中采购\n境内外生产药品备案信息\n查看更多\n<END>\n*声明：本文由入驻摩熵医药的相关人员撰写或转载，观点仅代表作者本人，不代表摩熵医药的立场。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-11T09:51:05+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "dc1303292a82fbd4",
+    "score": 1.8,
+    "channel": "global",
+    "cluster_key": "target:biosimilars",
+    "flags": [
+      "not_clinical"
+    ],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.95,
+    "reasoning": "内容是FDA关于减少生物类似药临床疗效研究依赖的政策表态，不包含具体候选药物的试验结果或审批事件。",
+    "verify_todo": [],
+    "article_type": "landscape",
+    "title": "国际关注 | FDA ：敦促生物类似药申办方采用临床疗效研究替代方案",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_408376",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "FDA ：敦促生物类似药申办方采用临床疗效研究替代方案。 2026 年11 月4 日，在马里兰州Bethesda 举行的普享药品协会（Association for Accessible Medicines，AAM）GRx+Biosim 大会炉边谈话中，FDA 新药办公室治疗用生物制品与生物类似药办公室（Office of Therapeutic Biologics and Biosimilars in the Office of New Drugs）主任Sarah Yim 强调，FDA 正在积极努力，帮助申办方减少对临床疗效研究的依赖，以证明新型生物类似药与其参比药具有可比性，同时增强公众对生物类似药的信心。 2025 年10 月，FDA 宣布了一项针对生物类似药开发的新精简方案。\n<END>\n*版权声明：本网站所转载的文章，均来自互联网，旨在传递更多信息。鉴于互联网的开放性和文章创作的复杂性，我们无法保证所转载的所有文章均已获得原作者的明确授权。如果您是原作者或拥有相关权益，请与我们联系，我们将立即删除未经授权的文章。本网站转载文章仅为方便读者查阅和了解相关信息，并不代表我们认同其观点和内容。读者应自行判断和鉴别转载文章的真实性、合法性和有效性。",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-17T20:00:00+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "2d2bfbaca51e30af",
+    "score": 1.8,
+    "channel": "global",
+    "cluster_key": "target:mrna-vaccine",
+    "flags": [
+      "not_clinical",
+      "preclinical"
+    ],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.9,
+    "reasoning": "归入全球栏目；素材描述的免疫代谢改善及肿瘤完全缓解来自老年小鼠实验，未提供人体疫苗试验终点，且发布日期未知，因此只能视为临床前机制信号。",
+    "verify_todo": [
+      "核实Nature原始论文的模型、样本量和统计结果",
+      "确认是否存在人体早期研究或仅为小鼠数据",
+      "确认报道发布日期及原始论文发表日期"
+    ],
+    "article_type": "readout",
+    "title": "为什么 mRNA 疫苗在老人身上效果打折扣？Nature 揭秘：年轻免疫细胞的「代谢快递」就能唤醒应答",
+    "url": "http://news.bioon.com/article/29e09694249a.html",
+    "sources": [
+      "bioon_trials",
+      "bioon_tumor_immunotherapy"
+    ],
+    "content": "为什么 mRNA 疫苗在老人身上效果打折扣？Nature 揭秘：年轻免疫细胞的「代谢快递」就能唤醒应答\n树突状细胞\n细胞外囊泡\n小鼠\n疫苗\nNAMPT蛋白\n来源：生物谷原创 2026-12-11 10:46\n从年轻供体活化巨噬细胞中提取的小细胞外囊泡（YoungEV），可以在疫苗启动的关键窗口期短暂修复老年树突状细胞的代谢功能，大幅提升 mRNA 疫苗的免疫应答效果。\n全球老龄化进程不断加快，到 2050 年 60 岁以上人口预计突破 20 亿，80 岁以上人群将超 4 亿。mRNA - 脂质纳米颗粒（mRNA-LNP）疫苗虽能同时激发高效的体液与细胞免疫，在传染病与肿瘤治疗中展现出巨大潜力，但衰老会系统性削弱疫苗应答：老年人接种后抗体滴度更低、消退更快，变异株中和能力与细胞免疫强度也普遍弱于年轻人。\n核心瓶颈并不在 mRNA 本身，而在于负责启动免疫应答的树突状细胞——随着年龄增长，这类 “免疫教官” 的抗原摄取、加工呈递、共刺激激活、淋巴结迁移和细胞因子分泌能力全面下降，哪怕疫苗成功递送进细胞，也很难转化为足够强的保护性免疫。\n宾夕法尼亚大学 Michael J. Mitchell 团队发表在 Nature 的研究，给出了一套精准且务实的解决方案：从年轻供体活化巨噬细胞中提取的小细胞外囊泡（YoungEV），可以在疫苗启动的关键窗口期短暂修复老年树突状细胞的代谢功能，大幅提升 mRNA 疫苗的免疫应答效果，甚至能让老年荷瘤小鼠实现高比例的肿瘤完全缓解。\n研究团队首先从脂多糖（LPS）激活的年轻小鼠骨髓巨噬细胞中分离纯化小细胞外囊泡，将其与编码新冠 S2P 刺突蛋白的 mRNA-LNP 混合后给老年小鼠接种。\n结果清晰显示：搭配年轻囊泡的老年小鼠，受体结合域特异性 IgG 滴度显著高于单独接种疫苗的老年组，对 D614G、Beta、Delta 三种变异株的中和抗体滴度同步提升，IgG 亚型也向更具保护力的 1 型应答偏移。\n更长效的体液免疫同样得到改善：接种后 100 天，小鼠骨髓中仍能检测到更多的特异性抗体分泌细胞。作为对照，老年巨噬细胞来源的囊泡完全没有这种增强效果，证明免疫增益是年轻供体囊泡的特有属性。\n进一步的机制解析锁定了关键效应分子：烟酰胺磷酸核糖转移酶（NAMPT）。通过对囊泡的 miRNA 组、蛋白质组与代谢组的多维度比对，研究人员发现 NAMPT 在年轻囊泡中含量显著富集。这类酶被递送到老年树突状细胞后，能提升胞内烟酰胺腺嘌呤二核苷酸（NAD⁺）的水平，激活 PI3K–AKT–mTOR 信号通路，同步改善糖酵解与氧化磷酸化的代谢活性。衰老树突状细胞的核心缺陷正是代谢能量不足，NAD⁺储备补足后，抗原摄取、MHC I 类分子抗原呈递、CD40/CD80/CD86 共刺激分子表达、CCR7 介导的向淋巴结迁移、IL-12p70 分泌等全套功能都会同步恢复，最终更高效地启动 CD8⁺细胞毒性 T 细胞和 1 型辅助性 T 细胞应答。\n双向遗传学验证夯实了 NAMPT 的核心作用：敲低年轻巨噬细胞的Nampt基因，其产生的囊泡就会大幅丧失疫苗增强能力；反过来给老年巨噬细胞过表达Nampt，原本无效的老年囊泡就能获得接近年轻囊泡的免疫增益。\n不过研究也发现，单纯补充 NAD⁺前体烟酰胺核苷只能部分复现囊泡的效果，说明除 NAMPT 之外，年轻囊泡携带的其他组分也在共同参与功能修复。\n年轻供体来源的细胞外囊泡（YoungEV）能增强mRNA疫苗应答及衰老树突状细胞功能\n值得注意的是，这种增益有严格的时间窗口与作用边界。囊泡必须和疫苗几乎同时同部位给药才能达到最佳效果，提前 48 小时给药增益就几乎消失；它也不会永久逆转细胞衰老，接种一个多月后检测淋巴结树突状细胞的 p16、p21 等经典衰老标志物，以及炎症因子谱，都没有出现持续性改变。换句话说，年轻囊泡的作用更像给树突状细胞 “临时充电”，只在疫苗启动的关键窗口期提升代谢与功能，并不追求逆转衰老，精准匹配疫苗接种的实际需求。\n为了进一步放大效果，研究团队还做了剂型优化：通过抗 CD63 抗体将囊泡与 LNP 物理偶联，打造出 YoungEV–LNP 单颗粒剂型。因为囊泡的代谢增益必须作用在同一个树突状细胞内才能发挥最大作用，简单混合时只有少数细胞能同时摄取囊泡与 mRNA；偶联之后相当于把 “代谢补给包” 和 “疫苗指令” 打包递送，大幅提升了双阳性细胞的比例。\n在抗感染疫苗场景下，偶联剂型的抗体滴度、中和活性都比简单混合更进一步；在 K18-hACE2 小鼠的假病毒攻毒实验中，偶联组肺部的病毒负荷最低，保护效果最强。\n换到治疗性肿瘤疫苗场景，偶联剂型的优势更加突出。给接种了 B16-OVA 黑色素瘤的老年小鼠接种 OVA mRNA 疫苗，偶联剂型不仅显著延缓肿瘤生长，12 只小鼠中有 7 只实现了肿瘤完全消退，生存期大幅延长。而老年小鼠通常对这类治疗性 mRNA 疫苗应答很差，这一结果证明了这套策略在难治性场景下的应用潜力。\n这套机制并非小鼠特有，在人类免疫细胞中同样保守。从 25~35 岁年轻人巨噬细胞中分离的囊泡，能显著提升 80~96 岁老人单核来源树突状细胞的 mRNA 翻译效率、共刺激分子表达与代谢水平，有效促进其诱导 1 型 CD4⁺T 细胞应答。\n当然目前所有结果仍处于临床前阶段，距离人体应用还有不少优化工作要做，但它指明了一个非常务实的研发方向：未来的 mRNA 疫苗可以根据年龄分层设计配方，把这类代谢增强组分整合进疫苗颗粒里，专门弥补老年人树突状细胞的功能短板。不需要追求逆转全身衰老，只需要在疫苗启动的几天内帮免疫细胞补足代谢能量，就能让疫苗在老年人群中发挥更稳定、更持久的保护效果，这在深度老龄化的公共卫生背景下有着格外重要的现实意义。（生物谷Bioon.com）\n参考文献：\nZhu, J., Luo, Z., Xu, J. et al. Young donor extracellular vesicles enhance mRNA vaccination in aged mice. Nature (2026). doi：10.1038/s41586-026-11131-0\n版权声明\n本网站所有注明“来源：生物谷”或“来源：bioon”的文字、图片和音视频资料，版权均属于生物谷网站所有。非经授权，任何媒体、网站或个人不得转载，否则将追究法律责任。取得书面授权转载时，须注明“来源：生物谷”。其它来源的文章系转载文章，本网所有转载文章系出于传递更多信息之目的，转载内容不代表本站立场。不希望被转载的媒体或个人可与我们联系，我们将立即进行删除处理。\n87%用户都在用生物谷APP 随时阅读、评论、分享交流 请扫描二维码下载->\n资讯分类\n热点推荐\n医药产业\n制药\n转化医学\n生物产业\n生物研究\n医疗健康\n医疗器械\n最新会议\n查看更多\n空中讲坛\n查看更多\n单细胞代谢组学在肿瘤领域的应用及方案设计\n开播时间: 2026-11-12 13:58\n解码细胞异质性 单细胞测序技术迭代与多组学转化应用\n开播时间: 2026-11-03 13:55\n解锁科研第一桶金：国自然项目申报经验分享\n开播时间: 2026-09-23 13:58\n查看更多",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "74f5a5001eb450d9",
+    "score": 1.4,
+    "channel": "global",
+    "cluster_key": "case-report:ehlers-danlos",
+    "flags": [
+      "not_clinical",
+      "small_n"
+    ],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.96,
+    "reasoning": "NEJM短篇为经典Ehlers-Danlos综合征皮肤表现，不属于干预性临床试验或药物开发读出。",
+    "verify_todo": [],
+    "article_type": "landscape",
+    "title": "Skin Findings in Classic Ehlers–Danlos Syndrome",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMicm2607708?af=R&rss=currentIssue",
+    "sources": [
+      "nejm"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "New England Journal of Medicine, Volume 395, Issue 24, Page 2461-2461, December 17, 2026.",
+    "lang": "en",
+    "published": "2026-12-16T10:00:01+00:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "6ce1c49318fbd711",
+    "score": 1.4,
+    "channel": "global",
+    "cluster_key": "target:t-cell-immunotherapy",
+    "flags": [
+      "not_clinical",
+      "preclinical"
+    ],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.95,
+    "reasoning": "归入全球栏目；该条目是肝转移影响免疫治疗机制研究的作者更正，未提供可解读的人体试验结果，且素材不足以判断原始研究是否仅含临床前数据。",
+    "verify_todo": [
+      "核实原研究的模型体系、样本构成及更正内容"
+    ],
+    "article_type": "landscape",
+    "title": "Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination",
+    "url": "https://www.nature.com/articles/s41591-026-04847-z",
+    "sources": [
+      "nature_medicine"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "Nature Medicine, Published online: 12 December 2026; doi:10.1038/s41591-026-04847-z Author Correction: Liver metastasis restrains immunotherapy efficacy via macrophage-mediated T cell elimination",
+    "lang": "en",
+    "published": "2026-12-12T00:00:00+00:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "f74a5ed3fe3991cf",
+    "score": 1.2,
+    "channel": "global",
+    "cluster_key": "",
+    "flags": [
+      "not_clinical"
+    ],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.96,
+    "reasoning": "内容为肿瘤门诊生成式AI应用综述，未提供药物试验结果、统计终点或监管进展。",
+    "verify_todo": [],
+    "article_type": "landscape",
+    "title": "2026 ESMO｜生成式AI走进肿瘤门诊：从病历整理到临床决策，医生需要掌握什么？",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_408371",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "2026-12-17T21:10:00+08:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "4e88bb9522d523a3",
+    "score": 1.2,
+    "channel": "global",
+    "cluster_key": "",
+    "flags": [
+      "not_clinical",
+      "preclinical",
+      "stale"
+    ],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.95,
+    "reasoning": "归入全球栏目；该条目仅为火灾烟雾暴露免疫影响的作者更正，没有新的临床试验终点数据，且发布已超过一周。",
+    "verify_todo": [
+      "核实原研究是否包含人体观察数据及更正是否影响结论"
+    ],
+    "article_type": "landscape",
+    "title": "Author Correction: Immune impacts of fire smoke exposure",
+    "url": "https://www.nature.com/articles/s41591-026-04840-6",
+    "sources": [
+      "nature_medicine"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "Nature Medicine, Published online: 11 December 2026; doi:10.1038/s41591-026-04840-6 Author Correction: Immune impacts of fire smoke exposure",
+    "lang": "en",
+    "published": "2026-12-11T00:00:00+00:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "d815939449cdd321",
+    "score": 1.2,
+    "channel": "china",
+    "cluster_key": "",
+    "flags": [
+      "not_clinical",
+      "preclinical"
+    ],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.95,
+    "reasoning": "归入中国栏目；素材是合作项目达到临床前里程碑并触发付款的商业事件，没有人体临床数据，属于本雷达明确排除的非临床BD类内容。",
+    "verify_todo": [],
+    "article_type": "milestone",
+    "title": "Iambic达成与Takeda合作第二个临床前里程碑，触发400万美元付款【AI生成】",
+    "url": "https://www.pharnexcloud.com/zixun/shiye/jybg_408558",
+    "sources": [
+      "pharnexcloud"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "",
+    "lang": "cn",
+    "published": "",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "11b5201c7c848268",
+    "score": 1.0,
+    "channel": "global",
+    "cluster_key": "",
+    "flags": [
+      "not_clinical"
+    ],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.95,
+    "reasoning": "归入全球栏目；该条目仅为随机对照研究的作者更正，没有新的临床数据或终点结论，不能作为数据读出。",
+    "verify_todo": [
+      "核实更正涉及的具体内容是否影响主要结果或统计结论"
+    ],
+    "article_type": "landscape",
+    "title": "Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial",
+    "url": "https://www.nature.com/articles/s41591-026-04848-y",
+    "sources": [
+      "nature_medicine"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "Nature Medicine, Published online: 12 December 2026; doi:10.1038/s41591-026-04848-y Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial",
+    "lang": "en",
+    "published": "2026-12-12T00:00:00+00:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "fd7b8da33abb4594",
+    "score": 0.6,
+    "channel": "global",
+    "cluster_key": "",
+    "flags": [
+      "not_clinical"
+    ],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.98,
+    "reasoning": "内容为冲突地区医疗中立性的评论，不涉及药物、试验终点或监管审批，无临床数据可报道。",
+    "verify_todo": [],
+    "article_type": "landscape",
+    "title": "[Correspondence] Medical neutrality: the courage to think",
+    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02368-8/fulltext?rss=yes",
+    "sources": [
+      "lancet"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "As the world enters 2027, medical neutrality is collapsing across most recent conflict zones. A principle once regarded as near-universal has eroded to the point where clinicians themselves have become deliberate targets.1,2",
+    "lang": "en",
+    "published": "2026-12-19T00:00:00+00:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "179952b54bd51000",
+    "score": 0.6,
+    "channel": "global",
+    "cluster_key": "",
+    "flags": [
+      "not_clinical"
+    ],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.97,
+    "reasoning": "内容讨论医疗咨询中的人机协作及销售话术，不提供临床试验数据或终点结论。",
+    "verify_todo": [],
+    "article_type": "landscape",
+    "title": "[Correspondence] Medical science leaders should not amplify the sales pitch",
+    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02452-9/fulltext?rss=yes",
+    "sources": [
+      "lancet"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "In their Perspectives piece, Victoria Ekstrom and John Launer describe what is implicit in medical consultations and already missing from many paper and electronic records.1 They explain why machine learning is a challenge to complacency and an opportunity to articulate expertise that has delivered medical care. Beyond word associations, what is the benefit (if any) of trained and experienced doctors using their senses to see, hear, smell, and touch patients; their hearts to feel; their brains to formulate; their mouths to speak; and their hands to deliver care? Novel inadvertent errors will matter to patients who are harmed or die as we change from simpler computational systems (that followed step-by-step instructions we wrote for them) to those that are built and run on commercially secr",
+    "lang": "en",
+    "published": "2026-12-19T00:00:00+00:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  },
+  {
+    "id": "4427c29521e8a6fd",
+    "score": 0.4,
+    "channel": "global",
+    "cluster_key": "",
+    "flags": [
+      "not_clinical"
+    ],
+    "endpoint_verdict": "none",
+    "verdict_basis": "none",
+    "confidence": 0.98,
+    "reasoning": "属于核风险评估方法学争论，与药物临床试验进展和监管结果无关。",
+    "verify_todo": [],
+    "article_type": "landscape",
+    "title": "[Correspondence] Addressing misconceptions in nuclear risk assessment",
+    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02100-8/fulltext?rss=yes",
+    "sources": [
+      "lancet",
+      "lancet"
+    ],
+    "content": "",
+    "entity_tags": [],
+    "summary": "In their Correspondence opposing nuclear energy, Philip J Landrigan and Brita E Lundberg rely on disputed metrics and statistical outliers.1 By framing obsolete lifecycle data and unverified disease associations as established health risks, their commentary misrepresents both consensus climate science and fundamental epidemiological principles.",
+    "lang": "en",
+    "published": "2026-12-19T00:00:00+00:00",
+    "scored_at": "2026-12-18T21:49:39Z"
+  }
+]

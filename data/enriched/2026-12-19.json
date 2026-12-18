@@ -1,0 +1,2963 @@
+{
+  "63418b4ad57ffcd7": {
+    "id": "63418b4ad57ffcd7",
+    "title": "Updated: Novo wins approval for CagriSema, gets aggressive on pricing",
+    "score": 7.5,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "met",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "达到表述:wins"
+        ]
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "met",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "达到表述:wins"
+      ],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：达到表述:wins",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "2a22538670484f28": {
+    "id": "2a22538670484f28",
+    "title": "全球首款！诺和诺德减重新药获批上市",
+    "score": 7.7,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT06131437",
+        "title": "A Research Study to See How Well CagriSema Compared to Tirzepatide Helps People With Obesity Lose Weight",
+        "official_title": "Efficacy and Safety of Cagrilintide 2.4 mg s.c. in Combination With Semaglutide 2.4 mg s.c. (CagriSema s.c. 2.4 mg/2.4 mg) Once-weekly Compared to Tirzepatide 15 mg s.c. Once-weekly in Participants With Obesity",
+        "acronym": "",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Novo Nordisk A/S",
+        "conditions": [
+          "Obesity"
+        ],
+        "interventions": [
+          "Cagrilintide",
+          "Semaglutide",
+          "Tirzepatide"
+        ],
+        "primary_outcomes": [
+          "To confirm non-inferiority of CagriSema versus tirzepatide: Relative change in body weight"
+        ],
+        "enrollment": 809,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2023-11-27",
+        "primary_completion": "2025-12-08",
+        "completion": "2026-01-09",
+        "last_update": "2026-12-11",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "United States"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT06131437",
+          "title": "A Research Study to See How Well CagriSema Compared to Tirzepatide Helps People With Obesity Lose Weight",
+          "official_title": "Efficacy and Safety of Cagrilintide 2.4 mg s.c. in Combination With Semaglutide 2.4 mg s.c. (CagriSema s.c. 2.4 mg/2.4 mg) Once-weekly Compared to Tirzepatide 15 mg s.c. Once-weekly in Participants With Obesity",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Novo Nordisk A/S",
+          "conditions": [
+            "Obesity"
+          ],
+          "interventions": [
+            "Cagrilintide",
+            "Semaglutide",
+            "Tirzepatide"
+          ],
+          "primary_outcomes": [
+            "To confirm non-inferiority of CagriSema versus tirzepatide: Relative change in body weight"
+          ],
+          "enrollment": 809,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2023-11-27",
+          "primary_completion": "2025-12-08",
+          "completion": "2026-01-09",
+          "last_update": "2026-12-11",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT05813925",
+          "title": "A Research Study to See How Well CagriSema Helps People in East Asia With Excess Body Weight Lose Weight",
+          "official_title": "Efficacy and Safety of Cagrilintide S.C. 2.4 mg in Combination With Semaglutide S.C. 2.4 mg (CagriSema S.C. 2.4 mg/2.4 mg) Once-Weekly in East Asian Participants With Overweight or Obesity",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Novo Nordisk A/S",
+          "conditions": [
+            "Obesity or Overweight"
+          ],
+          "interventions": [
+            "Cagrilintide",
+            "Semaglutide",
+            "Placebo Semaglutide"
+          ],
+          "primary_outcomes": [
+            "Relative Change in Body Weight"
+          ],
+          "enrollment": 331,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2023-04-03",
+          "primary_completion": "2025-01-17",
+          "completion": "2025-03-07",
+          "last_update": "2026-01-22",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "Japan",
+            "Taiwan"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06323161",
+          "title": "A Research Study to See How Much CagriSema Lowers Blood Sugar and Body Weight Compared to Placebo in People With Type 2 Diabetes Treated With Once-daily Basal Insulin With or Without Metformin",
+          "official_title": "Efficacy and Safety of Co-administered Cagrilintide and Semaglutide (CagriSema) s.c. in Doses 2.4 mg/2.4 mg and 1.0 mg/1.0 mg Once Weekly Versus Placebo in Participants With Type 2 Diabetes as Add on to Once-daily Basal Insulin With or Without Metformin",
+          "acronym": "REIMAGINE 3",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Novo Nordisk A/S",
+          "conditions": [
+            "Type 2 Diabetes"
+          ],
+          "interventions": [
+            "Cagrilintide",
+            "Semaglutide",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Change in Glycated Haemoglobin (HbA1c)"
+          ],
+          "enrollment": 274,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2024-03-26",
+          "primary_completion": "2025-09-09",
+          "completion": "2025-10-23",
+          "last_update": "2026-09-09",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "China",
+            "Japan",
+            "Serbia",
+            "Slovakia",
+            "South Africa"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "Cagrilintide"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  },
+  "e07292ad73dfed77": {
+    "id": "e07292ad73dfed77",
+    "title": "[Correspondence] Results of the COAST and ShORe trials of sozinibercept (OPT-302)",
+    "score": 7.0,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "missed",
+        "basis": "statistical",
+        "confidence": 0.9,
+        "evidence": [
+          "终点「Mean Change in Early Treatment Retinopat」p=0.861409（SUPERIORITY）"
+        ],
+        "detail": {
+          "p_value": 0.861409,
+          "ci": [
+            -2.2,
+            1.84
+          ],
+          "test": "SUPERIORITY"
+        }
+      },
+      "numbers": [
+        {
+          "endpoint": "Mean Change in Early Treatment Retinopathy Study (ETDRS) Best-corrected Visual Acuity (BCVA) Letters",
+          "unit": "Letters read",
+          "param_type": "LEAST_SQUARES_MEAN",
+          "values": [
+            {
+              "group": "2.0 mg Aflibercept With Standard Dosing 2.0 mg OPT-302",
+              "value": "13.48",
+              "spread": "0.729"
+            },
+            {
+              "group": "2.0 mg Aflibercept With Extended Dosing 2.0 mg OPT-302",
+              "value": "12.82",
+              "spread": "0.728"
+            },
+            {
+              "group": "2.0 mg Aflibercept With Sham",
+              "value": "13.66",
+              "spread": "0.728"
+            }
+          ]
+        }
+      ],
+      "verdict": "missed",
+      "basis": "statistical",
+      "confidence": 0.9,
+      "evidence": [
+        "注册库状态=TERMINATED，原因：The primary endpoint was not achieved in the study.",
+        "终点「Mean Change in Early Treatment Retinopat」p=0.861409（SUPERIORITY）"
+      ],
+      "conflict": false,
+      "halt_reason": "other"
+    },
+    "verdict_block": "终点判定：未达到主要终点\n依据层级：注册库统计分析（可信）\n置信度：0.90\n终止原因分类：other\n证据：注册库状态=TERMINATED，原因：The primary endpoint was not achieved in the study.；终点「Mean Change in Early Treatment Retinopat」p=0.861409（SUPERIORITY）\n  终点「Mean Change in Early Treatment Retinopat」(LEAST_SQUARES_MEAN Letters read)：2.0 mg Aflibercept With Standard Dosing 2.0 mg OPT-302=13.48±0.729；2.0 mg Aflibercept With Extended Dosing 2.0 mg OPT-302=12.82±0.728；2.0 mg Aflibercept With Sham=13.66±0.728",
+    "registry": {
+      "best": {
+        "nct": "NCT04757636",
+        "title": "OPT-302 With Aflibercept in Neovascular Age-related Macular Degeneration (nAMD)",
+        "official_title": "A Phase 3, Multicentre, Double-masked, Randomised Study to Evaluate the Efficacy and Safety of Intravitreal OPT-302 in Combination With Aflibercept, Compared With Aflibercept Alone, in Participants With nAMD",
+        "acronym": "COAST",
+        "status": "TERMINATED",
+        "why_stopped": "The primary endpoint was not achieved in the study.",
+        "phase": "PHASE3",
+        "sponsor": "Opthea Limited",
+        "conditions": [
+          "Neovascular Age-related Macular Degeneration"
+        ],
+        "interventions": [
+          "2.0 mg OPT-302",
+          "2.0 aflibercept",
+          "Sham"
+        ],
+        "primary_outcomes": [
+          "Mean Change in Early Treatment Retinopathy Study (ETDRS) Best-corrected Visual Acuity (BCVA) Letters"
+        ],
+        "enrollment": 998,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2021-03-12",
+        "primary_completion": "2025-03-31",
+        "completion": "2025-03-31",
+        "last_update": "2025-08-05",
+        "results_first_post": "2025-08-05",
+        "has_results": true,
+        "countries": [
+          "United States",
+          "Argentina",
+          "Australia",
+          "Austria",
+          "Brazil",
+          "Bulgaria",
+          "Canada",
+          "Colombia",
+          "Croatia",
+          "Czechia",
+          "Denmark",
+          "Estonia"
+        ],
+        "results": {
+          "primary": [
+            {
+              "title": "Mean Change in Early Treatment Retinopathy Study (ETDRS) Best-corrected Visual Acuity (BCVA) Letters",
+              "description": "To determine the efficacy of intravitreal 2.0 mg OPT-302 when administered in combination with intravitreal 2.0 mg aflibercept, in participants with neovascular age-related macular degeneration (nAMD), in terms of change in ETDRS BCVA letter score in the study eye from Baseline to Week 52. The prima",
+              "time_frame": "Baseline to Week 52",
+              "type": "PRIMARY",
+              "param_type": "LEAST_SQUARES_MEAN",
+              "unit": "Letters read",
+              "reporting_status": "POSTED",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "2.0 mg Aflibercept With Standard Dosing 2.0 mg OPT-302"
+                },
+                {
+                  "id": "OG001",
+                  "title": "2.0 mg Aflibercept With Extended Dosing 2.0 mg OPT-302"
+                },
+                {
+                  "id": "OG002",
+                  "title": "2.0 mg Aflibercept With Sham"
+                }
+              ],
+              "values": [
+                {
+                  "group_id": "OG000",
+                  "value": "13.48",
+                  "spread": "0.729"
+                },
+                {
+                  "group_id": "OG001",
+                  "value": "12.82",
+                  "spread": "0.728"
+                },
+                {
+                  "group_id": "OG002",
+                  "value": "13.66",
+                  "spread": "0.728"
+                }
+              ],
+              "analyses": [
+                {
+                  "p_value": "0.861409",
+                  "ci_lower": "-2.20",
+                  "ci_upper": "1.84",
+                  "ci_pct": "95",
+                  "test_type": "SUPERIORITY",
+                  "method": "MMRM",
+                  "param_type": "Least Squares Mean Difference",
+                  "param_value": "-0.18",
+                  "group_ids": [
+                    "OG000",
+                    "OG002"
+                  ]
+                },
+                {
+                  "p_value": "0.416264",
+                  "ci_lower": "-2.86",
+                  "ci_upper": "1.18",
+                  "ci_pct": "95",
+                  "test_type": "SUPERIORITY",
+                  "method": "MMRM",
+                  "param_type": "Least Squares Mean Difference",
+                  "param_value": "-0.84",
+                  "group_ids": [
+                    "OG001",
+                    "OG002"
+                  ]
+                }
+              ]
+            }
+          ],
+          "secondary": [
+            {
+              "title": "Proportion of Participants Gaining 15 or More ETDRS BCVA Letters",
+              "description": "To determine the effects of intravitreal 2.0 mg OPT-302 when administered in combination with intravitreal 2.0 mg aflibercept, in participants with neovascular age-related macular degeneration (nAMD), in terms of proportion of participants gaining 15 or more letters in ETDRS BCVA in the study eye fr",
+              "time_frame": "Baseline to Week 52",
+              "type": "SECONDARY",
+              "param_type": "COUNT_OF_PARTICIPANTS",
+              "unit": "Participants",
+              "reporting_status": "POSTED",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "2.0 mg Aflibercept With Standard Dosing 2.0 mg OPT-302"
+                },
+                {
+                  "id": "OG001",
+                  "title": "2.0 mg Aflibercept With Extended Dosing 2.0 mg OPT-302"
+                },
+                {
+                  "id": "OG002",
+                  "title": "2.0 mg Aflibercept With Sham"
+                }
+              ],
+              "values": [
+                {
+                  "group_id": "OG000",
+                  "value": "167",
+                  "spread": ""
+                },
+                {
+                  "group_id": "OG001",
+                  "value": "156",
+                  "spread": ""
+                },
+                {
+                  "group_id": "OG002",
+                  "value": "162",
+                  "spread": ""
+                }
+              ],
+              "analyses": [
+                {
+                  "p_value": "0.981348",
+                  "ci_lower": "-7.5",
+                  "ci_upper": "7.7",
+                  "ci_pct": "95",
+                  "test_type": "SUPERIORITY",
+                  "method": "Mantel Haenszel",
+                  "param_type": "Risk Difference (RD)",
+                  "param_value": "0.1",
+                  "group_ids": [
+                    "OG000",
+                    "OG002"
+                  ]
+                },
+                {
+                  "p_value": "0.856000",
+                  "ci_lower": "-8.5",
+                  "ci_upper": "7.0",
+                  "ci_pct": "95",
+                  "test_type": "SUPERIORITY",
+                  "method": "Mantel Haenszel",
+                  "param_type": "Risk Difference (RD)",
+                  "param_value": "-0.7",
+                  "group_ids": [
+                    "OG001",
+                    "OG002"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Proportion of Participants Gaining 10 or More ETDRS BCVA Letters",
+              "description": "To determine the effects of intravitreal 2.0 mg OPT-302 when administered in combination with intravitreal 2.0 mg aflibercept, in participants with neovascular age-related macular degeneration (nAMD), in terms of proportion of participants gaining 10 or more letters in ETDRS BCVA in the study eye fr",
+              "time_frame": "Baseline to Week 52",
+              "type": "SECONDARY",
+              "param_type": "COUNT_OF_PARTICIPANTS",
+              "unit": "Participants",
+              "reporting_status": "POSTED",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "2.0 mg Aflibercept With Standard Dosing 2.0 mg OPT-302"
+                },
+                {
+                  "id": "OG001",
+                  "title": "2.0 mg Aflibercept With Extended Dosing 2.0 mg OPT-302"
+                },
+                {
+                  "id": "OG002",
+                  "title": "2.0 mg Aflibercept With Sham"
+                }
+              ],
+              "values": [
+                {
+                  "group_id": "OG000",
+                  "value": "204",
+                  "spread": ""
+                },
+                {
+                  "group_id": "OG001",
+                  "value": "197",
+                  "spread": ""
+                },
+                {
+                  "group_id": "OG002",
+                  "value": "204",
+                  "spread": ""
+                }
+              ],
+              "analyses": [
+                {
+                  "p_value": "0.655104",
+                  "ci_lower": "-8.9",
+                  "ci_upper": "5.6",
+                  "ci_pct": "95",
+                  "test_type": "SUPERIORITY",
+                  "method": "Mantel Haenszel",
+                  "param_type": "Risk Difference (RD)",
+                  "param_value": "-1.7",
+                  "group_ids": [
+                    "OG000",
+                    "OG002"
+                  ]
+                },
+                {
+                  "p_value": "0.821257",
+                  "ci_lower": "-8.2",
+                  "ci_upper": "6.5",
+                  "ci_pct": "95",
+                  "test_type": "SUPERIORITY",
+                  "method": "Mantel Haenszel",
+                  "param_type": "Risk Difference (RD)",
+                  "param_value": "-0.8",
+                  "group_ids": [
+                    "OG001",
+                    "OG002"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Change in Choroidal Neovascularisation (CNV) Area by Fluorescein Angiography (FA)",
+              "description": "To determine the effects of intravitreal 2.0 mg OPT-302 when administered in combination with intravitreal 2.0 mg aflibercept, in participants with neovascular age-related macular degeneration (nAMD), in terms of change in CNV area as measured by FA in the study eye from Baseline to Week 52. The sec",
+              "time_frame": "Baseline to Week 52",
+              "type": "SECONDARY",
+              "param_type": "LEAST_SQUARES_MEAN",
+              "unit": "mm^2",
+              "reporting_status": "POSTED",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "2.0 mg Aflibercept With Standard Dosing 2.0 mg OPT-302"
+                },
+                {
+                  "id": "OG001",
+                  "title": "2.0 mg Aflibercept With Extended Dosing 2.0 mg OPT-302"
+                },
+                {
+                  "id": "OG002",
+                  "title": "2.0 mg Aflibercept With Sham"
+                }
+              ],
+              "values": [
+                {
+                  "group_id": "OG000",
+                  "value": "-4.91",
+                  "spread": "0.165"
+                },
+                {
+                  "group_id": "OG001",
+                  "value": "-4.92",
+                  "spread": "0.166"
+                },
+                {
+                  "group_id": "OG002",
+                  "value": "-4.61",
+                  "spread": "0.166"
+                }
+              ],
+              "analyses": [
+                {
+                  "p_value": "0.199828",
+                  "ci_lower": "-0.76",
+                  "ci_upper": "0.16",
+                  "ci_pct": "95",
+                  "test_type": "SUPERIORITY",
+                  "method": "MMRM",
+                  "param_type": "Least Squares Mean Difference",
+                  "param_value": "-0.30",
+                  "group_ids": [
+                    "OG000",
+                    "OG002"
+                  ]
+                },
+                {
+                  "p_value": "0.188725",
+                  "ci_lower": "-0.77",
+                  "ci_upper": "0.15",
+                  "ci_pct": "95",
+                  "test_type": "SUPERIORITY",
+                  "method": "MMRM",
+                  "param_type": "Least Squares Mean Difference",
+                  "param_value": "-0.31",
+                  "group_ids": [
+                    "OG001",
+                    "OG002"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Proportion of Participants With Absence of Both Sub-retinal Fluid and Intra-retinal Cysts by SD-OCT",
+              "description": "To determine the effects of intravitreal 2.0 mg OPT-302 when administered in combination with intravitreal 2.0 mg aflibercept, in participants with neovascular age-related macular degeneration (nAMD), in terms of proportion of participants with absence of both sub-retinal fluid and intra-retinal cys",
+              "time_frame": "at Week 52",
+              "type": "SECONDARY",
+              "param_type": "COUNT_OF_PARTICIPANTS",
+              "unit": "Participants",
+              "reporting_status": "POSTED",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "2.0 mg Aflibercept With Standard Dosing 2.0 mg OPT-302"
+                },
+                {
+                  "id": "OG001",
+                  "title": "2.0 mg Aflibercept With Extended Dosing 2.0 mg OPT-302"
+                },
+                {
+                  "id": "OG002",
+                  "title": "2.0 mg Aflibercept With Sham"
+                }
+              ],
+              "values": [
+                {
+                  "group_id": "OG000",
+                  "value": "30",
+                  "spread": ""
+                },
+                {
+                  "group_id": "OG001",
+                  "value": "32",
+                  "spread": ""
+                },
+                {
+                  "group_id": "OG002",
+                  "value": "29",
+                  "spread": ""
+                }
+              ],
+              "analyses": [
+                {
+                  "p_value": "0.847810",
+                  "ci_lower": "-5.6",
+                  "ci_upper": "4.6",
+                  "ci_pct": "95",
+                  "test_type": "SUPERIORITY",
+                  "method": "Mantel Haenszel",
+                  "param_type": "Risk Difference (RD)",
+                  "param_value": "-0.5",
+                  "group_ids": [
+                    "OG000",
+                    "OG002"
+                  ]
+                },
+                {
+                  "p_value": "0.718699",
+                  "ci_lower": "-4.2",
+                  "ci_upper": "6.1",
+                  "ci_pct": "95",
+                  "test_type": "SUPERIORITY",
+                  "method": "Mantel Haenszel",
+                  "param_type": "Risk Difference (RD)",
+                  "param_value": "0.9",
+                  "group_ids": [
+                    "OG001",
+                    "OG002"
+                  ]
+                }
+              ]
+            }
+          ],
+          "n_primary": 1,
+          "n_secondary": 4,
+          "has_analyses": true
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT04757636",
+          "title": "OPT-302 With Aflibercept in Neovascular Age-related Macular Degeneration (nAMD)",
+          "official_title": "A Phase 3, Multicentre, Double-masked, Randomised Study to Evaluate the Efficacy and Safety of Intravitreal OPT-302 in Combination With Aflibercept, Compared With Aflibercept Alone, in Participants With nAMD",
+          "acronym": "COAST",
+          "status": "TERMINATED",
+          "why_stopped": "The primary endpoint was not achieved in the study.",
+          "phase": "PHASE3",
+          "sponsor": "Opthea Limited",
+          "conditions": [
+            "Neovascular Age-related Macular Degeneration"
+          ],
+          "interventions": [
+            "2.0 mg OPT-302",
+            "2.0 aflibercept",
+            "Sham"
+          ],
+          "primary_outcomes": [
+            "Mean Change in Early Treatment Retinopathy Study (ETDRS) Best-corrected Visual Acuity (BCVA) Letters"
+          ],
+          "enrollment": 998,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2021-03-12",
+          "primary_completion": "2025-03-31",
+          "completion": "2025-03-31",
+          "last_update": "2025-08-05",
+          "results_first_post": "2025-08-05",
+          "has_results": true,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Australia",
+            "Austria",
+            "Brazil",
+            "Bulgaria",
+            "Canada",
+            "Colombia",
+            "Croatia",
+            "Czechia",
+            "Denmark",
+            "Estonia"
+          ],
+          "results": {
+            "primary": [
+              {
+                "title": "Mean Change in Early Treatment Retinopathy Study (ETDRS) Best-corrected Visual Acuity (BCVA) Letters",
+                "description": "To determine the efficacy of intravitreal 2.0 mg OPT-302 when administered in combination with intravitreal 2.0 mg aflibercept, in participants with neovascular age-related macular degeneration (nAMD), in terms of change in ETDRS BCVA letter score in the study eye from Baseline to Week 52. The prima",
+                "time_frame": "Baseline to Week 52",
+                "type": "PRIMARY",
+                "param_type": "LEAST_SQUARES_MEAN",
+                "unit": "Letters read",
+                "reporting_status": "POSTED",
+                "groups": [
+                  {
+                    "id": "OG000",
+                    "title": "2.0 mg Aflibercept With Standard Dosing 2.0 mg OPT-302"
+                  },
+                  {
+                    "id": "OG001",
+                    "title": "2.0 mg Aflibercept With Extended Dosing 2.0 mg OPT-302"
+                  },
+                  {
+                    "id": "OG002",
+                    "title": "2.0 mg Aflibercept With Sham"
+                  }
+                ],
+                "values": [
+                  {
+                    "group_id": "OG000",
+                    "value": "13.48",
+                    "spread": "0.729"
+                  },
+                  {
+                    "group_id": "OG001",
+                    "value": "12.82",
+                    "spread": "0.728"
+                  },
+                  {
+                    "group_id": "OG002",
+                    "value": "13.66",
+                    "spread": "0.728"
+                  }
+                ],
+                "analyses": [
+                  {
+                    "p_value": "0.861409",
+                    "ci_lower": "-2.20",
+                    "ci_upper": "1.84",
+                    "ci_pct": "95",
+                    "test_type": "SUPERIORITY",
+                    "method": "MMRM",
+                    "param_type": "Least Squares Mean Difference",
+                    "param_value": "-0.18",
+                    "group_ids": [
+                      "OG000",
+                      "OG002"
+                    ]
+                  },
+                  {
+                    "p_value": "0.416264",
+                    "ci_lower": "-2.86",
+                    "ci_upper": "1.18",
+                    "ci_pct": "95",
+                    "test_type": "SUPERIORITY",
+                    "method": "MMRM",
+                    "param_type": "Least Squares Mean Difference",
+                    "param_value": "-0.84",
+                    "group_ids": [
+                      "OG001",
+                      "OG002"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "secondary": [
+              {
+                "title": "Proportion of Participants Gaining 15 or More ETDRS BCVA Letters",
+                "description": "To determine the effects of intravitreal 2.0 mg OPT-302 when administered in combination with intravitreal 2.0 mg aflibercept, in participants with neovascular age-related macular degeneration (nAMD), in terms of proportion of participants gaining 15 or more letters in ETDRS BCVA in the study eye fr",
+                "time_frame": "Baseline to Week 52",
+                "type": "SECONDARY",
+                "param_type": "COUNT_OF_PARTICIPANTS",
+                "unit": "Participants",
+                "reporting_status": "POSTED",
+                "groups": [
+                  {
+                    "id": "OG000",
+                    "title": "2.0 mg Aflibercept With Standard Dosing 2.0 mg OPT-302"
+                  },
+                  {
+                    "id": "OG001",
+                    "title": "2.0 mg Aflibercept With Extended Dosing 2.0 mg OPT-302"
+                  },
+                  {
+                    "id": "OG002",
+                    "title": "2.0 mg Aflibercept With Sham"
+                  }
+                ],
+                "values": [
+                  {
+                    "group_id": "OG000",
+                    "value": "167",
+                    "spread": ""
+                  },
+                  {
+                    "group_id": "OG001",
+                    "value": "156",
+                    "spread": ""
+                  },
+                  {
+                    "group_id": "OG002",
+                    "value": "162",
+                    "spread": ""
+                  }
+                ],
+                "analyses": [
+                  {
+                    "p_value": "0.981348",
+                    "ci_lower": "-7.5",
+                    "ci_upper": "7.7",
+                    "ci_pct": "95",
+                    "test_type": "SUPERIORITY",
+                    "method": "Mantel Haenszel",
+                    "param_type": "Risk Difference (RD)",
+                    "param_value": "0.1",
+                    "group_ids": [
+                      "OG000",
+                      "OG002"
+                    ]
+                  },
+                  {
+                    "p_value": "0.856000",
+                    "ci_lower": "-8.5",
+                    "ci_upper": "7.0",
+                    "ci_pct": "95",
+                    "test_type": "SUPERIORITY",
+                    "method": "Mantel Haenszel",
+                    "param_type": "Risk Difference (RD)",
+                    "param_value": "-0.7",
+                    "group_ids": [
+                      "OG001",
+                      "OG002"
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Proportion of Participants Gaining 10 or More ETDRS BCVA Letters",
+                "description": "To determine the effects of intravitreal 2.0 mg OPT-302 when administered in combination with intravitreal 2.0 mg aflibercept, in participants with neovascular age-related macular degeneration (nAMD), in terms of proportion of participants gaining 10 or more letters in ETDRS BCVA in the study eye fr",
+                "time_frame": "Baseline to Week 52",
+                "type": "SECONDARY",
+                "param_type": "COUNT_OF_PARTICIPANTS",
+                "unit": "Participants",
+                "reporting_status": "POSTED",
+                "groups": [
+                  {
+                    "id": "OG000",
+                    "title": "2.0 mg Aflibercept With Standard Dosing 2.0 mg OPT-302"
+                  },
+                  {
+                    "id": "OG001",
+                    "title": "2.0 mg Aflibercept With Extended Dosing 2.0 mg OPT-302"
+                  },
+                  {
+                    "id": "OG002",
+                    "title": "2.0 mg Aflibercept With Sham"
+                  }
+                ],
+                "values": [
+                  {
+                    "group_id": "OG000",
+                    "value": "204",
+                    "spread": ""
+                  },
+                  {
+                    "group_id": "OG001",
+                    "value": "197",
+                    "spread": ""
+                  },
+                  {
+                    "group_id": "OG002",
+                    "value": "204",
+                    "spread": ""
+                  }
+                ],
+                "analyses": [
+                  {
+                    "p_value": "0.655104",
+                    "ci_lower": "-8.9",
+                    "ci_upper": "5.6",
+                    "ci_pct": "95",
+                    "test_type": "SUPERIORITY",
+                    "method": "Mantel Haenszel",
+                    "param_type": "Risk Difference (RD)",
+                    "param_value": "-1.7",
+                    "group_ids": [
+                      "OG000",
+                      "OG002"
+                    ]
+                  },
+                  {
+                    "p_value": "0.821257",
+                    "ci_lower": "-8.2",
+                    "ci_upper": "6.5",
+                    "ci_pct": "95",
+                    "test_type": "SUPERIORITY",
+                    "method": "Mantel Haenszel",
+                    "param_type": "Risk Difference (RD)",
+                    "param_value": "-0.8",
+                    "group_ids": [
+                      "OG001",
+                      "OG002"
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Change in Choroidal Neovascularisation (CNV) Area by Fluorescein Angiography (FA)",
+                "description": "To determine the effects of intravitreal 2.0 mg OPT-302 when administered in combination with intravitreal 2.0 mg aflibercept, in participants with neovascular age-related macular degeneration (nAMD), in terms of change in CNV area as measured by FA in the study eye from Baseline to Week 52. The sec",
+                "time_frame": "Baseline to Week 52",
+                "type": "SECONDARY",
+                "param_type": "LEAST_SQUARES_MEAN",
+                "unit": "mm^2",
+                "reporting_status": "POSTED",
+                "groups": [
+                  {
+                    "id": "OG000",
+                    "title": "2.0 mg Aflibercept With Standard Dosing 2.0 mg OPT-302"
+                  },
+                  {
+                    "id": "OG001",
+                    "title": "2.0 mg Aflibercept With Extended Dosing 2.0 mg OPT-302"
+                  },
+                  {
+                    "id": "OG002",
+                    "title": "2.0 mg Aflibercept With Sham"
+                  }
+                ],
+                "values": [
+                  {
+                    "group_id": "OG000",
+                    "value": "-4.91",
+                    "spread": "0.165"
+                  },
+                  {
+                    "group_id": "OG001",
+                    "value": "-4.92",
+                    "spread": "0.166"
+                  },
+                  {
+                    "group_id": "OG002",
+                    "value": "-4.61",
+                    "spread": "0.166"
+                  }
+                ],
+                "analyses": [
+                  {
+                    "p_value": "0.199828",
+                    "ci_lower": "-0.76",
+                    "ci_upper": "0.16",
+                    "ci_pct": "95",
+                    "test_type": "SUPERIORITY",
+                    "method": "MMRM",
+                    "param_type": "Least Squares Mean Difference",
+                    "param_value": "-0.30",
+                    "group_ids": [
+                      "OG000",
+                      "OG002"
+                    ]
+                  },
+                  {
+                    "p_value": "0.188725",
+                    "ci_lower": "-0.77",
+                    "ci_upper": "0.15",
+                    "ci_pct": "95",
+                    "test_type": "SUPERIORITY",
+                    "method": "MMRM",
+                    "param_type": "Least Squares Mean Difference",
+                    "param_value": "-0.31",
+                    "group_ids": [
+                      "OG001",
+                      "OG002"
+                    ]
+                  }
+                ]
+              },
+              {
+                "title": "Proportion of Participants With Absence of Both Sub-retinal Fluid and Intra-retinal Cysts by SD-OCT",
+                "description": "To determine the effects of intravitreal 2.0 mg OPT-302 when administered in combination with intravitreal 2.0 mg aflibercept, in participants with neovascular age-related macular degeneration (nAMD), in terms of proportion of participants with absence of both sub-retinal fluid and intra-retinal cys",
+                "time_frame": "at Week 52",
+                "type": "SECONDARY",
+                "param_type": "COUNT_OF_PARTICIPANTS",
+                "unit": "Participants",
+                "reporting_status": "POSTED",
+                "groups": [
+                  {
+                    "id": "OG000",
+                    "title": "2.0 mg Aflibercept With Standard Dosing 2.0 mg OPT-302"
+                  },
+                  {
+                    "id": "OG001",
+                    "title": "2.0 mg Aflibercept With Extended Dosing 2.0 mg OPT-302"
+                  },
+                  {
+                    "id": "OG002",
+                    "title": "2.0 mg Aflibercept With Sham"
+                  }
+                ],
+                "values": [
+                  {
+                    "group_id": "OG000",
+                    "value": "30",
+                    "spread": ""
+                  },
+                  {
+                    "group_id": "OG001",
+                    "value": "32",
+                    "spread": ""
+                  },
+                  {
+                    "group_id": "OG002",
+                    "value": "29",
+                    "spread": ""
+                  }
+                ],
+                "analyses": [
+                  {
+                    "p_value": "0.847810",
+                    "ci_lower": "-5.6",
+                    "ci_upper": "4.6",
+                    "ci_pct": "95",
+                    "test_type": "SUPERIORITY",
+                    "method": "Mantel Haenszel",
+                    "param_type": "Risk Difference (RD)",
+                    "param_value": "-0.5",
+                    "group_ids": [
+                      "OG000",
+                      "OG002"
+                    ]
+                  },
+                  {
+                    "p_value": "0.718699",
+                    "ci_lower": "-4.2",
+                    "ci_upper": "6.1",
+                    "ci_pct": "95",
+                    "test_type": "SUPERIORITY",
+                    "method": "Mantel Haenszel",
+                    "param_type": "Risk Difference (RD)",
+                    "param_value": "0.9",
+                    "group_ids": [
+                      "OG001",
+                      "OG002"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "n_primary": 1,
+            "n_secondary": 4,
+            "has_analyses": true
+          }
+        },
+        {
+          "nct": "NCT04757610",
+          "title": "OPT-302 With Ranibizumab in Neovascular Age-related Macular Degeneration (nAMD)",
+          "official_title": "A Phase 3, Multicentre, Double-masked, Randomised Study to Evaluate the Efficacy and Safety of Intravitreal OPT-302 in Combination With Ranibizumab, Compared With Ranibizumab Alone, in Participants With nAMD",
+          "acronym": "ShORe",
+          "status": "TERMINATED",
+          "why_stopped": "The primary endpoint was not achieved in the study.",
+          "phase": "PHASE3",
+          "sponsor": "Opthea Limited",
+          "conditions": [
+            "Neovascular Age-related Macular Degeneration"
+          ],
+          "interventions": [
+            "2.0 mg OPT-302",
+            "0.5 mg ranibizumab",
+            "Sham"
+          ],
+          "primary_outcomes": [
+            "Mean Change in Early Treatment Diabetic Retinopathy Study (ETDRS) Best-corrected Visual Acuity (BCVA) Letters"
+          ],
+          "enrollment": 986,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2021-03-12",
+          "primary_completion": "2025-03-31",
+          "completion": "2025-03-31",
+          "last_update": "2025-07-22",
+          "results_first_post": "2025-07-22",
+          "has_results": true,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Australia",
+            "Brazil",
+            "Bulgaria",
+            "Canada",
+            "Colombia",
+            "Czechia",
+            "Denmark",
+            "France",
+            "Germany",
+            "Greece"
+          ],
+          "results": {
+            "primary": [
+              {
+                "title": "Mean Change in Early Treatment Diabetic Retinopathy Study (ETDRS) Best-corrected Visual Acuity (BCVA) Letters",
+                "description": "To determine the efficacy of intravitreal 2.0 mg OPT-302 when administered in combination with intravitreal 0.5 mg ranibizumab, in participants with neovascular age-related macular degeneration (nAMD), in terms of change in ETDRS BCVA letter score in the study eye from Baseline to Week 52. The prima",
+                "time_frame": "Baseline to Week 52",
+                "type": "PRIMARY",
+                "param_type": "LEAST_SQUARES_MEAN",
+                "unit": "Letters read",
+                "reporting_status": "POSTED",
+                "groups": [
+                  {
+                    "id": "OG000",
+                    "title": "0.5 mg Ranibizumab With Standard Dosing 2.0 mg OPT-302"
+                  },
+                  {
+                    "id": "OG001",
+                    "title": "0.5 mg Ranibizumab With Extended Dosing 2.0 mg OPT-302"
+                  },
+                  {
+                    "id": "OG002",
+                    "title": "0.5 mg Ranibizumab With Sham"
+                  }
+                ],
+                "values": [
+                  {
+                    "group_id": "OG000",
+                    "value": "13.20",
+                    "spread": "0.728"
+                  },
+                  {
+                    "group_id": "OG001",
+                    "value": "12.41",
+                    "spread": "0.731"
+                  },
+                  {
+                    "group_id": "OG002",
+                    "value": "14.30",
+                    "spread": "0.719"
+                  }
+                ],
+                "analyses": [
+                  {
+                    "p_value": "0.284421",
+                    "ci_lower": "-3.10",
+                    "ci_upper": "0.91",
+                    "ci_pct": "95",
+                    "test_type": "SUPERIORITY",
+                    "method": "MMRM",
+                    "param_type": "Least Squares Mean Difference",
+                    "param_value": "-1.10",
+                    "group_ids": [
+                      "OG000",
+                      "OG002"
+                    ]
+                  },
+                  {
+                    "p_value": "0.066678",
+                    "ci_lower": "-3.90",
+                    "ci_upper": "0.13",
+                    "ci_pct": "95",
+                    "test_type": "SUPERIORITY",
+                    "method": "MMRM",
+                    "param_type": "Least Squares Mean Difference",
+                    "param_value": "-1.88",
+                    "group_ids": [
+                      "OG001",
+                      "OG002"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "secondary": [
+              {
+                "title": "Participants Gaining 15 or More ETDRS BCVA Letters",
+                "description": "To determine the effects of intravitreal 2.0 mg OPT-302 when administered in combination with intravitreal 0.5 mg ranibizumab, in participants with neovascular age-related macular degeneration (nAMD), in terms of proportion of participants gaining 15 or more letters in ETDRS BCVA in the study eye fr",
+                "time_frame": "Baseline to Week 52",
+                "type": "SECONDARY",
+                "param_type": "COUNT_OF_PARTICIPANTS",
+                "unit": "Participants",
+                "reporting_status": "POSTED",
+                "groups": [
+                  {
+                    "id": "OG000",
+                    "title": "0.5 mg Ranibizumab With Standard Dosing 2.0 mg OPT-302"
+                  },
+                  {
+                    "id": "OG001",
+                    "title": "0.5 mg Ranibizumab With Extended Dosing 2.0 mg OPT-302"
+                  },
+                  {
+                    "id": "OG002",
+                    "title": "0.5 mg Ranibizumab With Sham"
+                  }
+                ],
+                "values": [
+                  {
+                    "group_id": "OG000",
+                    "value": "159",
+                    "spread": ""
+                  },
+                  {
+                    "group_id": "OG001",
+                    "value": "135",
+                    "spread": ""
+                  },
+                  {
+                    "group_id": "OG002",
+                    "value": "164",
+                    "spread": ""
+                  }
+                ],
+                "analyses": []
+              },
+              {
+                "title": "Participants Gaining 10 More ETDRS BCVA Letters",
+                "description": "To determine the effects of intravitreal 2.0 mg OPT-302 when administered in combination with intravitreal 0.5 mg ranibizumab, in participants with neovascular age-related macular degeneration (nAMD), in terms of proportion of participants gaining 10 or more letters in ETDRS BCVA in the study eye fr",
+                "time_frame": "Baseline to Week 52",
+                "type": "SECONDARY",
+                "param_type": "COUNT_OF_PARTICIPANTS",
+                "unit": "Participants",
+                "reporting_status": "POSTED",
+                "groups": [
+                  {
+                    "id": "OG000",
+                    "title": "0.5 mg Ranibizumab With Standard Dosing 2.0 mg OPT-302"
+                  },
+                  {
+                    "id": "OG001",
+                    "title": "0.5 mg Ranibizumab With Extended Dosing 2.0 mg OPT-302"
+                  },
+                  {
+                    "id": "OG002",
+                    "title": "0.5 mg Ranibizumab With Sham"
+                  }
+                ],
+                "values": [
+                  {
+                    "group_id": "OG000",
+                    "value": "198",
+                    "spread": ""
+                  },
+                  {
+                    "group_id": "OG001",
+                    "value": "182",
+                    "spread": ""
+                  },
+                  {
+                    "group_id": "OG002",
+                    "value": "202",
+                    "spread": ""
+                  }
+                ],
+                "analyses": []
+              },
+              {
+                "title": "Change in Choroidal Neovascularisation (CNV) Area by Fluorescein Angiography (FA)",
+                "description": "To determine the effects of intravitreal 2.0 mg OPT-302 when administered in combination with intravitreal 0.5 mg ranibizumab, in participants with neovascular age-related macular degeneration (nAMD), in terms of change in CNV area as measured by FA in the study eye from Baseline to Week 52.",
+                "time_frame": "Baseline to Week 52",
+                "type": "SECONDARY",
+                "param_type": "MEAN",
+                "unit": "mm^2",
+                "reporting_status": "POSTED",
+                "groups": [
+                  {
+                    "id": "OG000",
+                    "title": "0.5 mg Ranibizumab With Standard Dosing 2.0 mg OPT-302"
+                  },
+                  {
+                    "id": "OG001",
+                    "title": "0.5 mg Ranibizumab With Extended Dosing 2.0 mg OPT-302"
+                  },
+                  {
+                    "id": "OG002",
+                    "title": "0.5 mg Ranibizumab With Sham"
+                  }
+                ],
+                "values": [
+                  {
+                    "group_id": "OG000",
+                    "value": "-3.359",
+                    "spread": "0.3483"
+                  },
+                  {
+                    "group_id": "OG001",
+                    "value": "-3.901",
+                    "spread": "0.3972"
+                  },
+                  {
+                    "group_id": "OG002",
+                    "value": "-3.238",
+                    "spread": "0.3588"
+                  }
+                ],
+                "analyses": []
+              },
+              {
+                "title": "Participants With Absence of Both Sub-retinal Fluid and Intra-retinal Cysts by SD-OCT",
+                "description": "To determine the effects of intravitreal 2.0 mg OPT-302 when administered in combination with intravitreal 0.5 mg ranibizumab, in participants with neovascular age-related macular degeneration (nAMD), in terms of proportion of participants with absence of both sub-retinal fluid and intra-retinal cys",
+                "time_frame": "at Week 52",
+                "type": "SECONDARY",
+                "param_type": "COUNT_OF_PARTICIPANTS",
+                "unit": "Participants",
+                "reporting_status": "POSTED",
+                "groups": [
+                  {
+                    "id": "OG000",
+                    "title": "0.5 mg Ranibizumab With Standard Dosing 2.0 mg OPT-302"
+                  },
+                  {
+                    "id": "OG001",
+                    "title": "0.5 mg Ranibizumab With Extended Dosing 2.0 mg OPT-302"
+                  },
+                  {
+                    "id": "OG002",
+                    "title": "0.5 mg Ranibizumab With Sham"
+                  }
+                ],
+                "values": [
+                  {
+                    "group_id": "OG000",
+                    "value": "33",
+                    "spread": ""
+                  },
+                  {
+                    "group_id": "OG001",
+                    "value": "22",
+                    "spread": ""
+                  },
+                  {
+                    "group_id": "OG002",
+                    "value": "22",
+                    "spread": ""
+                  }
+                ],
+                "analyses": []
+              }
+            ],
+            "n_primary": 1,
+            "n_secondary": 4,
+            "has_analyses": true
+          }
+        },
+        {
+          "nct": "NCT03397264",
+          "title": "A Dose Ranging Study of OPT-302 With Aflibercept for Persistent Diabetic Macular Edema",
+          "official_title": "Phase 1b/2a Study of OPT-302 in Combination With Aflibercept for Persistent Central-involved Diabetic Macular Edema",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE1, PHASE2",
+          "sponsor": "Opthea Limited",
+          "conditions": [
+            "Diabetic Macular Edema"
+          ],
+          "interventions": [
+            "Aflibercept",
+            "OPT-302",
+            "Sham intravitreal injection"
+          ],
+          "primary_outcomes": [
+            "Incidence of Treatment-Emergent Adverse Events (Safety and Tolerability)",
+            "Phase 2a: Response Rate Defined as Proportion of Participants Receiving OPT-302 With Aflibercept Achieving at Least a 5-letter Gain in BCVA at Week 12"
+          ],
+          "enrollment": 153,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2018-01-16",
+          "primary_completion": "2020-03-26",
+          "completion": "2020-06-11",
+          "last_update": "2025-04-22",
+          "results_first_post": "2022-06-22",
+          "has_results": true,
+          "countries": [
+            "United States",
+            "Australia",
+            "Israel",
+            "Latvia"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [
+          "NCT04757636",
+          "NCT04757610"
+        ],
+        "drug": [
+          "OPT-302"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  },
+  "579e5c531aeaa217": {
+    "id": "579e5c531aeaa217",
+    "title": "PD-1失败的晚期患者有救了！中国原研TIL疗法交出亮眼答卷：客观缓解率飙升至42%！",
+    "score": 7.9,
+    "channel": "china",
+    "verdict": {
+      "textual": {
+        "verdict": "positive_data",
+        "basis": "textual",
+        "confidence": 0.5,
+        "evidence": [
+          "疗效数据表述:客观缓解"
+        ],
+        "caveat": "标题只给出疗效数据，未明确表述是否达到主要终点；两者不可混为一谈"
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "positive_data",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "疗效数据表述:客观缓解"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：疗效数据积极（未明确是否达到终点）\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：疗效数据表述:客观缓解",
+    "registry": {
+      "best": {
+        "nct": "NCT06971094",
+        "title": "Safety and Efficacy Evaluation of GC101 Gene Therapy Via Intrathecal (IT) Injectionin the Treatment of Patients With Type 2 Spinal Muscular Atrophy (SMA) - Phase III",
+        "official_title": "A Multicenter, Randomized, Open-Label, Standard-of-Care-Controlled, Phase III Clinical Trial to Evaluate the Safety and Efficacy of Intrathecal (IT) Injection of GC101 Adeno-Associated Virus Injection in the Treatment of Patients With Type 2 Spinal Muscular Atrophy (SMA)",
+        "acronym": "",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "GeneCradle Inc",
+        "conditions": [
+          "SMA - Spinal Muscular Atrophy"
+        ],
+        "interventions": [
+          "GC101 adeno-associated virus injection"
+        ],
+        "primary_outcomes": [
+          "HFMSE score change from baseline"
+        ],
+        "enrollment": 50,
+        "enrollment_type": "ESTIMATED",
+        "start_date": "2025-05-27",
+        "primary_completion": "2026-12-31",
+        "completion": "2026-12-31",
+        "last_update": "2026-11-13",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "China"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT06971094",
+          "title": "Safety and Efficacy Evaluation of GC101 Gene Therapy Via Intrathecal (IT) Injectionin the Treatment of Patients With Type 2 Spinal Muscular Atrophy (SMA) - Phase III",
+          "official_title": "A Multicenter, Randomized, Open-Label, Standard-of-Care-Controlled, Phase III Clinical Trial to Evaluate the Safety and Efficacy of Intrathecal (IT) Injection of GC101 Adeno-Associated Virus Injection in the Treatment of Patients With Type 2 Spinal Muscular Atrophy (SMA)",
+          "acronym": "",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "GeneCradle Inc",
+          "conditions": [
+            "SMA - Spinal Muscular Atrophy"
+          ],
+          "interventions": [
+            "GC101 adeno-associated virus injection"
+          ],
+          "primary_outcomes": [
+            "HFMSE score change from baseline"
+          ],
+          "enrollment": 50,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2025-05-27",
+          "primary_completion": "2026-12-31",
+          "completion": "2026-12-31",
+          "last_update": "2026-11-13",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT05901987",
+          "title": "Evaluation of Safety and Efficacy of Gene Therapy Drug in the Treatment of Spinal Muscular Atrophy (SMA) Type 2 Patients",
+          "official_title": "A Multi-center, Open Label, Single-arm, Dose Ascending Clinical Trial for Evaluation of Safety and Efficacy of Gene Therapy Drug GC101 in the Treatment of Spinal Muscular Atrophy (SMA) Type 2 Patients",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE1, PHASE2",
+          "sponsor": "GeneCradle Inc",
+          "conditions": [
+            "SMA - Spinal Muscular Atrophy"
+          ],
+          "interventions": [
+            "GC101"
+          ],
+          "primary_outcomes": [
+            "Incidence of Treatment-Emergent Adverse Events",
+            "Change from baseline in Hammersmith Functional Motor Scale-Expanded (HFMSE) total score at month 12 after single dosing"
+          ],
+          "enrollment": 29,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2023-07-31",
+          "primary_completion": "2025-03-15",
+          "completion": "2025-12-31",
+          "last_update": "2026-11-25",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06703398",
+          "title": "A Study of GC101 TIL in Advanced Melanoma",
+          "official_title": "A Multicenter, Randomized, Controlled,Open Label, Phase II Trial of Autologous Tumor Infiltrating Lymphocytes (GC101 TIL) in Subjects With Advanced Melanoma",
+          "acronym": "MIZAR-003",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Shanghai Juncell Therapeutics",
+          "conditions": [
+            "Melanoma"
+          ],
+          "interventions": [
+            "GC101 TIL",
+            "dacarbazine, temozolomide, paclitaxel ,platinum or cisplatin"
+          ],
+          "primary_outcomes": [
+            "Progression-free survival"
+          ],
+          "enrollment": 98,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2024-12-20",
+          "primary_completion": "2026-05-12",
+          "completion": "2027-12-20",
+          "last_update": "2026-08-05",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "GC101",
+          "Nolgileucel"
+        ],
+        "sponsor": [
+          "上海君赛生物"
+        ],
+        "sponsor_en": [
+          "上海君赛生物"
+        ]
+      },
+      "note": ""
+    }
+  },
+  "517ce3817adbdd12": {
+    "id": "517ce3817adbdd12",
+    "title": "福泰制药CRISPR疗法Casgevy：45例可评价镰状细胞病患者达标，地中海贫血患者脱离输血",
+    "score": 6.8,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [
+          "福泰制药"
+        ],
+        "sponsor_en": [
+          "福泰制药"
+        ]
+      },
+      "note": "注册库无法定位：抽到的检索词只有未映射的中文主体（福泰制药）。CT.gov 不收录中文公司名，需要补映射表或改用中国注册库。"
+    }
+  },
+  "e0da63c7f5261fae": {
+    "id": "e0da63c7f5261fae",
+    "title": "默沙东TL1A单抗tulisokibart两项Ⅲ期临床告捷，溃疡性结肠炎缓解率冲至24.9%",
+    "score": 6.6,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "positive_data",
+        "basis": "textual",
+        "confidence": 0.5,
+        "evidence": [
+          "疗效数据表述:缓解率"
+        ],
+        "caveat": "标题只给出疗效数据，未明确表述是否达到主要终点；两者不可混为一谈"
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "positive_data",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "疗效数据表述:缓解率"
+      ],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：疗效数据积极（未明确是否达到终点）\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：疗效数据表述:缓解率",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [
+          "入驻摩熵医药",
+          "代表摩熵医药"
+        ],
+        "sponsor_en": [
+          "入驻摩熵医药",
+          "代表摩熵医药"
+        ]
+      },
+      "note": "注册库无法定位：抽到的检索词只有未映射的中文主体（入驻摩熵医药、代表摩熵医药）。CT.gov 不收录中文公司名，需要补映射表或改用中国注册库。"
+    }
+  },
+  "5e255b9a5e255b9c": {
+    "id": "5e255b9a5e255b9c",
+    "title": "",
+    "score": 6.3,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.0,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.00",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "3219fcc5a3372ecb": {
+    "id": "3219fcc5a3372ecb",
+    "title": "FDA approves teclistamab for relapsed or refractory multiple myeloma",
+    "score": 7.4,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT05572515",
+        "title": "A Study Comparing Teclistamab Monotherapy Versus Pomalidomide, Bortezomib, Dexamethasone (PVd) or Carfilzomib, Dexamethasone (Kd) in Participants With Relapsed or Refractory Multiple Myeloma",
+        "official_title": "A Phase 3 Randomized Study Comparing Teclistamab Monotherapy Versus Pomalidomide, Bortezomib, Dexamethasone (PVd) or Carfilzomib, Dexamethasone (Kd) in Participants With Relapsed or Refractory Multiple Myeloma Who Have Received 1 to 3 Prior Lines of Therapy, Including an Anti-CD38 Monoclonal Antibody and Lenalidomide",
+        "acronym": "MajesTEC-9",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Janssen Research & Development, LLC",
+        "conditions": [
+          "Multiple Myeloma"
+        ],
+        "interventions": [
+          "Teclistamab",
+          "Pomalidomide",
+          "Bortezomib",
+          "Dexamethasone",
+          "Carfilzomib"
+        ],
+        "primary_outcomes": [
+          "Part 1: Progression-free Survival (PFS)",
+          "Part 2: Number of Participants Reporting Cytokine Release Syndrome (CRS) Cases by Severity"
+        ],
+        "enrollment": 614,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2023-03-29",
+        "primary_completion": "2025-10-13",
+        "completion": "2031-08-31",
+        "last_update": "2026-11-04",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "United States",
+          "Australia",
+          "Austria",
+          "Belgium",
+          "Brazil",
+          "Canada",
+          "China",
+          "Czechia",
+          "Denmark",
+          "France",
+          "Germany",
+          "Greece"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT05572515",
+          "title": "A Study Comparing Teclistamab Monotherapy Versus Pomalidomide, Bortezomib, Dexamethasone (PVd) or Carfilzomib, Dexamethasone (Kd) in Participants With Relapsed or Refractory Multiple Myeloma",
+          "official_title": "A Phase 3 Randomized Study Comparing Teclistamab Monotherapy Versus Pomalidomide, Bortezomib, Dexamethasone (PVd) or Carfilzomib, Dexamethasone (Kd) in Participants With Relapsed or Refractory Multiple Myeloma Who Have Received 1 to 3 Prior Lines of Therapy, Including an Anti-CD38 Monoclonal Antibody and Lenalidomide",
+          "acronym": "MajesTEC-9",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Janssen Research & Development, LLC",
+          "conditions": [
+            "Multiple Myeloma"
+          ],
+          "interventions": [
+            "Teclistamab",
+            "Pomalidomide",
+            "Bortezomib",
+            "Dexamethasone",
+            "Carfilzomib"
+          ],
+          "primary_outcomes": [
+            "Part 1: Progression-free Survival (PFS)",
+            "Part 2: Number of Participants Reporting Cytokine Release Syndrome (CRS) Cases by Severity"
+          ],
+          "enrollment": 614,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2023-03-29",
+          "primary_completion": "2025-10-13",
+          "completion": "2031-08-31",
+          "last_update": "2026-11-04",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Australia",
+            "Austria",
+            "Belgium",
+            "Brazil",
+            "Canada",
+            "China",
+            "Czechia",
+            "Denmark",
+            "France",
+            "Germany",
+            "Greece"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07728188",
+          "title": "A Study to Evaluate Adverse Events and Change in Disease Activity With Injected Etentamig Plus Oral Pomalidomide Versus Standard Therapies in Adults With Relapsed or Refractory Multiple Myeloma",
+          "official_title": "A Phase 3, Multicenter, Randomized, Open Label Study to Evaluate the Safety and Efficacy of Etentamig in Combination With Pomalidomide Compared With Standard Available Therapies in Subjects With Relapsed or Refractory Multiple Myeloma (2L+ RRMM)",
+          "acronym": "",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "AbbVie",
+          "conditions": [
+            "Relapsed or Refractory Multiple Myeloma"
+          ],
+          "interventions": [
+            "Etentamig",
+            "Pomalidomide",
+            "Daratumumab",
+            "Dexamethasone",
+            "Carfilzomib",
+            "Teclistamab"
+          ],
+          "primary_outcomes": [
+            "Safety Run-In: Number of Participants With Adverse Events (AE)s",
+            "Randomized Portion: Complete Response (CR) or Better Rate Per Independent Review Committee (IRC) Assessment",
+            "Randomized Portion: Progression-Free Survival (PFS) Per Independent Review Committee (IRC) Assessment"
+          ],
+          "enrollment": 520,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2026-10-20",
+          "primary_completion": "2033-02",
+          "completion": "2033-02",
+          "last_update": "2026-11-17",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Israel",
+            "Japan",
+            "Taiwan"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT05695508",
+          "title": "GMMG-HD10 / DSMM-XX / 64007957MMY2003, MajesTEC-5",
+          "official_title": "A Phase 2 Study to Evaluate Safety and Efficacy of Teclistamab-, Talquetamab-, and JNJ-79635322-based Combination Regimens in Participants With Newly Diagnosed Transplant Eligible Multiple Myeloma",
+          "acronym": "HD10/DSMMXX",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "University of Heidelberg Medical Center",
+          "conditions": [
+            "Multiple Myeloma"
+          ],
+          "interventions": [
+            "Teclistamab (Tec)",
+            "Daratumumab",
+            "Dexamethasone",
+            "Lenalidomide",
+            "Bortezomib",
+            "Talquetamab",
+            "JNJ-79635322"
+          ],
+          "primary_outcomes": [
+            "number of incidence and severity of adverse events [safety and tolerability]"
+          ],
+          "enrollment": 160,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2022-12-01",
+          "primary_completion": "2031-07-15",
+          "completion": "2032-01-15",
+          "last_update": "2026-11-30",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "Germany"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [
+          "NCT05572515"
+        ],
+        "drug": [
+          "teclistamab",
+          "Janssen",
+          "Teclistamab",
+          "lenalidomide"
+        ],
+        "sponsor": [
+          "Janssen"
+        ],
+        "sponsor_en": [
+          "Janssen"
+        ]
+      },
+      "note": ""
+    }
+  },
+  "6ea9aa3ffb764aee": {
+    "id": "6ea9aa3ffb764aee",
+    "title": "<![CDATA[Epcoritamab, Loncastuximab Combos Beat R-GemOx in R/R DLBCL at ASH]]>",
+    "score": 7.0,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT06508658",
+        "title": "A Study of Subcutaneously Injected Epcoritamab Plus Oral Lenalidomide Tablets Compared to Intravenously (IV) Infused Rituximab Plus IV Infused Gemcitabine and IV Infused Oxaliplatin in Adult Participants With Relapsed or Refractory Diffuse Large B-Cell Lymphoma",
+        "official_title": "A Phase 3, Multicenter, Randomized, Open-Label Study of Epcoritamab Plus Lenalidomide Compared to Rituximab Plus Gemcitabine and Oxaliplatin in Participants With Relapsed or Refractory Diffuse Large B-Cell Lymphoma",
+        "acronym": "EPCORE DLBCL-4",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Genmab",
+        "conditions": [
+          "Diffuse Large B-Cell Lymphoma"
+        ],
+        "interventions": [
+          "Epcoritamab",
+          "Rituximab",
+          "Lenalidomide",
+          "Oxaliplatin",
+          "Gemcitabine"
+        ],
+        "primary_outcomes": [
+          "Arm A vs Arm B: Progression-Free Survival (PFS)"
+        ],
+        "enrollment": 379,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2024-08-13",
+        "primary_completion": "2028-03",
+        "completion": "2028-03",
+        "last_update": "2026-04-08",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "United States",
+          "Argentina",
+          "Australia",
+          "Belgium",
+          "Brazil",
+          "Bulgaria",
+          "Canada",
+          "Chile",
+          "China",
+          "Croatia",
+          "Czechia",
+          "France"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT06508658",
+          "title": "A Study of Subcutaneously Injected Epcoritamab Plus Oral Lenalidomide Tablets Compared to Intravenously (IV) Infused Rituximab Plus IV Infused Gemcitabine and IV Infused Oxaliplatin in Adult Participants With Relapsed or Refractory Diffuse Large B-Cell Lymphoma",
+          "official_title": "A Phase 3, Multicenter, Randomized, Open-Label Study of Epcoritamab Plus Lenalidomide Compared to Rituximab Plus Gemcitabine and Oxaliplatin in Participants With Relapsed or Refractory Diffuse Large B-Cell Lymphoma",
+          "acronym": "EPCORE DLBCL-4",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Genmab",
+          "conditions": [
+            "Diffuse Large B-Cell Lymphoma"
+          ],
+          "interventions": [
+            "Epcoritamab",
+            "Rituximab",
+            "Lenalidomide",
+            "Oxaliplatin",
+            "Gemcitabine"
+          ],
+          "primary_outcomes": [
+            "Arm A vs Arm B: Progression-Free Survival (PFS)"
+          ],
+          "enrollment": 379,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2024-08-13",
+          "primary_completion": "2028-03",
+          "completion": "2028-03",
+          "last_update": "2026-04-08",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Australia",
+            "Belgium",
+            "Brazil",
+            "Bulgaria",
+            "Canada",
+            "Chile",
+            "China",
+            "Croatia",
+            "Czechia",
+            "France"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06575686",
+          "title": "Epcoritamab and Tazemetostat for the Treatment of Relapsed or Refractory Grade I-IIIa Follicular Lymphoma",
+          "official_title": "A Phase 2 Study of Epcoritamab Plus Tazemetostat for Treatment of Relapsed/Refractory Follicular Lymphoma",
+          "acronym": "",
+          "status": "SUSPENDED",
+          "why_stopped": "Pending Interim Analysis",
+          "phase": "PHASE2",
+          "sponsor": "City of Hope Medical Center",
+          "conditions": [
+            "Recurrent Grade 1 Follicular Lymphoma",
+            "Recurrent Grade 2 Follicular Lymphoma",
+            "Recurrent Grade 3a Follicular Lymphoma",
+            "Refractory Grade 1 Follicular Lymphoma",
+            "Refractory Grade 2 Follicular Lymphoma",
+            "Refractory Grade 3a Follicular Lymphoma"
+          ],
+          "interventions": [
+            "Biospecimen Collection",
+            "Bone Marrow Biopsy",
+            "Computed Tomography",
+            "Epcoritamab",
+            "Positron Emission Tomography",
+            "Tazemetostat"
+          ],
+          "primary_outcomes": [
+            "Incidence of unacceptable adverse events (Safety lead-in)",
+            "Complete response (CR) rate"
+          ],
+          "enrollment": 33,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2025-03-11",
+          "primary_completion": "2028-07-16",
+          "completion": "2028-07-16",
+          "last_update": "2026-01-21",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT05791409",
+          "title": "Venetoclax Treatment (26 Cycles) With 6 Cycles or 12 Cycles of Epcoritamab in Patients With Relapsed or Refractory CLL or SLL",
+          "official_title": "A Prospective Randomized Phase I/II Trial of Venetoclax Treatment (26 Cycles) With 6 Cycles or 12 Cycles of Epcoritamab in Patients With Relapsed or Refractory Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma",
+          "acronym": "AETHER",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE1, PHASE2",
+          "sponsor": "Stichting Hemato-Oncologie voor Volwassenen Nederland",
+          "conditions": [
+            "CLL/SLL"
+          ],
+          "interventions": [
+            "Epcoritamab",
+            "Venetoclax"
+          ],
+          "primary_outcomes": [
+            "• Recommended phase II dose (RP2D) for the combination of venetoclax and epcoritamab based on dose limiting toxicity (DLT)",
+            "• Undetectable minimal residual disease <10-4 (uMRD) in BM in absence of progression according to IWCLL criteria at 12 weeks after cycle 26"
+          ],
+          "enrollment": 112,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2024-04-15",
+          "primary_completion": "2029-03",
+          "completion": "2032-12",
+          "last_update": "2026-10-05",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "Australia",
+            "Belgium",
+            "Denmark",
+            "Germany",
+            "Netherlands"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "Epcoritamab",
+          "Loncastuximab"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  },
+  "95d6514c62e51bbe": {
+    "id": "95d6514c62e51bbe",
+    "title": "Moderna股价大涨！个性化肿瘤mRNA疫苗在尿路上皮癌II期试验中释放积极信号",
+    "score": 6.3,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT03815058",
+        "title": "A Study to Evaluate the Efficacy and Safety of Autogene Cevumeran (RO7198457) in Combination With Pembrolizumab Versus Pembrolizumab Alone in Participants With Previously Untreated Advanced Melanoma.",
+        "official_title": "A Phase II, Open-Label, Multicenter, Randomized Study of the Efficacy and Safety of RO7198457 in Combination With Pembrolizumab Versus Pembrolizumab in Patients With Previously Untreated Advanced Melanoma",
+        "acronym": "IMCODE001",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE2",
+        "sponsor": "Genentech, Inc.",
+        "conditions": [
+          "Advanced Melanoma"
+        ],
+        "interventions": [
+          "Autogene cevumeran",
+          "Pembrolizumab"
+        ],
+        "primary_outcomes": [
+          "Progression-free Survival (PFS) According to Response Evaluation Criteria in Solid Tumors, Version 1.1 (RECIST v.1.1) After Randomization"
+        ],
+        "enrollment": 131,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2018-12-21",
+        "primary_completion": "2025-01-21",
+        "completion": "2025-01-21",
+        "last_update": "2026-01-30",
+        "results_first_post": "2026-01-30",
+        "has_results": true,
+        "countries": [
+          "United States",
+          "Australia",
+          "Belgium",
+          "Germany",
+          "Spain",
+          "United Kingdom"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT03815058",
+          "title": "A Study to Evaluate the Efficacy and Safety of Autogene Cevumeran (RO7198457) in Combination With Pembrolizumab Versus Pembrolizumab Alone in Participants With Previously Untreated Advanced Melanoma.",
+          "official_title": "A Phase II, Open-Label, Multicenter, Randomized Study of the Efficacy and Safety of RO7198457 in Combination With Pembrolizumab Versus Pembrolizumab in Patients With Previously Untreated Advanced Melanoma",
+          "acronym": "IMCODE001",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Genentech, Inc.",
+          "conditions": [
+            "Advanced Melanoma"
+          ],
+          "interventions": [
+            "Autogene cevumeran",
+            "Pembrolizumab"
+          ],
+          "primary_outcomes": [
+            "Progression-free Survival (PFS) According to Response Evaluation Criteria in Solid Tumors, Version 1.1 (RECIST v.1.1) After Randomization"
+          ],
+          "enrollment": 131,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2018-12-21",
+          "primary_completion": "2025-01-21",
+          "completion": "2025-01-21",
+          "last_update": "2026-01-30",
+          "results_first_post": "2026-01-30",
+          "has_results": true,
+          "countries": [
+            "United States",
+            "Australia",
+            "Belgium",
+            "Germany",
+            "Spain",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06295809",
+          "title": "A Study of (Neo)Adjuvant Intismeran Autogene (V940) and Pembrolizumab in Cutaneous Squamous Cell Carcinoma (V940-007)",
+          "official_title": "A Phase 2/3, Adaptive, Randomized, Open-label, Clinical Study to Evaluate Neoadjuvant and Adjuvant Intismeran Autogene (mRNA-4157) in Combination With Pembrolizumab (MK-3475) Versus Standard of Care, and Pembrolizumab Monotherapy in Participants With Resectable Locally Advanced Cutaneous Squamous Cell Carcinoma (LA cSCC) (INTerpath-007)",
+          "acronym": "INTerpath-007",
+          "status": "TERMINATED",
+          "why_stopped": "Business reasons",
+          "phase": "PHASE2, PHASE3",
+          "sponsor": "Merck Sharp & Dohme LLC",
+          "conditions": [
+            "Carcinoma, Squamous Cell",
+            "Skin Neoplasms"
+          ],
+          "interventions": [
+            "Pembrolizumab",
+            "Intismeran autogene",
+            "Surgery"
+          ],
+          "primary_outcomes": [
+            "Event Free Survival (EFS)"
+          ],
+          "enrollment": 46,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2024-04-18",
+          "primary_completion": "2026-03-05",
+          "completion": "2026-03-05",
+          "last_update": "2026-05-08",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Australia",
+            "Belgium",
+            "Brazil",
+            "Canada",
+            "Chile",
+            "Colombia",
+            "Czechia",
+            "France",
+            "Germany",
+            "Hungary"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06623422",
+          "title": "A Study of Pembrolizumab (MK-3475) With or Without Intismeran Autogene (V940) in Participants With Non-small Cell Lung Cancer (V940-009/INTerpath-009)",
+          "official_title": "A Phase 3 Randomized Double-blind Study of Adjuvant Pembrolizumab With or Without V940 in Participants With Resectable Stage II to IIIB (N2) NSCLC Not Achieving pCR After Receiving Neoadjuvant Pembrolizumab With Platinum-based Doublet Chemotherapy (INTerpath-009)",
+          "acronym": "",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Merck Sharp & Dohme LLC",
+          "conditions": [
+            "Carcinoma, Non-Small-Cell Lung"
+          ],
+          "interventions": [
+            "Pembrolizumab",
+            "Cisplatin",
+            "Carboplatin",
+            "Pemetrexed",
+            "Gemcitabine",
+            "Paclitaxel",
+            "Intismeran autogene",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Disease-Free Survival (DFS)"
+          ],
+          "enrollment": 680,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2024-10-21",
+          "primary_completion": "2033-05-16",
+          "completion": "2038-01-26",
+          "last_update": "2026-11-17",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Australia",
+            "Belgium",
+            "Brazil",
+            "Bulgaria",
+            "Canada",
+            "Chile",
+            "Colombia",
+            "Finland",
+            "France",
+            "Germany"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "Autogene"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  },
+  "4995581eef61b2f3": {
+    "id": "4995581eef61b2f3",
+    "title": "<![CDATA[Final AURIGA Data: Daratumumab Plus Lenalidomide Extends Myeloma PFS]]>",
+    "score": 6.8,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT04396496",
+        "title": "Treatment of POEMS Syndrome With Daratumumab",
+        "official_title": "A Phase II Trial for the Treatment of POEMS Syndrome With Daratumumab",
+        "acronym": "",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE2",
+        "sponsor": "University of Arkansas",
+        "conditions": [
+          "POEMS Syndrome"
+        ],
+        "interventions": [
+          "Daratumumab Injection"
+        ],
+        "primary_outcomes": [
+          "Treatment Success"
+        ],
+        "enrollment": 2,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2020-09-22",
+        "primary_completion": "2023-08-29",
+        "completion": "2023-10-16",
+        "last_update": "2023-11-13",
+        "results_first_post": "2023-11-13",
+        "has_results": true,
+        "countries": [
+          "United States"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT05835726",
+          "title": "Daratumumab-containing Induction Effects on Stem Cells Mobilization, colLection and Engraftment in Newly Diagnosed Multiple MyelomA Patients.",
+          "official_title": "Daratumumab-containing Induction Effects on Stem Cells Mobilization, colLection and Engraftment in Newly Diagnosed Multiple MyelomA Patients (DILEMMA).",
+          "acronym": "DILEMMA",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "",
+          "sponsor": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
+          "conditions": [
+            "Multiple Myeloma",
+            "Daratumumab",
+            "Autologous Stem Cell Transplantation",
+            "Leukapheresis"
+          ],
+          "interventions": [
+            "Daratumumab"
+          ],
+          "primary_outcomes": [
+            "To assess the difference in the mean number of collected CD34+ cells/kg during total harvest between Daratumumab and control group."
+          ],
+          "enrollment": 188,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2022-01-01",
+          "primary_completion": "2025-01-31",
+          "completion": "2025-01-31",
+          "last_update": "2025-08-15",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "Italy"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07532473",
+          "title": "REal World MAIA UK OutcomEs",
+          "official_title": "A Retrospective Study of Clinical Outcomes in Newly Diagnosed, Transplant Ineligible Multiple Myeloma Patients Treated With Daratumumab, Lenalidomide and Dexamethasone (DRd) Outside of Clinical Trials in the UK",
+          "acronym": "REMAKE",
+          "status": "NOT_YET_RECRUITING",
+          "why_stopped": "",
+          "phase": "",
+          "sponsor": "The Royal Wolverhampton Hospitals NHS Trust",
+          "conditions": [
+            "Myeloma"
+          ],
+          "interventions": [],
+          "primary_outcomes": [
+            "Overall response rate (OOR) at 12 months",
+            "Real-world dosing strategy for DRd - starting doses of Daratumumab, Lenalidomide and dexamethasone in cycle 1 and relative dose intensity at 12 months"
+          ],
+          "enrollment": 300,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2026-12",
+          "primary_completion": "2028-07",
+          "completion": "2028-07",
+          "last_update": "2026-09-15",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT04396496",
+          "title": "Treatment of POEMS Syndrome With Daratumumab",
+          "official_title": "A Phase II Trial for the Treatment of POEMS Syndrome With Daratumumab",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "University of Arkansas",
+          "conditions": [
+            "POEMS Syndrome"
+          ],
+          "interventions": [
+            "Daratumumab Injection"
+          ],
+          "primary_outcomes": [
+            "Treatment Success"
+          ],
+          "enrollment": 2,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2020-09-22",
+          "primary_completion": "2023-08-29",
+          "completion": "2023-10-16",
+          "last_update": "2023-11-13",
+          "results_first_post": "2023-11-13",
+          "has_results": true,
+          "countries": [
+            "United States"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "Daratumumab",
+          "Lenalidomide"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  },
+  "a2feca05564edb12": {
+    "id": "a2feca05564edb12",
+    "title": "Moderna大涨，intismeran联合K药术后辅助治疗病理性高危肌层浸润性尿路上皮癌2期成功",
+    "score": 6.1,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "met",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "达到表述:2期成功"
+        ]
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "met",
+      "basis": "textual",
+      "confidence": 0.75,
+      "evidence": [
+        "达到表述:2期成功"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.75\n证据：达到表述:2期成功",
+    "registry": {
+      "best": {
+        "nct": "NCT03815058",
+        "title": "A Study to Evaluate the Efficacy and Safety of Autogene Cevumeran (RO7198457) in Combination With Pembrolizumab Versus Pembrolizumab Alone in Participants With Previously Untreated Advanced Melanoma.",
+        "official_title": "A Phase II, Open-Label, Multicenter, Randomized Study of the Efficacy and Safety of RO7198457 in Combination With Pembrolizumab Versus Pembrolizumab in Patients With Previously Untreated Advanced Melanoma",
+        "acronym": "IMCODE001",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE2",
+        "sponsor": "Genentech, Inc.",
+        "conditions": [
+          "Advanced Melanoma"
+        ],
+        "interventions": [
+          "Autogene cevumeran",
+          "Pembrolizumab"
+        ],
+        "primary_outcomes": [
+          "Progression-free Survival (PFS) According to Response Evaluation Criteria in Solid Tumors, Version 1.1 (RECIST v.1.1) After Randomization"
+        ],
+        "enrollment": 131,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2018-12-21",
+        "primary_completion": "2025-01-21",
+        "completion": "2025-01-21",
+        "last_update": "2026-01-30",
+        "results_first_post": "2026-01-30",
+        "has_results": true,
+        "countries": [
+          "United States",
+          "Australia",
+          "Belgium",
+          "Germany",
+          "Spain",
+          "United Kingdom"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT03815058",
+          "title": "A Study to Evaluate the Efficacy and Safety of Autogene Cevumeran (RO7198457) in Combination With Pembrolizumab Versus Pembrolizumab Alone in Participants With Previously Untreated Advanced Melanoma.",
+          "official_title": "A Phase II, Open-Label, Multicenter, Randomized Study of the Efficacy and Safety of RO7198457 in Combination With Pembrolizumab Versus Pembrolizumab in Patients With Previously Untreated Advanced Melanoma",
+          "acronym": "IMCODE001",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Genentech, Inc.",
+          "conditions": [
+            "Advanced Melanoma"
+          ],
+          "interventions": [
+            "Autogene cevumeran",
+            "Pembrolizumab"
+          ],
+          "primary_outcomes": [
+            "Progression-free Survival (PFS) According to Response Evaluation Criteria in Solid Tumors, Version 1.1 (RECIST v.1.1) After Randomization"
+          ],
+          "enrollment": 131,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2018-12-21",
+          "primary_completion": "2025-01-21",
+          "completion": "2025-01-21",
+          "last_update": "2026-01-30",
+          "results_first_post": "2026-01-30",
+          "has_results": true,
+          "countries": [
+            "United States",
+            "Australia",
+            "Belgium",
+            "Germany",
+            "Spain",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06295809",
+          "title": "A Study of (Neo)Adjuvant Intismeran Autogene (V940) and Pembrolizumab in Cutaneous Squamous Cell Carcinoma (V940-007)",
+          "official_title": "A Phase 2/3, Adaptive, Randomized, Open-label, Clinical Study to Evaluate Neoadjuvant and Adjuvant Intismeran Autogene (mRNA-4157) in Combination With Pembrolizumab (MK-3475) Versus Standard of Care, and Pembrolizumab Monotherapy in Participants With Resectable Locally Advanced Cutaneous Squamous Cell Carcinoma (LA cSCC) (INTerpath-007)",
+          "acronym": "INTerpath-007",
+          "status": "TERMINATED",
+          "why_stopped": "Business reasons",
+          "phase": "PHASE2, PHASE3",
+          "sponsor": "Merck Sharp & Dohme LLC",
+          "conditions": [
+            "Carcinoma, Squamous Cell",
+            "Skin Neoplasms"
+          ],
+          "interventions": [
+            "Pembrolizumab",
+            "Intismeran autogene",
+            "Surgery"
+          ],
+          "primary_outcomes": [
+            "Event Free Survival (EFS)"
+          ],
+          "enrollment": 46,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2024-04-18",
+          "primary_completion": "2026-03-05",
+          "completion": "2026-03-05",
+          "last_update": "2026-05-08",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Australia",
+            "Belgium",
+            "Brazil",
+            "Canada",
+            "Chile",
+            "Colombia",
+            "Czechia",
+            "France",
+            "Germany",
+            "Hungary"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06623422",
+          "title": "A Study of Pembrolizumab (MK-3475) With or Without Intismeran Autogene (V940) in Participants With Non-small Cell Lung Cancer (V940-009/INTerpath-009)",
+          "official_title": "A Phase 3 Randomized Double-blind Study of Adjuvant Pembrolizumab With or Without V940 in Participants With Resectable Stage II to IIIB (N2) NSCLC Not Achieving pCR After Receiving Neoadjuvant Pembrolizumab With Platinum-based Doublet Chemotherapy (INTerpath-009)",
+          "acronym": "",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Merck Sharp & Dohme LLC",
+          "conditions": [
+            "Carcinoma, Non-Small-Cell Lung"
+          ],
+          "interventions": [
+            "Pembrolizumab",
+            "Cisplatin",
+            "Carboplatin",
+            "Pemetrexed",
+            "Gemcitabine",
+            "Paclitaxel",
+            "Intismeran autogene",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Disease-Free Survival (DFS)"
+          ],
+          "enrollment": 680,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2024-10-21",
+          "primary_completion": "2033-05-16",
+          "completion": "2038-01-26",
+          "last_update": "2026-11-17",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Australia",
+            "Belgium",
+            "Brazil",
+            "Bulgaria",
+            "Canada",
+            "Chile",
+            "Colombia",
+            "Finland",
+            "France",
+            "Germany"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "Autogene"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  },
+  "b8a4c4c098f63dba": {
+    "id": "b8a4c4c098f63dba",
+    "title": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial",
+    "score": 6.0,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "Exagamglogene",
+          "autotemcel",
+          "SCD-121",
+          "exagamglogene"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "注册库未找到相关度足够的试验"
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-19",
+  "count": 4,
+  "plan": [
+    {
+      "type": "readout",
+      "cluster_key": "drug:gc101",
+      "lead_id": "579e5c531aeaa217",
+      "title": "PD-1失败的晚期患者有救了！中国原研TIL疗法交出亮眼答卷：客观缓解率飙升至42%！",
+      "score": 7.9,
+      "channel": "china",
+      "member_ids": [
+        "579e5c531aeaa217"
+      ],
+      "members": [
+        {
+          "title": "PD-1失败的晚期患者有救了！中国原研TIL疗法交出亮眼答卷：客观缓解率飙升至42%！",
+          "url": "https://bydrug.pharmcube.com/news/detail/d6b6294a1d9b20a78338dd0eb755db02",
+          "score": 7.9,
+          "reasoning": "中国原研TIL疗法在PD-1失败晚期黑色素瘤注册性随机对照中报告ORR和PFS改善，PFS给出HR与P值，具有统计依据；但材料未明确表述预设主要终点是否达到。"
+        }
+      ],
+      "reasoning": "中国原研TIL疗法在PD-1失败晚期黑色素瘤注册性随机对照中报告ORR和PFS改善，PFS给出HR与P值，具有统计依据；但材料未明确表述预设主要终点是否达到。",
+      "verify_todo": [
+        "核实随机对照试验注册号、分组和样本量",
+        "核实ORR及PFS主要终点定义与多重性控制",
+        "核实是否存在大会报告或正式同行评议全文"
+      ],
+      "flags": [
+        "positive_data"
+      ],
+      "endpoint_verdict": "positive_data",
+      "_idx": 1
+    },
+    {
+      "type": "landscape",
+      "cluster_key": "drug:cagrisema",
+      "lead_id": "2a22538670484f28",
+      "title": "全球首款！诺和诺德减重新药获批上市",
+      "score": 7.7,
+      "channel": "global",
+      "member_ids": [
+        "2a22538670484f28",
+        "63418b4ad57ffcd7"
+      ],
+      "members": [
+        {
+          "title": "全球首款！诺和诺德减重新药获批上市",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_408517",
+          "score": 7.7,
+          "reasoning": "监管批准构成完整的临床开发结果，且报道指向首个获批的双靶点减重组合；但未提供关键注册研究的减重幅度、达标率或安全性统计。"
+        },
+        {
+          "title": "Updated: Novo wins approval for CagriSema, gets aggressive on pricing",
+          "url": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
+          "score": 7.5,
+          "reasoning": "FDA批准是CagriSema注册开发的关键结果，属于新的双靶点减重类别；但报道重点落在定价和商业上市，缺少可核查的疗效统计细节。"
+        }
+      ],
+      "reasoning": "监管批准构成完整的临床开发结果，且报道指向首个获批的双靶点减重组合；但未提供关键注册研究的减重幅度、达标率或安全性统计。",
+      "_idx": 2
+    },
+    {
+      "type": "landscape",
+      "cluster_key": "drug:intismeran-autogene",
+      "lead_id": "95d6514c62e51bbe",
+      "title": "Moderna股价大涨！个性化肿瘤mRNA疫苗在尿路上皮癌II期试验中释放积极信号",
+      "score": 6.3,
+      "channel": "global",
+      "member_ids": [
+        "95d6514c62e51bbe",
+        "a2feca05564edb12"
+      ],
+      "members": [
+        {
+          "title": "Moderna股价大涨！个性化肿瘤mRNA疫苗在尿路上皮癌II期试验中释放积极信号",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_408370",
+          "score": 6.3,
+          "reasoning": "II期中期分析明确达到预设疗效阈值并支持扩展项目，属于统计性中期结论；但方案规定的最终疗效分析尚未完成，不能等同于主要终点最终达到。"
+        },
+        {
+          "title": "Moderna大涨，intismeran联合K药术后辅助治疗病理性高危肌层浸润性尿路上皮癌2期成功",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_408375",
+          "score": 6.1,
+          "reasoning": "II期项目达到支持临床扩展的预设标准，并明确仍将继续最终分析，属于中期决策节点而非最终疗效读出。"
+        }
+      ],
+      "reasoning": "II期中期分析明确达到预设疗效阈值并支持扩展项目，属于统计性中期结论；但方案规定的最终疗效分析尚未完成，不能等同于主要终点最终达到。",
+      "_idx": 3
+    },
+    {
+      "type": "milestone",
+      "cluster_key": "drug:teclistamab",
+      "lead_id": "3219fcc5a3372ecb",
+      "title": "FDA approves teclistamab for relapsed or refractory multiple myeloma",
+      "score": 7.4,
+      "channel": "global",
+      "member_ids": [
+        "3219fcc5a3372ecb"
+      ],
+      "members": [
+        {
+          "title": "FDA approves teclistamab for relapsed or refractory multiple myeloma",
+          "url": "https://www.esmo.org/insights-by-esmo/all-news/fda-approves-teclistamab-for-relapsed-or-refractory-multiple-myeloma",
+          "score": 7.4,
+          "reasoning": "归入全球栏目；FDA基于随机MajesTEC-9研究批准既有BCMA双抗扩展至RRMM，属于有明确监管结论的临床进展；现有依据是监管决定而非素材中的原始p值，且事件已超过一周。"
+        }
+      ],
+      "reasoning": "归入全球栏目；FDA基于随机MajesTEC-9研究批准既有BCMA双抗扩展至RRMM，属于有明确监管结论的临床进展；现有依据是监管决定而非素材中的原始p值，且事件已超过一周。",
+      "verify_todo": [
+        "核实MajesTEC-9的样本量、随机方案及主要终点统计结果",
+        "提取PFS、缓解持续时间和安全性效应量",
+        "确认FDA正式批准文件、标签人群和日期"
+      ],
+      "flags": [
+        "met",
+        "stale"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 4
+    }
+  ]
+}
