@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-21",
+  "count": 5,
+  "plan": [
+    {
+      "type": "readout",
+      "cluster_key": "drug:石药贝柯妥塔单抗",
+      "lead_id": "2100d9ffa78f005d",
+      "title": "石药贝柯妥塔单抗联合伊立替康治疗二线或以上标准治疗失败的晚期结直肠癌的随机、开放、阳性药对照、多中心Ⅲ期临床试验取得阳性顶线结果",
+      "score": 7.0,
+      "channel": "china",
+      "member_ids": [
+        "2100d9ffa78f005d"
+      ],
+      "members": [
+        {
+          "title": "石药贝柯妥塔单抗联合伊立替康治疗二线或以上标准治疗失败的晚期结直肠癌的随机、开放、阳性药对照、多中心Ⅲ期临床试验取得阳性顶线结果",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_409258",
+          "score": 7.0,
+          "reasoning": "随机阳性对照III期获得阳性顶线结果，是高价值注册试验读出；当前依据为公司顶线措辞而非完整统计报告，主要终点定义、效应量和p值仍需核实。"
+        }
+      ],
+      "reasoning": "随机阳性对照III期获得阳性顶线结果，是高价值注册试验读出；当前依据为公司顶线措辞而非完整统计报告，主要终点定义、效应量和p值仍需核实。",
+      "verify_todo": [
+        "核实达到的主要终点及其预设统计阈值",
+        "获取样本量、PFS或OS效应量、p值和置信区间",
+        "核实试验注册号、数据截止日及公司原始公告"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    },
+    {
+      "type": "milestone",
+      "cluster_key": "drug:HJY28",
+      "lead_id": "7936ed9cc3ef9c6e",
+      "title": "国内第2款雷珠单抗生物类似药获批！华东医药HJY28入局眼科抗VEGF，覆盖6项眼底适应症",
+      "score": 6.2,
+      "channel": "china",
+      "member_ids": [
+        "7936ed9cc3ef9c6e"
+      ],
+      "members": [
+        {
+          "title": "国内第2款雷珠单抗生物类似药获批！华东医药HJY28入局眼科抗VEGF，覆盖6项眼底适应症",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_408145",
+          "score": 6.2,
+          "reasoning": "国产雷珠单抗生物类似药获得NMPA上市批准，是注册开发的重要监管结果；当前依据为监管批准信息，条目未展示等效性或临床终点统计量。"
+        }
+      ],
+      "reasoning": "国产雷珠单抗生物类似药获得NMPA上市批准，是注册开发的重要监管结果；当前依据为监管批准信息，条目未展示等效性或临床终点统计量。",
+      "verify_todo": [
+        "核实HJY28与原研药的关键临床等效性数据",
+        "确认获批适应症、批准日期和说明书内容",
+        "核实是否附带额外临床条件或上市后要求"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 2
+    },
+    {
+      "type": "milestone",
+      "cluster_key": "drug:cagrisema",
+      "lead_id": "63418b4ad57ffcd7",
+      "title": "Updated: Novo wins approval for CagriSema, gets aggressive on pricing",
+      "score": 7.3,
+      "channel": "global",
+      "member_ids": [
+        "63418b4ad57ffcd7"
+      ],
+      "members": [
+        {
+          "title": "Updated: Novo wins approval for CagriSema, gets aggressive on pricing",
+          "url": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
+          "score": 7.3,
+          "reasoning": "FDA批准构成减重药开发的重要监管结果，且与竞争激烈的GLP-1赛道相关；当前来源主要是媒体对批准事件的报道，临床统计细节仍需回溯至注册资料和审评文件。"
+        }
+      ],
+      "reasoning": "FDA批准构成减重药开发的重要监管结果，且与竞争激烈的GLP-1赛道相关；当前来源主要是媒体对批准事件的报道，临床统计细节仍需回溯至注册资料和审评文件。",
+      "verify_todo": [
+        "核实FDA批准日期、适应症和处方信息",
+        "提取III期减重疗效、安全性和停药结果",
+        "确认批准基于的完整审评资料及任何额外要求"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 3
+    },
+    {
+      "type": "halt",
+      "cluster_key": "drug:sozinibercept",
+      "lead_id": "e07292ad73dfed77",
+      "title": "[Correspondence] Results of the COAST and ShORe trials of sozinibercept (OPT-302)",
+      "score": 6.4,
+      "channel": "global",
+      "member_ids": [
+        "e07292ad73dfed77"
+      ],
+      "members": [
+        {
+          "title": "[Correspondence] Results of the COAST and ShORe trials of sozinibercept (OPT-302)",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02444-X/fulltext?rss=yes",
+          "score": 6.4,
+          "reasoning": "两項III期试验未显示疗效的明确失败信息具有较高行业价值；当前证据为Lancet通信中的文字结论，未提供主要终点、效应量或p值，可信度因此受限。"
+        }
+      ],
+      "reasoning": "两項III期试验未显示疗效的明确失败信息具有较高行业价值；当前证据为Lancet通信中的文字结论，未提供主要终点、效应量或p值，可信度因此受限。",
+      "verify_todo": [
+        "核实COAST和ShORe各自主要终点及失败幅度",
+        "获取HR、p值、置信区间和安全性数据",
+        "确认完整论文或会议报告中的正式统计结论"
+      ],
+      "flags": [
+        "failed"
+      ],
+      "endpoint_verdict": "missed",
+      "_idx": 4
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:amlitelimab",
+      "lead_id": "3739a271f3522916",
+      "title": "[Articles] Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials",
+      "score": 6.2,
+      "channel": "global",
+      "member_ids": [
+        "3739a271f3522916"
+      ],
+      "members": [
+        {
+          "title": "[Articles] Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials",
+          "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01499-6/fulltext?rss=yes",
+          "score": 6.2,
+          "reasoning": "Lancet正式发表两项随机Ⅲ期结果，摘要给出跨疗效终点改善和良好耐受性，属于高成熟度的疗效结论而非单纯数字。条目发布已超过14天，按时效规则直接降2分以上。"
+        }
+      ],
+      "reasoning": "Lancet正式发表两项随机Ⅲ期结果，摘要给出跨疗效终点改善和良好耐受性，属于高成熟度的疗效结论而非单纯数字。条目发布已超过14天，按时效规则直接降2分以上。",
+      "verify_todo": [
+        "核实COAST-1和COAST-2的样本量、主要终点及统计检验",
+        "获取各疗效终点的效应量和置信区间",
+        "核实不同给药间隔的统计学非劣或等效设计"
+      ],
+      "flags": [
+        "met",
+        "stale"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 5
+    }
+  ]
+}
