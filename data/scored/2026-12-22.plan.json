@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-22",
+  "count": 3,
+  "plan": [
+    {
+      "type": "readout",
+      "cluster_key": "drug:dupilumab",
+      "lead_id": "741204d2513bd2ad",
+      "title": "赛诺菲/再生元Dupixent度普利尤单抗日本获批，覆盖2到11岁慢性自发性荨麻疹儿童",
+      "score": 7.8,
+      "channel": "global",
+      "member_ids": [
+        "741204d2513bd2ad"
+      ],
+      "members": [
+        {
+          "title": "赛诺菲/再生元Dupixent度普利尤单抗日本获批，覆盖2到11岁慢性自发性荨麻疹儿童",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_409427",
+          "score": 7.8,
+          "reasoning": "日本监管批准是明确的临床转化结果，且包含随机对照研究及儿童扩展数据；批准结论可作为监管判断，但儿童关键数字主要来自15例单臂研究，证据成熟度有限。"
+        }
+      ],
+      "reasoning": "日本监管批准是明确的临床转化结果，且包含随机对照研究及儿童扩展数据；批准结论可作为监管判断，但儿童关键数字主要来自15例单臂研究，证据成熟度有限。",
+      "verify_todo": [
+        "核实日本批准公告、最终标签和年龄范围",
+        "核实成人及青少年随机对照研究的主要终点与统计结果",
+        "核实CUPIDKids的统计假设、随访完整性和安全性数据"
+      ],
+      "flags": [
+        "met",
+        "single_arm",
+        "small_n"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:azetukalner",
+      "lead_id": "fb6a3d77ce087c1c",
+      "title": "一周起效，又一重磅口服抗抑郁新药Ⅲ期临床成功",
+      "score": 7.8,
+      "channel": "global",
+      "member_ids": [
+        "fb6a3d77ce087c1c"
+      ],
+      "members": [
+        {
+          "title": "一周起效，又一重磅口服抗抑郁新药Ⅲ期临床成功",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_409526",
+          "score": 7.8,
+          "reasoning": "Ⅲ期X-NOVA2明确报告达到主要终点，若机制和样本量得到确认，将成为晚期抑郁治疗的重要开发事件；当前依据是企业新闻稿中的终点结论，尚缺具体统计量。"
+        }
+      ],
+      "reasoning": "Ⅲ期X-NOVA2明确报告达到主要终点，若机制和样本量得到确认，将成为晚期抑郁治疗的重要开发事件；当前依据是企业新闻稿中的终点结论，尚缺具体统计量。",
+      "verify_todo": [
+        "核实试验注册号、样本量、主要终点及其量表",
+        "核实p值、效应量、置信区间和缺失数据处理",
+        "核实安全性、停药率及后续注册计划",
+        "核实“该机制在MDD领域首个Ⅲ期证据”表述是否准确"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 2
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:epcoritamab",
+      "lead_id": "fef3ce73ccc7cd40",
+      "title": "更深缓解，更长控病：艾可瑞妥单抗在R/R FL与R/R DLBCL的III期新证据",
+      "score": 7.2,
+      "channel": "global",
+      "member_ids": [
+        "fef3ce73ccc7cd40"
+      ],
+      "members": [
+        {
+          "title": "更深缓解，更长控病：艾可瑞妥单抗在R/R FL与R/R DLBCL的III期新证据",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_409255",
+          "score": 7.2,
+          "reasoning": "素材基于ASH的III期更新，DLBCL部分给出“显著改善PFS”的文字性统计结论，但未提供p值或置信区间；FL部分主要提供缓解深度和疾病控制数据，因此综合按部分明确、部分疗效数据处理。"
+        }
+      ],
+      "reasoning": "素材基于ASH的III期更新，DLBCL部分给出“显著改善PFS”的文字性统计结论，但未提供p值或置信区间；FL部分主要提供缓解深度和疾病控制数据，因此综合按部分明确、部分疗效数据处理。",
+      "verify_todo": [
+        "核实两项试验的正式标题、主要终点、预设分析集及统计结果",
+        "获取PFS、CR、MRD和TTNT对应的p值、置信区间及成熟随访时间"
+      ],
+      "flags": [
+        "met",
+        "positive_data"
+      ],
+      "endpoint_verdict": "partial",
+      "_idx": 3
+    }
+  ]
+}
