@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-23",
+  "count": 6,
+  "plan": [
+    {
+      "type": "readout",
+      "cluster_key": "drug:安沐奇塔单抗",
+      "lead_id": "ebb36e7fbc7e9ed6",
+      "title": "股价大跌，先声药业董事长任晋生配合调查；三生国健安沐奇塔单抗强直性脊柱炎III期达主要终点",
+      "score": 7.2,
+      "channel": "china",
+      "member_ids": [
+        "ebb36e7fbc7e9ed6"
+      ],
+      "members": [
+        {
+          "title": "股价大跌，先声药业董事长任晋生配合调查；三生国健安沐奇塔单抗强直性脊柱炎III期达主要终点",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_409949",
+          "score": 7.2,
+          "reasoning": "标题明确表述一项强直性脊柱炎III期试验达到主要终点，属于明确的终点成功结论，但目前仅见媒体措辞，缺少原始p值、置信区间和样本量。归入 china：三生国健为中国申办方。"
+        }
+      ],
+      "reasoning": "标题明确表述一项强直性脊柱炎III期试验达到主要终点，属于明确的终点成功结论，但目前仅见媒体措辞，缺少原始p值、置信区间和样本量。归入 china：三生国健为中国申办方。",
+      "verify_todo": [
+        "核实药物英文通用名、靶点及试验注册号",
+        "核实样本量、主要终点、效应量、p值和置信区间",
+        "核实安全性结果及后续监管申报计划"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:贝莫苏拜单抗",
+      "lead_id": "6c698e2c29d381b1",
+      "title": "2026 ESMO Asia｜石远凯教授：贝莫苏拜单抗联合化疗后序贯联合安罗替尼，晚期肺鳞癌一线治疗死亡风险降低25%",
+      "score": 6.8,
+      "channel": "china",
+      "member_ids": [
+        "6c698e2c29d381b1"
+      ],
+      "members": [
+        {
+          "title": "2026 ESMO Asia｜石远凯教授：贝莫苏拜单抗联合化疗后序贯联合安罗替尼，晚期肺鳞癌一线治疗死亡风险降低25%",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_409946",
+          "score": 6.8,
+          "reasoning": "会议披露的死亡风险下降25%属于有临床意义的OS疗效数字，可与现有肺癌一线方案比较；但条目未提供HR、置信区间、p值或主要终点是否达标的明确统计结论。"
+        }
+      ],
+      "reasoning": "会议披露的死亡风险下降25%属于有临床意义的OS疗效数字，可与现有肺癌一线方案比较；但条目未提供HR、置信区间、p值或主要终点是否达标的明确统计结论。",
+      "verify_todo": [
+        "核实对应Ⅲ期试验名称、样本量及OS分析数据",
+        "确认死亡风险下降25%的统计口径及是否达到主要终点",
+        "核实方案中安罗替尼的引入时序和安全性"
+      ],
+      "flags": [
+        "positive_data"
+      ],
+      "endpoint_verdict": "positive_data",
+      "_idx": 2
+    },
+    {
+      "type": "readout",
+      "cluster_key": "target:cd19",
+      "lead_id": "62a50d6d514ca550",
+      "title": "血液病医院CD19 CAR-T治自身免疫性溶血性贫血入选NEJM年度精选：11例均达到完全缓解",
+      "score": 6.2,
+      "channel": "china",
+      "member_ids": [
+        "62a50d6d514ca550"
+      ],
+      "members": [
+        {
+          "title": "血液病医院CD19 CAR-T治自身免疫性溶血性贫血入选NEJM年度精选：11例均达到完全缓解",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_410101",
+          "score": 6.2,
+          "reasoning": "顶级期刊收录及11例完全缓解构成显著疗效信号，适合报道细胞治疗在重度自身免疫病中的探索性突破；但样本极小、混合同情用药与I期队列且无对照，不能等同于确证性主要终点。"
+        }
+      ],
+      "reasoning": "顶级期刊收录及11例完全缓解构成显著疗效信号，适合报道细胞治疗在重度自身免疫病中的探索性突破；但样本极小、混合同情用药与I期队列且无对照，不能等同于确证性主要终点。",
+      "verify_todo": [
+        "核实NEJM原始论文的入组标准、随访时间和完全缓解评估",
+        "确认是否有预设主要终点及统计检验",
+        "核对全部不良事件和长期随访数据"
+      ],
+      "flags": [
+        "positive_data",
+        "single_arm",
+        "small_n"
+      ],
+      "endpoint_verdict": "positive_data",
+      "_idx": 3
+    },
+    {
+      "type": "landscape",
+      "cluster_key": "drug:mocertatug-rezetecan",
+      "lead_id": "10ac4462a1524a29",
+      "title": "翰森制药这款ADC临床，出现了患者死亡",
+      "score": 8.0,
+      "channel": "global",
+      "member_ids": [
+        "10ac4462a1524a29",
+        "345100df23579729"
+      ],
+      "members": [
+        {
+          "title": "翰森制药这款ADC临床，出现了患者死亡",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_410098",
+          "score": 8.0,
+          "reasoning": "因致死性败血症病例而暂停全部临床试验入组，属于明确的安全性驱动暂停；早期高等级不良事件背景进一步放大该事件对项目的影响。"
+        },
+        {
+          "title": "GSK stops new enrollment of key ADC to probe sepsis concern",
+          "url": "https://endpoints.news/gsk-stops-new-enrollment-of-key-adc-to-probe-sepsis-concern/",
+          "score": 8.0,
+          "reasoning": "因致命性败血症病例而暂停所有相关试验入组，是明确的安全性驱动暂停事件；对ADC项目及后续开发均构成重要风险信号。"
+        }
+      ],
+      "reasoning": "因致死性败血症病例而暂停全部临床试验入组，属于明确的安全性驱动暂停；早期高等级不良事件背景进一步放大该事件对项目的影响。",
+      "_idx": 4
+    },
+    {
+      "type": "landscape",
+      "cluster_key": "drug:anito-cel",
+      "lead_id": "1e49749b836afa25",
+      "title": "<![CDATA[Dr Dhakal on the Significance of the FDA Approval of Anito-Cel for R/R Myeloma]]>",
+      "score": 7.8,
+      "channel": "global",
+      "member_ids": [
+        "1e49749b836afa25",
+        "cb4537ae20181851",
+        "2cf40bb33ddab044"
+      ],
+      "members": [
+        {
+          "title": "<![CDATA[Dr Dhakal on the Significance of the FDA Approval of Anito-Cel for R/R Myeloma]]>",
+          "url": "https://www.onclive.com/view/dr-dhakal-on-the-significance-of-the-fda-approval-of-anito-cel-for-r-r-myeloma",
+          "score": 7.8,
+          "reasoning": "监管获批是细胞疗法关键临床开发的结果性节点，具备较高报道价值；依据为标题中的明确批准表述，具体获批标签和关键试验数据仍需核实。"
+        },
+        {
+          "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
+          "url": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/",
+          "score": 7.6,
+          "reasoning": "监管批准构成细胞疗法临床开发的重要结果，且可能改变骨髓瘤细胞治疗的市场格局；素材摘要明确提及批准，但标题的商业竞争叙事需与临床数据分开处理。"
+        },
+        {
+          "title": "<![CDATA[Dr Frigault on Durable PFS and MRD Negativity With Anito-Cel in R/R Myeloma]]>",
+          "url": "https://www.onclive.com/view/dr-frigault-on-durable-pfs-and-mrd-negativity-with-anito-cel-in-r-r-myeloma",
+          "score": 6.3,
+          "reasoning": "涉及骨髓瘤细胞疗法的PFS与MRD结果，适合作为获批后的数据解读素材；但标题仅呈现疗效指标，未提供统计检验或主要终点结论。"
+        }
+      ],
+      "reasoning": "监管获批是细胞疗法关键临床开发的结果性节点，具备较高报道价值；依据为标题中的明确批准表述，具体获批标签和关键试验数据仍需核实。",
+      "_idx": 5
+    },
+    {
+      "type": "landscape",
+      "cluster_key": "drug:ianalumab",
+      "lead_id": "21def89f960e9b28",
+      "title": "诺华自免新药ianalumab联用激素一线治疗ITP临床未达主要终点，二线VAYHIT2已取得积极结果",
+      "score": 7.8,
+      "channel": "global",
+      "member_ids": [
+        "21def89f960e9b28",
+        "27722b7ee565ce31",
+        "8c86a2689bec2cf0"
+      ],
+      "members": [
+        {
+          "title": "诺华自免新药ianalumab联用激素一线治疗ITP临床未达主要终点，二线VAYHIT2已取得积极结果",
+          "url": "https://www.pharnexcloud.com/zixun/sx_409644",
+          "score": 7.8,
+          "reasoning": "VAYHIT1被明确报道为Ⅲ期主要终点未达到且差异无统计学显著性，这是明确失败而非仅有疗效数字；另一项Ⅲ期阳性结果则提供了项目层面的完整对照。"
+        },
+        {
+          "title": "诺华全球首创新药，III期未达主要终点",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_409747",
+          "score": 7.8,
+          "reasoning": "标题与正文均明确指出注册性Ⅲ期研究未达到主要终点，属于有明确统计结论的失败事件；项目后续是否保留仍取决于其他试验和监管沟通。"
+        },
+        {
+          "title": "诺华：BAFF-R抗体一线治疗ITP三期临床失败",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_409749",
+          "score": 6.6,
+          "reasoning": "标题明确报告诺华BAFF-R抗体一线治疗ITP的III期试验失败，属于明确的主要终点未达到事件，而非仅有疗效数字。归入 global：开发方为诺华，未显示中国主导开发。"
+        }
+      ],
+      "reasoning": "VAYHIT1被明确报道为Ⅲ期主要终点未达到且差异无统计学显著性，这是明确失败而非仅有疗效数字；另一项Ⅲ期阳性结果则提供了项目层面的完整对照。",
+      "_idx": 6
+    }
+  ]
+}
