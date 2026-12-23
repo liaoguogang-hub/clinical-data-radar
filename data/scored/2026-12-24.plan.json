@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-24",
+  "count": 5,
+  "plan": [
+    {
+      "type": "halt",
+      "cluster_key": "drug:hs-20093",
+      "lead_id": "345100df23579729",
+      "title": "GSK stops new enrollment of key ADC to probe sepsis concern",
+      "score": 8.0,
+      "channel": "china",
+      "member_ids": [
+        "345100df23579729"
+      ],
+      "members": [
+        {
+          "title": "GSK stops new enrollment of key ADC to probe sepsis concern",
+          "url": "https://endpoints.news/gsk-stops-new-enrollment-of-key-adc-to-probe-sepsis-concern/",
+          "score": 8.0,
+          "reasoning": "全球多项研究暂停入组以调查致命脓毒症病例，属于高等级安全性停研事件；ADC源自中国原研项目，因此列为中国栏目。现有信息为媒体转述，尚缺病例数、因果评估和监管措施。"
+        }
+      ],
+      "reasoning": "全球多项研究暂停入组以调查致命脓毒症病例，属于高等级安全性停研事件；ADC源自中国原研项目，因此列为中国栏目。现有信息为媒体转述，尚缺病例数、因果评估和监管措施。",
+      "verify_todo": [
+        "核实涉及的ADC是否确为HS-20093及其靶点",
+        "核实暂停涉及的全部试验名称和暂停范围",
+        "核实脓毒症病例数量、死亡归因及独立数据监查委员会意见",
+        "确认是暂停入组、部分暂停还是全面终止"
+      ],
+      "flags": [
+        "halted"
+      ],
+      "endpoint_verdict": "halted",
+      "_idx": 1
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:almonertinib",
+      "lead_id": "d1d83d6af21636",
+      "title": "",
+      "score": 6.8,
+      "channel": "china",
+      "member_ids": [
+        "d1d83d6af21636"
+      ],
+      "members": [
+        {
+          "title": null,
+          "url": null,
+          "score": 6.8,
+          "reasoning": "阿美替尼重新获得欧盟上市许可属于明确的监管结果，同时HS-20093启动III期研究构成关键开发节点。条目涉及中国原研药全球化，但监管结论及III期注册信息仍需原始来源复核。"
+        }
+      ],
+      "reasoning": "阿美替尼重新获得欧盟上市许可属于明确的监管结果，同时HS-20093启动III期研究构成关键开发节点。条目涉及中国原研药全球化，但监管结论及III期注册信息仍需原始来源复核。",
+      "verify_todo": [
+        "核实欧盟批准日期、适应症和监管文件",
+        "核实HS-20093 III期试验注册号、申办方及主要终点",
+        "核实阿美替尼此前撤销与重新批准所依据的数据"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 2
+    },
+    {
+      "type": "landscape",
+      "cluster_key": "drug:ianalumab",
+      "lead_id": "21def89f960e9b28",
+      "title": "诺华自免新药ianalumab联用激素一线治疗ITP临床未达主要终点，二线VAYHIT2已取得积极结果",
+      "score": 8.7,
+      "channel": "global",
+      "member_ids": [
+        "21def89f960e9b28",
+        "a24f929e1151dd6a"
+      ],
+      "members": [
+        {
+          "title": "诺华自免新药ianalumab联用激素一线治疗ITP临床未达主要终点，二线VAYHIT2已取得积极结果",
+          "url": "https://www.pharnexcloud.com/zixun/sx_409644",
+          "score": 8.7,
+          "reasoning": "材料明确给出III期VAYHIT1未达到主要终点且差异未达统计学显著性，属于有统计结论的注册试验失败；同项目二线VAYHIT2的积极结果又提供了横向比较价值。"
+        },
+        {
+          "title": "这款罕见病新药三期临床未达主要终点",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_410400",
+          "score": 7.6,
+          "reasoning": "III期VAYHIT1被明确判定未达到主要终点，属于高价值的注册试验失败结论，而非仅有疗效数字。ITP仍存在未满足需求，但需核实具体终点、样本量和统计结果。"
+        }
+      ],
+      "reasoning": "材料明确给出III期VAYHIT1未达到主要终点且差异未达统计学显著性，属于有统计结论的注册试验失败；同项目二线VAYHIT2的积极结果又提供了横向比较价值。",
+      "_idx": 3
+    },
+    {
+      "type": "halt",
+      "cluster_key": "drug:volrustomig",
+      "lead_id": "c51124813b76abe4",
+      "title": "阿斯利康终止PD-1/CTLA-4双抗Volrustomig全球开发，5项III期临床覆盖5大癌种全部终止",
+      "score": 8.0,
+      "channel": "global",
+      "member_ids": [
+        "c51124813b76abe4"
+      ],
+      "members": [
+        {
+          "title": "阿斯利康终止PD-1/CTLA-4双抗Volrustomig全球开发，5项III期临床覆盖5大癌种全部终止",
+          "url": "https://www.pharnexcloud.com/zixun/sx_410153",
+          "score": 8.0,
+          "reasoning": "这是覆盖多个III期项目的全球开发终止，其中一项明确无效、另一项因预计无法达到主要终点而停止，属于高影响的双抗失败事件。结论来自公司披露和注册状态描述，但尚缺完整统计结果。"
+        }
+      ],
+      "reasoning": "这是覆盖多个III期项目的全球开发终止，其中一项明确无效、另一项因预计无法达到主要终点而停止，属于高影响的双抗失败事件。结论来自公司披露和注册状态描述，但尚缺完整统计结果。",
+      "verify_todo": [
+        "核实五项III期试验各自的注册状态和终止日期",
+        "核实eVOLVE-HNSCC和eVOLVE-Lung02的主要终点及统计结果",
+        "确认其余项目是因无效结论、 futility还是商业原因终止"
+      ],
+      "flags": [
+        "halted",
+        "failed"
+      ],
+      "endpoint_verdict": "missed",
+      "_idx": 4
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:exa-cel",
+      "lead_id": "1b330ce4317f64eb",
+      "title": "Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial",
+      "score": 7.8,
+      "channel": "global",
+      "member_ids": [
+        "1b330ce4317f64eb"
+      ],
+      "members": [
+        {
+          "title": "Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial",
+          "url": "https://www.nature.com/articles/s41591-026-04801-z",
+          "score": 7.8,
+          "reasoning": "Nature Medicine正式发表III期最终分析并报告长期输血独立性和安全性，是高可信度读出；现有摘要给出56例及最长7.4年随访，但未展示主要终点的完整统计检验。"
+        }
+      ],
+      "reasoning": "Nature Medicine正式发表III期最终分析并报告长期输血独立性和安全性，是高可信度读出；现有摘要给出56例及最长7.4年随访，但未展示主要终点的完整统计检验。",
+      "verify_todo": [
+        "核实主要终点的预设定义、p值和置信区间",
+        "核实输血独立率及持续时间的完整结果",
+        "核实长期随访中的恶性肿瘤、克隆造血等安全事件",
+        "核实该研究是否已完成监管审评"
+      ],
+      "flags": [
+        "positive_data",
+        "small_n",
+        "stale"
+      ],
+      "endpoint_verdict": "positive_data",
+      "_idx": 5
+    }
+  ]
+}
