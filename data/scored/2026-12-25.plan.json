@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-25",
+  "count": 4,
+  "plan": [
+    {
+      "type": "milestone",
+      "cluster_key": "drug:almonertinib",
+      "lead_id": "d1d83d6dc257d205",
+      "title": "翰森制药阿美替尼撤销后重获欧盟批准，EGFR-TKI出海再进一步，HS-20093一线NSCLC临床III期启动",
+      "score": 7.7,
+      "channel": "china",
+      "member_ids": [
+        "d1d83d6dc257d205"
+      ],
+      "members": [
+        {
+          "title": "翰森制药阿美替尼撤销后重获欧盟批准，EGFR-TKI出海再进一步，HS-20093一线NSCLC临床III期启动",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_410154",
+          "score": 7.7,
+          "reasoning": "中国原研EGFR-TKI重新获得欧盟批准是明确的监管临床进展，同一素材还报告另一候选药物启动Ⅲ期研究；现有摘要主要依据企业公告，注册性疗效与审评依据仍需原始文件核实。"
+        }
+      ],
+      "reasoning": "中国原研EGFR-TKI重新获得欧盟批准是明确的监管临床进展，同一素材还报告另一候选药物启动Ⅲ期研究；现有摘要主要依据企业公告，注册性疗效与审评依据仍需原始文件核实。",
+      "verify_todo": [
+        "核实欧盟委员会批准文件、适应症和监管依据",
+        "核实重新批准与此前撤销的官方原因",
+        "核实HS-20093Ⅲ期试验注册号、主要终点及目标入组量",
+        "核实AENEAS及AENEAS2的正式论文和统计结果"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    },
+    {
+      "type": "landscape",
+      "cluster_key": "drug:anito-cel",
+      "lead_id": "c9ff4168e32dc9d3",
+      "title": "新一代BCMA CAR-T疗法anito-cel获批用于RRMM成人患者",
+      "score": 7.8,
+      "channel": "global",
+      "member_ids": [
+        "c9ff4168e32dc9d3",
+        "d06cade4f7181883",
+        "cb4537ae20181851"
+      ],
+      "members": [
+        {
+          "title": "新一代BCMA CAR-T疗法anito-cel获批用于RRMM成人患者",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_411122",
+          "score": 7.8,
+          "reasoning": "监管批准构成可确认的临床进展，素材同时给出关键Ⅱ期研究的ORR、CR/sCR和DOR；但现有证据为单臂、替代终点且主要依据监管和企业披露，统计可信度需以FDA审评材料及论文核实。"
+        },
+        {
+          "title": "吉利德Zendmya获FDA加速批准！新一代BCMA CAR-T落地R/R MM治疗",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_410156",
+          "score": 7.2,
+          "reasoning": "FDA加速批准是关键监管结果，素材还给出ORR、CR/sCR、PFS、OS和MRD等随访数字；不过支持证据来自单臂Ⅱ期，核心监管终点仍属替代终点，且当前来源主要为企业披露和二手数据。"
+        },
+        {
+          "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
+          "url": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/",
+          "score": 6.7,
+          "reasoning": "FDA批准构成明确监管节点，媒体报道也将其置于既往BCMA CAR-T的竞争背景下；但可核查的疗效数字和统计检验在摘要中缺失，单臂替代终点证据的成熟度需下调。"
+        }
+      ],
+      "reasoning": "监管批准构成可确认的临床进展，素材同时给出关键Ⅱ期研究的ORR、CR/sCR和DOR；但现有证据为单臂、替代终点且主要依据监管和企业披露，统计可信度需以FDA审评材料及论文核实。",
+      "_idx": 2
+    },
+    {
+      "type": "halt",
+      "cluster_key": null,
+      "lead_id": "345100df23579729",
+      "title": "GSK stops new enrollment of key ADC to probe sepsis concern",
+      "score": 8.0,
+      "channel": "global",
+      "member_ids": [
+        "345100df23579729"
+      ],
+      "members": [
+        {
+          "title": "GSK stops new enrollment of key ADC to probe sepsis concern",
+          "url": "https://endpoints.news/gsk-stops-new-enrollment-of-key-adc-to-probe-sepsis-concern/",
+          "score": 8.0,
+          "reasoning": "因致命性脓毒症信号而暂停所有相关研究的入组，是高优先级安全性临床事件，失败和暂停不应降权；目前依据媒体对公司声明的转述，需用试验暂停记录和安全数据进一步核实。"
+        }
+      ],
+      "reasoning": "因致命性脓毒症信号而暂停所有相关研究的入组，是高优先级安全性临床事件，失败和暂停不应降权；目前依据媒体对公司声明的转述，需用试验暂停记录和安全数据进一步核实。",
+      "verify_todo": [
+        "核实ADC的通用名、商品名、靶点和申办方",
+        "核实各试验的注册状态、暂停日期和涉及病例数",
+        "核实死亡事件、因果评估及是否发生剂量暂停或试验终止",
+        "核实是否存在临床或监管机构正式安全调查"
+      ],
+      "flags": [
+        "halted"
+      ],
+      "endpoint_verdict": "halted",
+      "_idx": 3
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:polatuzumab",
+      "lead_id": "ca163e42244053a4",
+      "title": "<![CDATA[Pola-R-CHP Shows Safety Edge Over Tafa-Len-R-CHOP in DLBCL]]>",
+      "score": 6.5,
+      "channel": "global",
+      "member_ids": [
+        "ca163e42244053a4"
+      ],
+      "members": [
+        {
+          "title": "<![CDATA[Pola-R-CHP Shows Safety Edge Over Tafa-Len-R-CHOP in DLBCL]]>",
+          "url": "https://www.targetedonc.com/view/ash-2026-john-burke-pola-r-chp-tafa-len-r-chop-dlbcl-maic",
+          "score": 6.5,
+          "reasoning": "标题显示随机比较研究出现安全性优势，属于可关注的临床比较结果；但没有提供具体不良事件率、HR、置信区间或预设统计结论，因此只能按部分达到或安全优势信号处理。"
+        }
+      ],
+      "reasoning": "标题显示随机比较研究出现安全性优势，属于可关注的临床比较结果；但没有提供具体不良事件率、HR、置信区间或预设统计结论，因此只能按部分达到或安全优势信号处理。",
+      "verify_todo": [
+        "核实试验名称、阶段、样本量及研究方案",
+        "核实安全性终点的定义、效应量、置信区间和P值",
+        "核实疗效终点是否同时达到及统计检验方式",
+        "核实是否属于ASH全会口头报告"
+      ],
+      "flags": [
+        "partial"
+      ],
+      "endpoint_verdict": "partial",
+      "_idx": 4
+    }
+  ]
+}
