@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-26",
+  "count": 4,
+  "plan": [
+    {
+      "type": "landscape",
+      "cluster_key": "drug:仑博替尼",
+      "lead_id": "de14e070c7edc06e",
+      "title": "国产首个！又一“温江造”创新药获批上市",
+      "score": 6.5,
+      "channel": "china",
+      "member_ids": [
+        "de14e070c7edc06e",
+        "f2a724dc1469ca46"
+      ],
+      "members": [
+        {
+          "title": "国产首个！又一“温江造”创新药获批上市",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/spdt_411730",
+          "score": 6.5,
+          "reasoning": "国产RET抑制剂获得NMPA上市批准，是具有监管和临床可及性影响的实质里程碑；素材依据监管批准措辞而非完整统计结果，报道重点应放在获批及国产首创性。"
+        },
+        {
+          "title": "科伦博泰首款小分子创新药仑博替尼获批上市，攻坚RET融合阳性NSCLC与脑转移难题",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_411289",
+          "score": 6.4,
+          "reasoning": "NMPA批准构成重要临床与监管进展，素材同时提供Ⅱ期研究的ORR、PFS和OS等疗效数字；但未见统计检验或正式批准文件细节，不能仅凭裸数值确认关键终点结论。"
+        }
+      ],
+      "reasoning": "国产RET抑制剂获得NMPA上市批准，是具有监管和临床可及性影响的实质里程碑；素材依据监管批准措辞而非完整统计结果，报道重点应放在获批及国产首创性。",
+      "_idx": 1
+    },
+    {
+      "type": "milestone",
+      "cluster_key": "drug:cagrisema",
+      "lead_id": "bf25515901743d95",
+      "title": "诺和诺德新药CagriSema获FDA批准！全球首款GLP-1胰淀素双重减重疗法上市，减重超20%",
+      "score": 7.8,
+      "channel": "global",
+      "member_ids": [
+        "bf25515901743d95"
+      ],
+      "members": [
+        {
+          "title": "诺和诺德新药CagriSema获FDA批准！全球首款GLP-1胰淀素双重减重疗法上市，减重超20%",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_409425",
+          "score": 7.8,
+          "reasoning": "CagriSema获FDA批准是随机III期项目形成的重要注册结果，双靶点组合还具有明显首创性；68周减重百分比属于疗效数字，监管批准才是获益—风险的最终结论，但仍需核对各终点和完整统计结果。"
+        }
+      ],
+      "reasoning": "CagriSema获FDA批准是随机III期项目形成的重要注册结果，双靶点组合还具有明显首创性；68周减重百分比属于疗效数字，监管批准才是获益—风险的最终结论，但仍需核对各终点和完整统计结果。",
+      "verify_todo": [
+        "核实FDA批准日期、最终标签和批准所依据的全部研究",
+        "核实REDEFINE 1及9的主要终点、估计方法和缺失数据处理"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 2
+    },
+    {
+      "type": "milestone",
+      "cluster_key": "drug:dupilumab",
+      "lead_id": "741204d2513bd2ad",
+      "title": "赛诺菲/再生元Dupixent度普利尤单抗日本获批，覆盖2到11岁慢性自发性荨麻疹儿童",
+      "score": 7.0,
+      "channel": "global",
+      "member_ids": [
+        "741204d2513bd2ad"
+      ],
+      "members": [
+        {
+          "title": "赛诺菲/再生元Dupixent度普利尤单抗日本获批，覆盖2到11岁慢性自发性荨麻疹儿童",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_409427",
+          "score": 7.0,
+          "reasoning": "日本监管批准扩展了度普利尤单抗在儿童慢性自发性荨麻疹中的使用范围，具有明确临床和商业意义；儿童补充证据仅来自15例单臂研究，瘙痒下降54%属于疗效数字和替代指标，不能等同于独立的显著性结论。"
+        }
+      ],
+      "reasoning": "日本监管批准扩展了度普利尤单抗在儿童慢性自发性荨麻疹中的使用范围，具有明确临床和商业意义；儿童补充证据仅来自15例单臂研究，瘙痒下降54%属于疗效数字和替代指标，不能等同于独立的显著性结论。",
+      "verify_todo": [
+        "核实日本最终批准标签及适用年龄",
+        "核实CUPIDKids研究方案、终点、统计方法和缺失数据处理"
+      ],
+      "flags": [
+        "met",
+        "single_arm",
+        "small_n"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 3
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:mRNA-3297",
+      "lead_id": "bb77689a7bfb829c",
+      "title": "Moderna：mRNA胞内蛋白表达替代疗法关键性注册临床成功",
+      "score": 7.0,
+      "channel": "global",
+      "member_ids": [
+        "bb77689a7bfb829c"
+      ],
+      "members": [
+        {
+          "title": "Moderna：mRNA胞内蛋白表达替代疗法关键性注册临床成功",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_411749",
+          "score": 7.0,
+          "reasoning": "关键性注册临床顶线成功对于mRNA表达细胞内功能酶的罕见病路线具有较高价值；依据是公司顶线措辞，尚需原始统计结果确认主要终点及效应大小。"
+        }
+      ],
+      "reasoning": "关键性注册临床顶线成功对于mRNA表达细胞内功能酶的罕见病路线具有较高价值；依据是公司顶线措辞，尚需原始统计结果确认主要终点及效应大小。",
+      "verify_todo": [
+        "核实研究名称、适应症、样本量及主要终点",
+        "核实顶线结果对应的统计阈值、置信区间和安全性",
+        "核实该条中的mRNA-3297是否与mRNA-3927或其他候选物混淆",
+        "核实完整数据会议和监管申报时间表"
+      ],
+      "flags": [],
+      "endpoint_verdict": "met",
+      "_idx": 4
+    }
+  ]
+}

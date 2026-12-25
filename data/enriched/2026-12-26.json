@@ -1,0 +1,1797 @@
+{
+  "bb77689a7bfb829c": {
+    "id": "bb77689a7bfb829c",
+    "title": "Moderna：mRNA胞内蛋白表达替代疗法关键性注册临床成功",
+    "score": 7.0,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "met",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "达到表述:临床成功"
+        ]
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "met",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "达到表述:临床成功"
+      ],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：达到表述:临床成功",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "0f8f5b2f27b4e60d": {
+    "id": "0f8f5b2f27b4e60d",
+    "title": "Mineralys blood pressure drug wins approval but chasing AstraZeneca isn’t easy",
+    "score": 7.0,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "met",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "达到表述:wins"
+        ]
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "met",
+      "basis": "textual",
+      "confidence": 0.75,
+      "evidence": [
+        "达到表述:wins"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.75\n证据：达到表述:wins",
+    "registry": {
+      "best": {
+        "nct": "NCT05001945",
+        "title": "Trial on the Safety and Efficacy of MLS-101 in Patients With Uncontrolled Hypertension",
+        "official_title": "A Randomized, Double-blind, Placebo-controlled, Dose-ranging, Multicenter Phase 2 Study to Evaluate the Safety, Efficacy, and Tolerability of MLS-101 in Subjects With Uncontrolled Hypertension",
+        "acronym": "Target-HTN",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE2",
+        "sponsor": "Mineralys Therapeutics Inc.",
+        "conditions": [
+          "Hypertension, Renal"
+        ],
+        "interventions": [
+          "MLS-101 (Part I)",
+          "Placebo (Part I)",
+          "Placebo (Part II)",
+          "MLS-101 (Part II)"
+        ],
+        "primary_outcomes": [
+          "Change From Baseline in Office-measured Systolic Blood Pressure (SBP) at Study Week 8 Compared to Placebo"
+        ],
+        "enrollment": 200,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2021-07-01",
+        "primary_completion": "2022-09-07",
+        "completion": "2022-10-07",
+        "last_update": "2024-01-05",
+        "results_first_post": "2024-01-05",
+        "has_results": true,
+        "countries": [
+          "United States"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT05001945",
+          "title": "Trial on the Safety and Efficacy of MLS-101 in Patients With Uncontrolled Hypertension",
+          "official_title": "A Randomized, Double-blind, Placebo-controlled, Dose-ranging, Multicenter Phase 2 Study to Evaluate the Safety, Efficacy, and Tolerability of MLS-101 in Subjects With Uncontrolled Hypertension",
+          "acronym": "Target-HTN",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Mineralys Therapeutics Inc.",
+          "conditions": [
+            "Hypertension, Renal"
+          ],
+          "interventions": [
+            "MLS-101 (Part I)",
+            "Placebo (Part I)",
+            "Placebo (Part II)",
+            "MLS-101 (Part II)"
+          ],
+          "primary_outcomes": [
+            "Change From Baseline in Office-measured Systolic Blood Pressure (SBP) at Study Week 8 Compared to Placebo"
+          ],
+          "enrollment": 200,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2021-07-01",
+          "primary_completion": "2022-09-07",
+          "completion": "2022-10-07",
+          "last_update": "2024-01-05",
+          "results_first_post": "2024-01-05",
+          "has_results": true,
+          "countries": [
+            "United States"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06150924",
+          "title": "Efficacy and Safety of Lorundrostat in Addition to Sodium-Glucose Cotransporter-2 Inhibitors (SGLT2i) in Subjects With Hypertension and Chronic Kidney Disease (CKD) With Albuminuria",
+          "official_title": "A Randomized, Crossover, Double Blind, Placebo Controlled, Phase 2 Study to Evaluate the Efficacy and Safety of Lorundrostat in Addition to Sodium-Glucose Cotransporter-2 Inhibitors, in Adults With Hypertension and Chronic Kidney Disease With Albuminuria",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Mineralys Therapeutics Inc.",
+          "conditions": [
+            "Chronic Kidney Disease"
+          ],
+          "interventions": [
+            "Lorundrostat 25mg+SGLT2i QD, Washout, Placebo+SGLT2i QD",
+            "Placebo QD + SGLT2i QD, Washout, Lorundrostat 25mg+SGLT2i QD"
+          ],
+          "primary_outcomes": [
+            "Placebo-adjusted Change From Baseline in Automated Office Blood Pressure (AOBP) Systolic Blood Pressure (SBP) at Week 4"
+          ],
+          "enrollment": 60,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2023-12-14",
+          "primary_completion": "2025-02-27",
+          "completion": "2025-04-23",
+          "last_update": "2026-06-03",
+          "results_first_post": "2026-06-03",
+          "has_results": true,
+          "countries": [
+            "United States"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06153693",
+          "title": "Efficacy and Safety of Lorundrostat in Subjects With Uncontrolled and Resistant Hypertension",
+          "official_title": "A Randomized, Double-Blind, Placebo Controlled, Parallel Arm, Multicenter Phase 3 Study to Evaluate the Efficacy and Safety of Lorundrostat in Subjects With Uncontrolled and Resistant Hypertension",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Mineralys Therapeutics Inc.",
+          "conditions": [
+            "Hypertension"
+          ],
+          "interventions": [
+            "Placebo",
+            "lorundrostat Dose 1",
+            "lorundrostat Dose 2"
+          ],
+          "primary_outcomes": [
+            "Change from baseline in automated office BP (AOBP) SBP at Week 6 in subjects randomized to lorundrostat 50 mg QD compared to subjects randomized to placebo"
+          ],
+          "enrollment": 1083,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2023-11-22",
+          "primary_completion": "2024-12-10",
+          "completion": "2025-01-24",
+          "last_update": "2026-05-01",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Australia",
+            "Bulgaria",
+            "Canada",
+            "France",
+            "Germany",
+            "Italy",
+            "Netherlands",
+            "Poland",
+            "Puerto Rico",
+            "Romania",
+            "Spain"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [
+          "Mineralys"
+        ],
+        "sponsor_en": [
+          "Mineralys"
+        ]
+      },
+      "note": ""
+    }
+  },
+  "244095bd5ab04982": {
+    "id": "244095bd5ab04982",
+    "title": "首个 mRNA 细胞内蛋白替代疗法注册研究顶线阳性",
+    "score": 6.8,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "741204d2513bd2ad": {
+    "id": "741204d2513bd2ad",
+    "title": "赛诺菲/再生元Dupixent度普利尤单抗日本获批，覆盖2到11岁慢性自发性荨麻疹儿童",
+    "score": 7.0,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "halted",
+        "basis": "textual",
+        "confidence": 0.7,
+        "evidence": [
+          "终止表述:终止"
+        ]
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "halted",
+      "basis": "textual",
+      "confidence": 0.7,
+      "evidence": [
+        "终止表述:终止"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：试验已终止/暂停\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.70\n证据：终止表述:终止",
+    "registry": {
+      "best": {
+        "nct": "NCT03560466",
+        "title": "Assessment of the Safety and Efficacy of Dupilumab in Children With Asthma (Liberty Asthma Excursion)",
+        "official_title": "One Year Study to Evaluate the Long-term Safety and Tolerability of Dupilumab in Pediatric Patients With Asthma Who Participated in a Previous Dupilumab Asthma Clinical Study",
+        "acronym": "",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Sanofi",
+        "conditions": [
+          "Asthma"
+        ],
+        "interventions": [
+          "Dupilumab (SAR231893/REGN668)",
+          "Asthma controller therapies (incl. prednisone/prednisolone)",
+          "Asthma reliever therapies"
+        ],
+        "primary_outcomes": [
+          "Main Study: Number of Participants With Any Treatment-Emergent Adverse Events (TEAEs)",
+          "Japan Sub-study: Change From Baseline to Week 12 in Pre-Bronchodilator Percent Predicted Forced Expiratory Volume in 1 Second (FEV1)"
+        ],
+        "enrollment": 378,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2018-06-21",
+        "primary_completion": "2025-04-01",
+        "completion": "2025-04-01",
+        "last_update": "2025-11-21",
+        "results_first_post": "2025-11-21",
+        "has_results": true,
+        "countries": [
+          "United States",
+          "Argentina",
+          "Australia",
+          "Brazil",
+          "Canada",
+          "Chile",
+          "Colombia",
+          "Hungary",
+          "Italy",
+          "Japan",
+          "Lithuania",
+          "Mexico"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT03560466",
+          "title": "Assessment of the Safety and Efficacy of Dupilumab in Children With Asthma (Liberty Asthma Excursion)",
+          "official_title": "One Year Study to Evaluate the Long-term Safety and Tolerability of Dupilumab in Pediatric Patients With Asthma Who Participated in a Previous Dupilumab Asthma Clinical Study",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Sanofi",
+          "conditions": [
+            "Asthma"
+          ],
+          "interventions": [
+            "Dupilumab (SAR231893/REGN668)",
+            "Asthma controller therapies (incl. prednisone/prednisolone)",
+            "Asthma reliever therapies"
+          ],
+          "primary_outcomes": [
+            "Main Study: Number of Participants With Any Treatment-Emergent Adverse Events (TEAEs)",
+            "Japan Sub-study: Change From Baseline to Week 12 in Pre-Bronchodilator Percent Predicted Forced Expiratory Volume in 1 Second (FEV1)"
+          ],
+          "enrollment": 378,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2018-06-21",
+          "primary_completion": "2025-04-01",
+          "completion": "2025-04-01",
+          "last_update": "2025-11-21",
+          "results_first_post": "2025-11-21",
+          "has_results": true,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Australia",
+            "Brazil",
+            "Canada",
+            "Chile",
+            "Colombia",
+            "Hungary",
+            "Italy",
+            "Japan",
+            "Lithuania",
+            "Mexico"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT01312961",
+          "title": "Efficacy, Safety, and Tolerability of Dupilumab in Patients With Persistent Moderate to Severe Eosinophilic Asthma",
+          "official_title": "Randomized, Double-blind, Placebo-controlled, Parallel Group Study to Assess the Efficacy, Safety, and Tolerability of SAR231893/REGN668 Administered Subcutaneously Once Weekly for 12 Weeks in Patients With Persistent Moderate to Severe Eosinophilic Asthma Who Are Partially Controlled/Uncontrolled by Inhaled Corticosteroid Plus Long-acting beta2 Agonist Therapy",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Sanofi",
+          "conditions": [
+            "Asthma"
+          ],
+          "interventions": [
+            "Dupilumab",
+            "Placebo (for Dupilumab)",
+            "Fluticasone/Salmeterol combination therapy",
+            "Fluticasone monotherapy",
+            "Albuterol",
+            "Levalbuterol"
+          ],
+          "primary_outcomes": [
+            "Percentage of Participants With Asthma Exacerbation"
+          ],
+          "enrollment": 104,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2011-03",
+          "primary_completion": "2012-10",
+          "completion": "2012-10",
+          "last_update": "2017-06-08",
+          "results_first_post": "2017-06-08",
+          "has_results": true,
+          "countries": [
+            "United States"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT04718870",
+          "title": "Dupilumab-PEdiatric Skin Barrier Function and LIpidomics STudy in Patients With Atopic Dermatitis",
+          "official_title": "Open-label Exploratory Study to Evaluate the Effect of Dupilumab on Skin Barrier Function in Pediatric Patients With Moderate to Severe Atopic Dermatitis",
+          "acronym": "PELISTAD",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE4",
+          "sponsor": "Sanofi",
+          "conditions": [
+            "Dermatitis Atopic"
+          ],
+          "interventions": [
+            "Dupilumab SAR231893"
+          ],
+          "primary_outcomes": [
+            "Percent Change From Baseline in Transepidermal Water Loss (TEWL) After 5 Skin Tape Stripping (STS) on Lesional Skin (LS) in AD Participants at Week 16"
+          ],
+          "enrollment": 41,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2021-02-19",
+          "primary_completion": "2022-09-07",
+          "completion": "2022-11-30",
+          "last_update": "2025-09-15",
+          "results_first_post": "2023-10-17",
+          "has_results": true,
+          "countries": [
+            "United States",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "dupilumab"
+        ],
+        "sponsor": [
+          "患者的生物",
+          "摩熵医药",
+          "华润医药集团",
+          "海美迪西生物"
+        ],
+        "sponsor_en": [
+          "患者的生物",
+          "摩熵医药",
+          "华润医药集团",
+          "海美迪西生物"
+        ]
+      },
+      "note": ""
+    }
+  },
+  "de14e070c7edc06e": {
+    "id": "de14e070c7edc06e",
+    "title": "国产首个！又一“温江造”创新药获批上市",
+    "score": 6.5,
+    "channel": "china",
+    "verdict": {
+      "textual": {
+        "verdict": "positive_data",
+        "basis": "textual",
+        "confidence": 0.5,
+        "evidence": [
+          "疗效数据表述:获益"
+        ],
+        "caveat": "标题只给出疗效数据，未明确表述是否达到主要终点；两者不可混为一谈"
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "positive_data",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "疗效数据表述:获益"
+      ],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：疗效数据积极（未明确是否达到终点）\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：疗效数据表述:获益",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [
+          "科伦博泰生物",
+          "医药股份"
+        ],
+        "sponsor_en": [
+          "科伦博泰生物",
+          "医药股份"
+        ]
+      },
+      "note": "注册库无法定位：抽到的检索词只有未映射的中文主体（科伦博泰生物、医药股份）。CT.gov 不收录中文公司名，需要补映射表或改用中国注册库。"
+    }
+  },
+  "bf25515901743d95": {
+    "id": "bf25515901743d95",
+    "title": "诺和诺德新药CagriSema获FDA批准！全球首款GLP-1胰淀素双重减重疗法上市，减重超20%",
+    "score": 7.8,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "missed",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "未达到表述:未达终点"
+        ]
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "missed",
+      "basis": "textual",
+      "confidence": 0.75,
+      "evidence": [
+        "未达到表述:未达终点"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.75\n证据：未达到表述:未达终点",
+    "registry": {
+      "best": {
+        "nct": "NCT05890976",
+        "title": "Research Study Looking at How Well Semaglutide Tablets Taken Once Daily Work in Chinese Adults Who Are Above a Healthy Weight Range (OASIS 3)",
+        "official_title": "Efficacy and Safety of Oral Semaglutide 50 mg Once Daily in Chinese Adults With Overweight or Obesity (OASIS 3)",
+        "acronym": "OASIS 3",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Novo Nordisk A/S",
+        "conditions": [
+          "Overweight",
+          "Obesity"
+        ],
+        "interventions": [
+          "Semaglutide",
+          "Semaglutide Placebo"
+        ],
+        "primary_outcomes": [
+          "Relative Change in Body Weight",
+          "Number of Participants Who Achieve (Yes/No): Body Weight Reduction Greater Than or Equal to 5 Percent"
+        ],
+        "enrollment": 200,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2023-05-30",
+        "primary_completion": "2025-01-16",
+        "completion": "2025-01-16",
+        "last_update": "2026-01-22",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "China"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT05890976",
+          "title": "Research Study Looking at How Well Semaglutide Tablets Taken Once Daily Work in Chinese Adults Who Are Above a Healthy Weight Range (OASIS 3)",
+          "official_title": "Efficacy and Safety of Oral Semaglutide 50 mg Once Daily in Chinese Adults With Overweight or Obesity (OASIS 3)",
+          "acronym": "OASIS 3",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Novo Nordisk A/S",
+          "conditions": [
+            "Overweight",
+            "Obesity"
+          ],
+          "interventions": [
+            "Semaglutide",
+            "Semaglutide Placebo"
+          ],
+          "primary_outcomes": [
+            "Relative Change in Body Weight",
+            "Number of Participants Who Achieve (Yes/No): Body Weight Reduction Greater Than or Equal to 5 Percent"
+          ],
+          "enrollment": 200,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2023-05-30",
+          "primary_completion": "2025-01-16",
+          "completion": "2025-01-16",
+          "last_update": "2026-01-22",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06387199",
+          "title": "Alleviating Carbohydrate Counting for Patients With Type-1 Diabetes Using a Closed Loop System With Weekly Subcutaneous Semaglutide",
+          "official_title": "Alleviating Carbohydrate Counting Using Weekly Subcutaneous Semaglutide Injections in People With Type 1 Diabetes on Closed-Loop Insulin Therapy: a 2x4 Factorial Randomized Placebo-Controlled Trial",
+          "acronym": "SEMA SMA",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2, PHASE3",
+          "sponsor": "McGill University Health Centre/Research Institute of the McGill University Health Centre",
+          "conditions": [
+            "Type 1 Diabetes",
+            "Diabetes Mellitus"
+          ],
+          "interventions": [
+            "Semaglutide with 4 meal strategies",
+            "Placebo with 4 meal strategies"
+          ],
+          "primary_outcomes": [
+            "Percentage of daytime plasma glucose levels spent in target range (semaglutide vs. placebo)"
+          ],
+          "enrollment": 33,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2024-12-01",
+          "primary_completion": "2027-12",
+          "completion": "2027-12",
+          "last_update": "2026-11-19",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "Canada"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07724340",
+          "title": "A Study to Assess the Efficacy, Safety and Tolerability of AT673 Co-administered With Semaglutide in Adult Participants With Type 2 Diabetes (T2D) and Overweight or Obesity",
+          "official_title": "A Phase 2, Randomized, Double-blind, Placebo-Controlled, Multi-center Study to Assess the Efficacy, Safety and Tolerability of AT673 Co-administered With Semaglutide in Adult Participants With Type 2 Diabetes (T2D) and Overweight or Obesity",
+          "acronym": "",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Antag Therapeutics",
+          "conditions": [
+            "Adults With Overweight/Obesity and Type 2 Diabetes"
+          ],
+          "interventions": [
+            "AT673 low dose",
+            "AT673 high dose",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Body weight"
+          ],
+          "enrollment": 150,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2026-06-19",
+          "primary_completion": "2027-02",
+          "completion": "2027-03",
+          "last_update": "2026-09-29",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "Semaglutide",
+          "Cagrilintide"
+        ],
+        "sponsor": [
+          "摩熵医药",
+          "多联合机制药",
+          "入驻摩熵医药",
+          "代表摩熵医药"
+        ],
+        "sponsor_en": [
+          "摩熵医药",
+          "多联合机制药",
+          "入驻摩熵医药",
+          "代表摩熵医药"
+        ]
+      },
+      "note": ""
+    }
+  },
+  "6bee059794866f0a": {
+    "id": "6bee059794866f0a",
+    "title": "近半数患者达到MPR！NEOTORCH最终分析揭示特瑞普利单抗围术期治疗ⅢB期NSCLC的EFS获益",
+    "score": 7.2,
+    "channel": "china",
+    "verdict": {
+      "textual": {
+        "verdict": "positive_data",
+        "basis": "textual",
+        "confidence": 0.5,
+        "evidence": [
+          "疗效数据表述:获益"
+        ],
+        "caveat": "标题只给出疗效数据，未明确表述是否达到主要终点；两者不可混为一谈"
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "positive_data",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "疗效数据表述:获益"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：疗效数据积极（未明确是否达到终点）\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：疗效数据表述:获益",
+    "registry": {
+      "best": {
+        "nct": "NCT03581786",
+        "title": "The Efficacy and Safety Study of TORIPALIMAB INJECTION Combined With Chemotherapy for Nasophapyngeal Cancer",
+        "official_title": "A Phase III, Randomized, Placebo Controlled, Multicenter, Double-Blind Study Comparing Toripalimab Injection (JS001) Combined With Chemotherapy Versus Placebo Combined With Chemotherapy for Recurrent or Metastatic Nasopharyngeal Cancer",
+        "acronym": "",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Shanghai Junshi Bioscience Co., Ltd.",
+        "conditions": [
+          "Recurrent or Metastatic NPC"
+        ],
+        "interventions": [
+          "TORIPALIMAB INJECTION(JS001 ) combine with chemotherapy",
+          "Placebos"
+        ],
+        "primary_outcomes": [
+          "IRC-assessed Progression-Free Survival (PFS) According to RECIST v1.1"
+        ],
+        "enrollment": 289,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2018-10-18",
+        "primary_completion": "2020-05-30",
+        "completion": "2022-11-18",
+        "last_update": "2025-09-02",
+        "results_first_post": "2022-04-18",
+        "has_results": true,
+        "countries": [
+          "China",
+          "Singapore",
+          "Taiwan"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT03856411",
+          "title": "A Study to Evaluate the Efficacy and Safety of Toripalimab or Placebo Combined With Chemotherapy in Treatment-naive Advanced NSCLC",
+          "official_title": "A Phase III, Randomized, Double-blind, Placebo-controlled, Multi-center Clinical Study to Evaluate the Efficacy and Safety of Toripalimab Injection (JS001) or Placebo Combined With First-line Standard Chemotherapy in Treatment-naive Advanced Non-small Cell Lung Cancer (NSCLC)",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Shanghai Junshi Bioscience Co., Ltd.",
+          "conditions": [
+            "Treatment-naive Advanced Non-small Cell Lung Cancer"
+          ],
+          "interventions": [
+            "TORIPALIMAB INJECTION (JS001 ) combine with chemotherapy"
+          ],
+          "primary_outcomes": [
+            "PFS"
+          ],
+          "enrollment": 465,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2019-03-18",
+          "primary_completion": "2022-08-31",
+          "completion": "2023-01-09",
+          "last_update": "2023-02-01",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT03581786",
+          "title": "The Efficacy and Safety Study of TORIPALIMAB INJECTION Combined With Chemotherapy for Nasophapyngeal Cancer",
+          "official_title": "A Phase III, Randomized, Placebo Controlled, Multicenter, Double-Blind Study Comparing Toripalimab Injection (JS001) Combined With Chemotherapy Versus Placebo Combined With Chemotherapy for Recurrent or Metastatic Nasopharyngeal Cancer",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Shanghai Junshi Bioscience Co., Ltd.",
+          "conditions": [
+            "Recurrent or Metastatic NPC"
+          ],
+          "interventions": [
+            "TORIPALIMAB INJECTION(JS001 ) combine with chemotherapy",
+            "Placebos"
+          ],
+          "primary_outcomes": [
+            "IRC-assessed Progression-Free Survival (PFS) According to RECIST v1.1"
+          ],
+          "enrollment": 289,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2018-10-18",
+          "primary_completion": "2020-05-30",
+          "completion": "2022-11-18",
+          "last_update": "2025-09-02",
+          "results_first_post": "2022-04-18",
+          "has_results": true,
+          "countries": [
+            "China",
+            "Singapore",
+            "Taiwan"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT04481009",
+          "title": "A Study to Evaluate YH003 in Combination With Toripalimab (Anti-PD-1 mAb) in Subjects With Advanced Solid Tumors",
+          "official_title": "A Multicenter, Open-Label, Phase I/II Dose Escalation and Expansion Study to Evaluate the Safety, Tolerability, Efficacy and Pharmacokinetics of YH003 in Combination With Toripalimab (Anti-PD-1 mAb) in Subjects With Advanced Solid Tumors",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE1, PHASE2",
+          "sponsor": "Eucure (Beijing) Biopharma Co., Ltd",
+          "conditions": [
+            "Advanced Solid Tumors"
+          ],
+          "interventions": [
+            "YH003",
+            "Toripalimab",
+            "Nab-paclitaxel",
+            "Gemcitabine"
+          ],
+          "primary_outcomes": [
+            "Overall safety and tolerability profile of YH003 in combination with Toripalimab.",
+            "Maximum tolerated dose (MTD) and Recommended phase 2 dose (RP2D)"
+          ],
+          "enrollment": 26,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2020-08-04",
+          "primary_completion": "2022-05-16",
+          "completion": "2022-05-26",
+          "last_update": "2022-12-12",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "Australia"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "Toripalimab",
+          "toripalimab"
+        ],
+        "sponsor": [
+          "旨在满足医疗",
+          "君实生物"
+        ],
+        "sponsor_en": [
+          "旨在满足医疗",
+          "Junshi"
+        ]
+      },
+      "note": ""
+    }
+  },
+  "d06cade4f7181883": {
+    "id": "d06cade4f7181883",
+    "title": "吉利德Zendmya获FDA加速批准！新一代BCMA CAR-T落地R/R MM治疗",
+    "score": 6.7,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "positive_data",
+        "basis": "textual",
+        "confidence": 0.5,
+        "evidence": [
+          "疗效数据表述:客观缓解"
+        ],
+        "caveat": "标题只给出疗效数据，未明确表述是否达到主要终点；两者不可混为一谈"
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "positive_data",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "疗效数据表述:客观缓解"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：疗效数据积极（未明确是否达到终点）\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：疗效数据表述:客观缓解",
+    "registry": {
+      "best": {
+        "nct": "NCT06413498",
+        "title": "A Study Comparing Anitocabtagene Autoleucel to Standard of Care Therapy in Participants With Relapsed/ Refractory Multiple Myeloma",
+        "official_title": "A Phase 3, Randomized, Open-Label Study to Compare the Efficacy and Safety of Anitocabtagene Autoleucel Versus Standard of Care Therapy in Participants With Relapsed/Refractory Multiple Myeloma",
+        "acronym": "iMMagine-3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Kite, A Gilead Company",
+        "conditions": [
+          "Multiple Myeloma"
+        ],
+        "interventions": [
+          "Anitocabtagene Autoleucel",
+          "Cyclophosphamide",
+          "Fludarabine",
+          "Pomalidomide",
+          "Bortezomib",
+          "Dexamethasone",
+          "Daratumumab",
+          "Carfilzomib"
+        ],
+        "primary_outcomes": [
+          "Progression-Free Survival (PFS)",
+          "Minimal Residual Disease (MRD) Complete Response (CR) Rate at 9 Months"
+        ],
+        "enrollment": 452,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2024-08-23",
+        "primary_completion": "2028-07",
+        "completion": "2031-07",
+        "last_update": "2026-07-29",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "United States",
+          "Australia",
+          "Austria",
+          "Belgium",
+          "Canada",
+          "Czechia",
+          "France",
+          "Germany",
+          "Italy",
+          "Japan",
+          "Netherlands",
+          "Poland"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT06413498",
+          "title": "A Study Comparing Anitocabtagene Autoleucel to Standard of Care Therapy in Participants With Relapsed/ Refractory Multiple Myeloma",
+          "official_title": "A Phase 3, Randomized, Open-Label Study to Compare the Efficacy and Safety of Anitocabtagene Autoleucel Versus Standard of Care Therapy in Participants With Relapsed/Refractory Multiple Myeloma",
+          "acronym": "iMMagine-3",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Kite, A Gilead Company",
+          "conditions": [
+            "Multiple Myeloma"
+          ],
+          "interventions": [
+            "Anitocabtagene Autoleucel",
+            "Cyclophosphamide",
+            "Fludarabine",
+            "Pomalidomide",
+            "Bortezomib",
+            "Dexamethasone",
+            "Daratumumab",
+            "Carfilzomib"
+          ],
+          "primary_outcomes": [
+            "Progression-Free Survival (PFS)",
+            "Minimal Residual Disease (MRD) Complete Response (CR) Rate at 9 Months"
+          ],
+          "enrollment": 452,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2024-08-23",
+          "primary_completion": "2028-07",
+          "completion": "2031-07",
+          "last_update": "2026-07-29",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Australia",
+            "Austria",
+            "Belgium",
+            "Canada",
+            "Czechia",
+            "France",
+            "Germany",
+            "Italy",
+            "Japan",
+            "Netherlands",
+            "Poland"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07903506",
+          "title": "To Evaluate Safety and Efficacy of Anitocabtagene Autoleucel Versus Autologous Stem Cell Transplant in Newly Diagnosed Multiple Myeloma",
+          "official_title": "A Phase 3, Randomized, Open-Label, Multicenter Trial to Evaluate the Safety and Efficacy of Anitocabtagene Autoleucel Versus Autologous Stem Cell Transplant Following Isatuximab, Lenalidomide, Bortezomib, and Dexamethasone Induction in Participants With Newly Diagnosed Multiple Myeloma",
+          "acronym": "iMMagine-6",
+          "status": "NOT_YET_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Kite, A Gilead Company",
+          "conditions": [
+            "Newly Diagnosed Multiple Myeloma"
+          ],
+          "interventions": [
+            "Anitocabtagene Autoleucel",
+            "Isatuximab",
+            "Bortezomib",
+            "Lenalidomide",
+            "Dexamethasone",
+            "Fludarabine",
+            "Cyclophosphamide",
+            "Melphalan"
+          ],
+          "primary_outcomes": [
+            "Minimal Residual Disease (MRD)-Negative Complete Response (CR) or Stringent CR (sCR) Rate at 12 Months",
+            "Progression-Free Survival (PFS)"
+          ],
+          "enrollment": 750,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2027-02",
+          "primary_completion": "2039-03",
+          "completion": "2042-03",
+          "last_update": "2026-11-16",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07887672",
+          "title": "A Trial to Evaluate Safety and Efficacy of Anitocabtagene Autoleucel Versus Standard of Care in Newly Diagnosed Multiple Myeloma",
+          "official_title": "A Phase 3, Randomized, Open-label, Multicenter Trial to Evaluate the Safety and Efficacy of Quadruplet Induction Followed by Anitocabtagene Autoleucel Versus Standard of Care Therapy in Participants With Newly Diagnosed Multiple Myeloma Who Are Not Eligible for Autologous Stem Cell Transplant",
+          "acronym": "iMMagine-4",
+          "status": "NOT_YET_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Kite, A Gilead Company",
+          "conditions": [
+            "Newly Diagnosed Multiple Myeloma"
+          ],
+          "interventions": [
+            "Anitocabtagene autoleucel",
+            "Daratumumab",
+            "Bortezomib",
+            "Lenalidomide",
+            "Dexamethasone",
+            "Fludarabine",
+            "Cyclophosphamide"
+          ],
+          "primary_outcomes": [
+            "Minimal Residual Disease (MRD)-Negative Complete Response (CR) or Stringent CR (sCR) Rate at 12 Months",
+            "Progression-Free Survival (PFS)"
+          ],
+          "enrollment": 600,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2027-01",
+          "primary_completion": "2042-02",
+          "completion": "2042-02",
+          "last_update": "2026-12-03",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "Anitocabtagene",
+          "autoleucel",
+          "Anito-cel",
+          "HCXT-2001"
+        ],
+        "sponsor": [
+          "摩熵医药",
+          "据摩熵医药",
+          "复星医药",
+          "信达生物制药"
+        ],
+        "sponsor_en": [
+          "摩熵医药",
+          "据摩熵医药",
+          "Fosun",
+          "Innovent"
+        ]
+      },
+      "note": ""
+    }
+  },
+  "ca163e42244053a4": {
+    "id": "ca163e42244053a4",
+    "title": "<![CDATA[Pola-R-CHP Shows Safety Edge Over Tafa-Len-R-CHOP in DLBCL]]>",
+    "score": 6.0,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "f2a724dc1469ca46": {
+    "id": "f2a724dc1469ca46",
+    "title": "科伦博泰首款小分子创新药仑博替尼获批上市，攻坚RET融合阳性NSCLC与脑转移难题",
+    "score": 6.4,
+    "channel": "china",
+    "verdict": {
+      "textual": {
+        "verdict": "positive_data",
+        "basis": "textual",
+        "confidence": 0.5,
+        "evidence": [
+          "疗效数据表述:客观缓解"
+        ],
+        "caveat": "标题只给出疗效数据，未明确表述是否达到主要终点；两者不可混为一谈"
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "positive_data",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "疗效数据表述:客观缓解"
+      ],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：疗效数据积极（未明确是否达到终点）\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：疗效数据表述:客观缓解",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "KL400",
+          "SKB500"
+        ],
+        "sponsor": [
+          "摩熵医药",
+          "四川科伦药业",
+          "江苏恒瑞医药",
+          "华润医药集团"
+        ],
+        "sponsor_en": [
+          "摩熵医药",
+          "Kelun",
+          "Hengrui",
+          "华润医药集团"
+        ]
+      },
+      "note": "注册库未找到相关度足够的试验"
+    }
+  },
+  "b9bb004a8f9d5eb0": {
+    "id": "b9bb004a8f9d5eb0",
+    "title": "EMA recommends extension of indications for pembrolizumab",
+    "score": 6.4,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT04865289",
+        "title": "Pembrolizumab (MK-3475) Plus Lenvatinib (E7080/MK-7902) Versus Chemotherapy for Endometrial Carcinoma (ENGOT-en9 / MK-7902-001) - China Extension Study",
+        "official_title": "A Phase 3 Randomized, Open-Label, Study of Pembrolizumab (MK-3475) Plus Lenvatinib (E7080/MK-7902) Versus Chemotherapy for First-line Treatment of Advanced or Recurrent Endometrial Carcinoma (LEAP-001)",
+        "acronym": "LEAP-001",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Merck Sharp & Dohme LLC",
+        "conditions": [
+          "Endometrial Neoplasms"
+        ],
+        "interventions": [
+          "Lenvatinib",
+          "Pembrolizumab",
+          "Paclitaxel",
+          "Carboplatin"
+        ],
+        "primary_outcomes": [
+          "Progression-free Survival (PFS) Based on Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST 1.1) as Assessed by Blinded Independent Central Review (BICR) in Mismatch Repair Proficient (pMMR) Participants",
+          "PFS Based on RECIST 1.1 as Assessed by BICR in All Randomized Participants",
+          "Overall Survival (OS) in pMMR Participants",
+          "OS in All Randomized Participants"
+        ],
+        "enrollment": 130,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2019-10-22",
+        "primary_completion": "2023-10-02",
+        "completion": "2025-01-14",
+        "last_update": "2025-12-02",
+        "results_first_post": "2024-10-18",
+        "has_results": true,
+        "countries": [
+          "China"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT04865289",
+          "title": "Pembrolizumab (MK-3475) Plus Lenvatinib (E7080/MK-7902) Versus Chemotherapy for Endometrial Carcinoma (ENGOT-en9 / MK-7902-001) - China Extension Study",
+          "official_title": "A Phase 3 Randomized, Open-Label, Study of Pembrolizumab (MK-3475) Plus Lenvatinib (E7080/MK-7902) Versus Chemotherapy for First-line Treatment of Advanced or Recurrent Endometrial Carcinoma (LEAP-001)",
+          "acronym": "LEAP-001",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Merck Sharp & Dohme LLC",
+          "conditions": [
+            "Endometrial Neoplasms"
+          ],
+          "interventions": [
+            "Lenvatinib",
+            "Pembrolizumab",
+            "Paclitaxel",
+            "Carboplatin"
+          ],
+          "primary_outcomes": [
+            "Progression-free Survival (PFS) Based on Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST 1.1) as Assessed by Blinded Independent Central Review (BICR) in Mismatch Repair Proficient (pMMR) Participants",
+            "PFS Based on RECIST 1.1 as Assessed by BICR in All Randomized Participants",
+            "Overall Survival (OS) in pMMR Participants",
+            "OS in All Randomized Participants"
+          ],
+          "enrollment": 130,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2019-10-22",
+          "primary_completion": "2023-10-02",
+          "completion": "2025-01-14",
+          "last_update": "2025-12-02",
+          "results_first_post": "2024-10-18",
+          "has_results": true,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT02936752",
+          "title": "Testing the Safety and Efficacy of the Combination of the Antibody Pembrolizumab and Entinostat in Patients With Myelodysplastic Syndrome Who Are Not Responding to Hypomethylating Agents",
+          "official_title": "A Phase 1b Study of the Anti-PD1 Antibody Pembrolizumab in Combination With the Histone Deacetylase Inhibitor, Entinostat for Treatment of Patients With Myelodysplastic Syndromes After DNA Methyltransferase Inhibitor Therapy Failure",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE1",
+          "sponsor": "National Cancer Institute (NCI)",
+          "conditions": [
+            "Myelodysplastic Syndrome"
+          ],
+          "interventions": [
+            "Entinostat",
+            "Pembrolizumab"
+          ],
+          "primary_outcomes": [
+            "Maximum Tolerated Dose of Entinostat Given in Combination With Pembrolizumab"
+          ],
+          "enrollment": 28,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2017-06-23",
+          "primary_completion": "2022-11-04",
+          "completion": "2025-02-12",
+          "last_update": "2025-03-25",
+          "results_first_post": "2024-10-01",
+          "has_results": true,
+          "countries": [
+            "United States"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06472076",
+          "title": "A Study of Belrestotug Plus Dostarlimab Compared With Placebo Plus Pembrolizumab in Previously Untreated Participants With Programmed Death Ligand 1 (PD-L1) High Non-small-cell Lung Cancer (NSCLC)",
+          "official_title": "A Randomized, Multicenter, Double-blind, Phase 3 Study to Investigate the Safety and Efficacy of Belrestotug in Combination With Dostarlimab Compared With Placebo in Combination With Pembrolizumab in Participants With Previously Untreated, Unresectable, Locally Advanced or Metastatic PD-L1 Selected Non-small Cell Lung Cancer (GALAXIES Lung-301)",
+          "acronym": "",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "GlaxoSmithKline",
+          "conditions": [
+            "Lung Cancer, Non-Small Cell"
+          ],
+          "interventions": [
+            "Dostarlimab",
+            "Belrestotug",
+            "Pembrolizumab",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Number of Participants with Treatment Emergent Adverse Events (TEAEs) and Serious Adverse Events (SAEs)",
+            "Number of Participants with TEAEs or SAEs leading to dose withdrawals or treatment discontinuation"
+          ],
+          "enrollment": 88,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2024-06-10",
+          "primary_completion": "2026-06-30",
+          "completion": "2027-08-30",
+          "last_update": "2026-07-21",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Belgium",
+            "Brazil",
+            "Bulgaria",
+            "Canada",
+            "China",
+            "Finland",
+            "France",
+            "Germany",
+            "Hong Kong",
+            "India"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "pembrolizumab"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  },
+  "d4dbc9923af21636": {
+    "id": "d4dbc9923af21636",
+    "title": "<![CDATA[Dr Mehnert on INTerpath-001 Efficacy and Safety Data With mRNA-Based Intismeran Autogene in Resected Melanoma]]>",
+    "score": 6.3,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT03815058",
+        "title": "A Study to Evaluate the Efficacy and Safety of Autogene Cevumeran (RO7198457) in Combination With Pembrolizumab Versus Pembrolizumab Alone in Participants With Previously Untreated Advanced Melanoma.",
+        "official_title": "A Phase II, Open-Label, Multicenter, Randomized Study of the Efficacy and Safety of RO7198457 in Combination With Pembrolizumab Versus Pembrolizumab in Patients With Previously Untreated Advanced Melanoma",
+        "acronym": "IMCODE001",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE2",
+        "sponsor": "Genentech, Inc.",
+        "conditions": [
+          "Advanced Melanoma"
+        ],
+        "interventions": [
+          "Autogene cevumeran",
+          "Pembrolizumab"
+        ],
+        "primary_outcomes": [
+          "Progression-free Survival (PFS) According to Response Evaluation Criteria in Solid Tumors, Version 1.1 (RECIST v.1.1) After Randomization"
+        ],
+        "enrollment": 131,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2018-12-21",
+        "primary_completion": "2025-01-21",
+        "completion": "2025-01-21",
+        "last_update": "2026-01-30",
+        "results_first_post": "2026-01-30",
+        "has_results": true,
+        "countries": [
+          "United States",
+          "Australia",
+          "Belgium",
+          "Germany",
+          "Spain",
+          "United Kingdom"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT03815058",
+          "title": "A Study to Evaluate the Efficacy and Safety of Autogene Cevumeran (RO7198457) in Combination With Pembrolizumab Versus Pembrolizumab Alone in Participants With Previously Untreated Advanced Melanoma.",
+          "official_title": "A Phase II, Open-Label, Multicenter, Randomized Study of the Efficacy and Safety of RO7198457 in Combination With Pembrolizumab Versus Pembrolizumab in Patients With Previously Untreated Advanced Melanoma",
+          "acronym": "IMCODE001",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Genentech, Inc.",
+          "conditions": [
+            "Advanced Melanoma"
+          ],
+          "interventions": [
+            "Autogene cevumeran",
+            "Pembrolizumab"
+          ],
+          "primary_outcomes": [
+            "Progression-free Survival (PFS) According to Response Evaluation Criteria in Solid Tumors, Version 1.1 (RECIST v.1.1) After Randomization"
+          ],
+          "enrollment": 131,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2018-12-21",
+          "primary_completion": "2025-01-21",
+          "completion": "2025-01-21",
+          "last_update": "2026-01-30",
+          "results_first_post": "2026-01-30",
+          "has_results": true,
+          "countries": [
+            "United States",
+            "Australia",
+            "Belgium",
+            "Germany",
+            "Spain",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06961006",
+          "title": "A Clinical Study of Intismeran Autogene (V940) and Pembrolizumab (MK-3475) in People With Melanoma (V940-012/INTerpath-012)",
+          "official_title": "A Phase 2, Randomized, Double-Blind, Placebo- and Active-Comparator-Controlled Clinical Study of V940 (mRNA-4157) Plus Pembrolizumab Versus Placebo Plus Pembrolizumab in Participants With First-Line Advanced Melanoma (INTerpath-012)",
+          "acronym": "",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Merck Sharp & Dohme LLC",
+          "conditions": [
+            "Malignant Melanoma"
+          ],
+          "interventions": [
+            "Intismeran autogene",
+            "Pembrolizumab",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Progression-free Survival (PFS)"
+          ],
+          "enrollment": 160,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2025-05-29",
+          "primary_completion": "2028-07-22",
+          "completion": "2031-09-05",
+          "last_update": "2026-11-10",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Australia",
+            "Canada",
+            "France",
+            "Germany",
+            "Greece",
+            "Israel",
+            "Italy",
+            "New Zealand",
+            "Poland",
+            "Portugal",
+            "Spain"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT03289962",
+          "title": "A Study of Autogene Cevumeran (RO7198457) as a Single Agent and in Combination With Atezolizumab in Participants With Locally Advanced or Metastatic Tumors",
+          "official_title": "A Phase 1a/1b Open-Label, Dose-Escalation Study of the Safety and Pharmacokinetics of RO7198457 as a Single Agent and in Combination With Atezolizumab in Patients With Locally Advanced or Metastatic Tumors",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE1",
+          "sponsor": "Genentech, Inc.",
+          "conditions": [
+            "Melanoma",
+            "Non-Small Cell Lung Cancer",
+            "Bladder Cancer",
+            "Colorectal Cancer",
+            "Triple Negative Breast Cancer",
+            "Renal Cancer",
+            "Head and Neck Cancer",
+            "Other Solid Cancers"
+          ],
+          "interventions": [
+            "Autogene cevumeran",
+            "Atezolizumab"
+          ],
+          "primary_outcomes": [
+            "Percentage of Participants with Dose-Limiting Toxicities (DLTs)",
+            "MTD/Recommended Phase 2 Dose (RP2D) of Autogene Cevumeran",
+            "Percentage of Participants with Adverse Events (AEs)",
+            "Percentage of Participants with Immune-Mediated Adverse Events (imAEs)",
+            "Percentage of Participants by Number of Treatment Cycles Received",
+            "Dose Intensity of Autogene Cevumeran",
+            "Change from Baseline in Targeted Vital Signs",
+            "Change from Baseline in Targeted Clinical Laboratory Test Results",
+            "Change from Baseline in ECGs"
+          ],
+          "enrollment": 273,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2017-12-21",
+          "primary_completion": "2025-07-01",
+          "completion": "2025-07-01",
+          "last_update": "2026-06-08",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Belgium",
+            "Canada",
+            "Germany",
+            "Netherlands",
+            "Spain",
+            "Sweden",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "Autogene"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  }
+}
