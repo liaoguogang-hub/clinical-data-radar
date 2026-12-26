@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-27",
+  "count": 4,
+  "plan": [
+    {
+      "type": "readout",
+      "cluster_key": "drug:a400",
+      "lead_id": "f2a724dc1469ca46",
+      "title": "科伦博泰首款小分子创新药仑博替尼获批上市，攻坚RET融合阳性NSCLC与脑转移难题",
+      "score": 6.3,
+      "channel": "china",
+      "member_ids": [
+        "f2a724dc1469ca46"
+      ],
+      "members": [
+        {
+          "title": "科伦博泰首款小分子创新药仑博替尼获批上市，攻坚RET融合阳性NSCLC与脑转移难题",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_411289",
+          "score": 6.3,
+          "reasoning": "NMPA批准构成明确监管结果，文章同时披露Ⅱ期研究中的ORR、DCR及PFS/OS随访数据；主要依据仍是监管批准与疗效数字而非公开的正式终点统计检验。"
+        }
+      ],
+      "reasoning": "NMPA批准构成明确监管结果，文章同时披露Ⅱ期研究中的ORR、DCR及PFS/OS随访数据；主要依据仍是监管批准与疗效数字而非公开的正式终点统计检验。",
+      "verify_todo": [
+        "核实NMPA批准的完整适应症和说明书限制",
+        "核实KL400-I/II-01试验设计、样本量及正式统计结果",
+        "核实脑转移亚组人数及预设性"
+      ],
+      "flags": [
+        "met",
+        "positive_data",
+        "single_arm",
+        "surrogate"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    },
+    {
+      "type": "milestone",
+      "cluster_key": "drug:cagrisema",
+      "lead_id": "bf25515901743d95",
+      "title": "诺和诺德新药CagriSema获FDA批准！全球首款GLP-1胰淀素双重减重疗法上市，减重超20%",
+      "score": 8.0,
+      "channel": "global",
+      "member_ids": [
+        "bf25515901743d95"
+      ],
+      "members": [
+        {
+          "title": "诺和诺德新药CagriSema获FDA批准！全球首款GLP-1胰淀素双重减重疗法上市，减重超20%",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_409425",
+          "score": 8.0,
+          "reasoning": "FDA批准使这一大样本Ⅲ期项目形成具有重要竞争和商业影响的监管结果，首创联合方案也具备较高选题价值。评分依据是FDA批准这一监管结论及REDEFINE项目数据，而非仅依据标题中的减重数字；仍需核对完整统计结果和标签信息。"
+        }
+      ],
+      "reasoning": "FDA批准使这一大样本Ⅲ期项目形成具有重要竞争和商业影响的监管结果，首创联合方案也具备较高选题价值。评分依据是FDA批准这一监管结论及REDEFINE项目数据，而非仅依据标题中的减重数字；仍需核对完整统计结果和标签信息。",
+      "verify_todo": [
+        "核实REDEFINE 1和REDEFINE 9的主要终点、统计检验及完整安全性数据",
+        "核实FDA批准日期、适应症措辞和维持治疗要求",
+        "核实两种治疗估计方法的适用人群及停药后数据"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 2
+    },
+    {
+      "type": "milestone",
+      "cluster_key": "drug:pembrolizumab",
+      "lead_id": "b9bb004a8f9d5eb0",
+      "title": "EMA recommends extension of indications for pembrolizumab",
+      "score": 6.7,
+      "channel": "global",
+      "member_ids": [
+        "b9bb004a8f9d5eb0"
+      ],
+      "members": [
+        {
+          "title": "EMA recommends extension of indications for pembrolizumab",
+          "url": "https://www.esmo.org/insights-by-esmo/all-news/ema-recommends-extension-of-indications-for-pembrolizumab",
+          "score": 6.7,
+          "reasoning": "EMA针对高复发风险dMMR子宫内膜癌辅助治疗给出积极意见，是具有适应症拓展价值的监管进展。评分依据是CHMP的积极监管意见，而不是原始疗效数字；由于内容并非近日发布，需在成稿前复核支持试验和最终决定。"
+        }
+      ],
+      "reasoning": "EMA针对高复发风险dMMR子宫内膜癌辅助治疗给出积极意见，是具有适应症拓展价值的监管进展。评分依据是CHMP的积极监管意见，而不是原始疗效数字；由于内容并非近日发布，需在成稿前复核支持试验和最终决定。",
+      "verify_todo": [
+        "核实支持该适应症的试验名称、主要终点、样本量和统计结果",
+        "核实CHMP意见日期、最终欧盟批准状态及完整标签",
+        "核实辅助治疗人群的风险分层标准"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 3
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:mrna-3927",
+      "lead_id": "244095bd5ab04982",
+      "title": "首个 mRNA 细胞内蛋白替代疗法注册研究顶线阳性",
+      "score": 6.7,
+      "channel": "global",
+      "member_ids": [
+        "244095bd5ab04982"
+      ],
+      "members": [
+        {
+          "title": "首个 mRNA 细胞内蛋白替代疗法注册研究顶线阳性",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/qy_411692",
+          "score": 6.7,
+          "reasoning": "注册研究顶线阳性且采用细胞内蛋白替代这一差异化路径，值得重点报道；但现有摘要仅涉及24例且未披露预设终点、p值或置信区间，当前依据仍是公司顶线措辞而非完整统计结论。"
+        }
+      ],
+      "reasoning": "注册研究顶线阳性且采用细胞内蛋白替代这一差异化路径，值得重点报道；但现有摘要仅涉及24例且未披露预设终点、p值或置信区间，当前依据仍是公司顶线措辞而非完整统计结论。",
+      "verify_todo": [
+        "核实研究阶段、主要终点、顶线统计结果及完整数据",
+        "核实24例的入组人群、随访和不良事件数据",
+        "核实监管机构沟通及上市申请计划"
+      ],
+      "flags": [
+        "small_n",
+        "positive_data"
+      ],
+      "endpoint_verdict": "positive_data",
+      "_idx": 4
+    }
+  ]
+}
