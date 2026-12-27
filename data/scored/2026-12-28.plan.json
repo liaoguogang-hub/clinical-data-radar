@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-28",
+  "count": 2,
+  "plan": [
+    {
+      "type": "readout",
+      "cluster_key": "drug:toripalimab",
+      "lead_id": "6bee059794866f0a",
+      "title": "近半数患者达到MPR！NEOTORCH最终分析揭示特瑞普利单抗围术期治疗ⅢB期NSCLC的EFS获益",
+      "score": 6.3,
+      "channel": "china",
+      "member_ids": [
+        "6bee059794866f0a"
+      ],
+      "members": [
+        {
+          "title": "近半数患者达到MPR！NEOTORCH最终分析揭示特瑞普利单抗围术期治疗ⅢB期NSCLC的EFS获益",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_411741",
+          "score": 6.3,
+          "reasoning": "Ⅲ期围术期研究最终分析给出 ⅢB 期亚组 EFS 的 HR 与 95%CI（统计结论明确为获益），同时给出 MPR 疗效数字；但属事后/亚组分析且终点为替代终点（EFS/MPR 非 OS），需在成稿前核实预设统计假设与会议正式发表状态。"
+        }
+      ],
+      "reasoning": "Ⅲ期围术期研究最终分析给出 ⅢB 期亚组 EFS 的 HR 与 95%CI（统计结论明确为获益），同时给出 MPR 疗效数字；但属事后/亚组分析且终点为替代终点（EFS/MPR 非 OS），需在成稿前核实预设统计假设与会议正式发表状态。",
+      "verify_todo": [
+        "LBA64 摘要与 Annals of Oncology 全文中的主要终点定义及分层检验",
+        "ⅢB 亚组占比与检验是否为预设分层",
+        "OS 成熟度"
+      ],
+      "flags": [
+        "subgroup",
+        "surrogate"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:dupilumab",
+      "lead_id": "741204d2513bd2ad",
+      "title": "赛诺菲/再生元Dupixent度普利尤单抗日本获批，覆盖2到11岁慢性自发性荨麻疹儿童",
+      "score": 6.3,
+      "channel": "global",
+      "member_ids": [
+        "741204d2513bd2ad"
+      ],
+      "members": [
+        {
+          "title": "赛诺菲/再生元Dupixent度普利尤单抗日本获批，覆盖2到11岁慢性自发性荨麻疹儿童",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_409427",
+          "score": 6.3,
+          "reasoning": "日本监管批准拓展了儿童慢性自发性荨麻疹适应证，具有明确临床进展价值；但儿童新增人群的主要依据仅来自15例单臂研究及瘙痒评分下降54%的疗效数字，材料未给出预设主要终点的统计结论。"
+        }
+      ],
+      "reasoning": "日本监管批准拓展了儿童慢性自发性荨麻疹适应证，具有明确临床进展价值；但儿童新增人群的主要依据仅来自15例单臂研究及瘙痒评分下降54%的疗效数字，材料未给出预设主要终点的统计结论。",
+      "verify_todo": [
+        "核实CUPIDKids预设主要终点、统计假设、p值或置信区间",
+        "核实成人及青少年随机研究对儿童适应证审评中的具体贡献",
+        "核实批准标签中年龄范围及儿童安全性数据"
+      ],
+      "flags": [
+        "positive_data",
+        "single_arm",
+        "small_n"
+      ],
+      "endpoint_verdict": "partial",
+      "_idx": 2
+    }
+  ]
+}
