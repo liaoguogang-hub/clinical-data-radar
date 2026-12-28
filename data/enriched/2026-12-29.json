@@ -1,0 +1,270 @@
+{
+  "5cef22d2956092bf": {
+    "id": "5cef22d2956092bf",
+    "title": "1例患者死亡！全球首个「抗体+siRNA」难了",
+    "score": 8.4,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "cb4537ae20181851": {
+    "id": "cb4537ae20181851",
+    "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
+    "score": 6.2,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT05396885",
+        "title": "Study of Anitocabtagene-autoleucel in Relapsed or Refractory Multiple Myeloma (iMMagine-1)",
+        "official_title": "A Phase II Study of CART-ddBCMA for the Treatment of Patients With Relapsed or Refractory Multiple Myeloma",
+        "acronym": "iMMagine-1",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE2",
+        "sponsor": "Kite, A Gilead Company",
+        "conditions": [
+          "Multiple Myeloma"
+        ],
+        "interventions": [
+          "anitocabtagene-autoleucel"
+        ],
+        "primary_outcomes": [
+          "Overall Response Rate (ORR)"
+        ],
+        "enrollment": 136,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2022-07-15",
+        "primary_completion": "2026-12",
+        "completion": "2026-12",
+        "last_update": "2026-02-11",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "United States"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT05396885",
+          "title": "Study of Anitocabtagene-autoleucel in Relapsed or Refractory Multiple Myeloma (iMMagine-1)",
+          "official_title": "A Phase II Study of CART-ddBCMA for the Treatment of Patients With Relapsed or Refractory Multiple Myeloma",
+          "acronym": "iMMagine-1",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Kite, A Gilead Company",
+          "conditions": [
+            "Multiple Myeloma"
+          ],
+          "interventions": [
+            "anitocabtagene-autoleucel"
+          ],
+          "primary_outcomes": [
+            "Overall Response Rate (ORR)"
+          ],
+          "enrollment": 136,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2022-07-15",
+          "primary_completion": "2026-12",
+          "completion": "2026-12",
+          "last_update": "2026-02-11",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06626919",
+          "title": "Study of Anitocabtagene Autoleucel in Participants With Non-Oncology Plasma Cell-Related Diseases",
+          "official_title": "A Phase 1 Study of Anitocabtagene Autoleucel for the Treatment of Subjects With Non-Oncology Plasma Cell-Related Diseases",
+          "acronym": "",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE1",
+          "sponsor": "Kite, A Gilead Company",
+          "conditions": [
+            "Muscular Diseases",
+            "Neuromuscular Manifestations",
+            "Autoimmune",
+            "Autoimmune Diseases",
+            "Autoimmune Diseases of the Nervous System",
+            "Myasthenia Gravis",
+            "Muscle Weakness"
+          ],
+          "interventions": [
+            "anito-cel",
+            "Cyclophosphamide",
+            "Fludarabine"
+          ],
+          "primary_outcomes": [
+            "Percentage of Participants Experiencing Treatment-Emergent Adverse Events (TEAE)",
+            "Percentage of Participants Experiencing Dose-Limiting Toxicities (DLT)",
+            "Maximum Tolerated Dose (MTD) of Anito-cel",
+            "Percentage of Participants With Laboratory Abnormalities",
+            "Recommended Phase 2 Dose (RP2D) of Anito-cel"
+          ],
+          "enrollment": 30,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2025-04-30",
+          "primary_completion": "2028-10",
+          "completion": "2028-10",
+          "last_update": "2026-10-22",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT05041309",
+          "title": "Long-Term Follow-Up Study After Gene-Modified Cell Treatment in Kite Studies",
+          "official_title": "Long-term Follow-up Study for Participants of Kite-Sponsored Interventional Studies Treated With Gene-Modified Cells",
+          "acronym": "",
+          "status": "ENROLLING_BY_INVITATION",
+          "why_stopped": "",
+          "phase": "",
+          "sponsor": "Kite, A Gilead Company",
+          "conditions": [
+            "Solid and Hematological Malignancies",
+            "Autoimmune Diseases"
+          ],
+          "interventions": [
+            "Axicabtagene Ciloleucel",
+            "Brexucabtagene Autoleucel",
+            "Anitocabtagene autleucel",
+            "KITE-753",
+            "KITE-197",
+            "KITE-363",
+            "INT2104",
+            "KITE-512",
+            "SPRX001",
+            "SPRX002",
+            "ARC-T Cells"
+          ],
+          "primary_outcomes": [
+            "Percentage of Participants Experiencing Late-onset Targeted Adverse Events (AEs)",
+            "Percentage of Participants Experiencing Late-onset Targeted Serious Adverse Events (SAEs)",
+            "Percentage of Participants With New Malignancies",
+            "Percentage of Participants Experiencing Related SAEs",
+            "Height of Pediatric and Adolescent Participants",
+            "Weight of Pediatric and Adolescent Participants",
+            "Sexual Maturation of Pediatric and Adolescent Participants Assessed by Tanner Pubertal Stage Scale Score"
+          ],
+          "enrollment": 1500,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2021-12-15",
+          "primary_completion": "2040-12",
+          "completion": "2040-12",
+          "last_update": "2026-09-21",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Australia",
+            "Austria",
+            "Belgium",
+            "Canada",
+            "France",
+            "Germany",
+            "Israel",
+            "Italy",
+            "Japan",
+            "Netherlands",
+            "Spain"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "anito-cel"
+        ],
+        "sponsor": [
+          "Legend"
+        ],
+        "sponsor_en": [
+          "Legend"
+        ]
+      },
+      "note": "注册库只命中干预锚、未在试验文本中出现主药名「anito-cel」，按弱证据采用，写入前需人工复核"
+    }
+  }
+}

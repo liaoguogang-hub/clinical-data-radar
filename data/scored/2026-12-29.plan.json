@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-29",
+  "count": 2,
+  "plan": [
+    {
+      "type": "readout",
+      "cluster_key": "drug:cemdi-poze",
+      "lead_id": "5cef22d2956092bf",
+      "title": "1例患者死亡！全球首个「抗体+siRNA」难了",
+      "score": 8.4,
+      "channel": "global",
+      "member_ids": [
+        "5cef22d2956092bf"
+      ],
+      "members": [
+        {
+          "title": "1例患者死亡！全球首个「抗体+siRNA」难了",
+          "url": "https://www.drugtimes.cn/2026/12/23/1lihuanzhesiwangquanqiushougekangtisirnananle/",
+          "score": 8.4,
+          "reasoning": "素材明确称注册性研究达到预设非劣效标准，属于统计结论而非单纯疗效数字，叠加注册性阶段和罕见病未满足需求，值得深度核查。该条属于全球栏目，标题所提死亡是否构成安全性信号仍需结合完整数据判断。"
+        }
+      ],
+      "reasoning": "素材明确称注册性研究达到预设非劣效标准，属于统计结论而非单纯疗效数字，叠加注册性阶段和罕见病未满足需求，值得深度核查。该条属于全球栏目，标题所提死亡是否构成安全性信号仍需结合完整数据判断。",
+      "verify_todo": [
+        "核实ACCESS-1各队列设计、随机方式及样本量",
+        "核实非劣效界值、置信区间和预设统计假设",
+        "核实死亡病例的原因、时序及与治疗的相关性",
+        "核实完整安全性结果及是否触发额外监管措施"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    },
+    {
+      "type": "milestone",
+      "cluster_key": "drug:anito-cel",
+      "lead_id": "cb4537ae20181851",
+      "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
+      "score": 6.2,
+      "channel": "global",
+      "member_ids": [
+        "cb4537ae20181851"
+      ],
+      "members": [
+        {
+          "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
+          "url": "https://endpoints.news/gileads-car-t-approval-sets-up-battle-with-carvykti-in-multiple-myeloma/",
+          "score": 6.2,
+          "reasoning": "FDA批准是注册性细胞疗法的重要临床与监管节点，可聚焦其获批依据、疗效持续性和安全性；现有素材未给出支持批准的终点数据或统计结果。该条属于全球栏目，不能仅据商业竞争叙事判断临床价值。"
+        }
+      ],
+      "reasoning": "FDA批准是注册性细胞疗法的重要临床与监管节点，可聚焦其获批依据、疗效持续性和安全性；现有素材未给出支持批准的终点数据或统计结果。该条属于全球栏目，不能仅据商业竞争叙事判断临床价值。",
+      "verify_todo": [
+        "核实FDA批准日期、适应证和监管标签",
+        "核实支持批准的关键试验、终点及统计结果",
+        "核实缓解率、持续缓解时间及严重不良事件数据"
+      ],
+      "flags": [],
+      "endpoint_verdict": "none",
+      "_idx": 2
+    }
+  ]
+}
