@@ -104,8 +104,35 @@ RE_FN = re.compile(r"^FN\s+(.+)$", re.I)
 # 事故：模型没按 `TABLE:` 标记写，直接输出 markdown 竖线表格，
 # 旧解析器把每行当普通段落 → 读者看到的是 <p>| 列1 | 列2 |</p>。
 # 另外正文里 5 处 `[图表：……]` 占位没人画图，原样流到读者眼前。
-RE_FIG = re.compile(
-    r"^FIG\s+(.+?)\s*[|｜]\s*(.+?)\s*[|｜]\s*(.+?)\s*[|｜]\s*(.+)$", re.I)
+RE_FIG = re.compile(r"^FIG\s+(.+)$", re.I)
+
+
+def _parse_fig(line: str) -> dict | None:
+    """解析 `FIG 标题 | 类型 | 数据 | 来源`。
+
+    数据里可能含 `|`（compare 类型左右列），所以不能直接按正则分组切：
+    先按最后一个 `|` 切出来源，再从前面依次切标题、类型，剩下全是数据。
+    """
+    m = RE_FIG.match(line.strip())
+    if not m:
+        return None
+    body = m.group(1).strip()
+    if "|" not in body and "｜" not in body:
+        return None
+    # 统一成全角以外的分隔符以便切分
+    body = body.replace("｜", "|")
+    left, sep, source = body.rpartition("|")
+    if not sep:
+        return None
+    bits = [b.strip() for b in left.split("|", 2)]
+    if len(bits) < 3:
+        return None
+    title, kind, data = bits[0], bits[1], bits[2]
+    if not title.strip():
+        return None
+    return {"type": "fig", "title": title.strip(),
+            "kind": kind.strip(), "data": data.strip(),
+            "source": source.strip()}
 RE_CHART_PLACEHOLDER = re.compile(
     r"^[\[【]\s*(?:图表|图|配图|插图|图说)\s*[:：](.+?)[\]】]\s*$")
 RE_MD_TABLE_SEP = re.compile(r"^\s*\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)+\|?\s*$")
@@ -373,13 +400,11 @@ def parse_content(text: str) -> dict:
 
         # ---- FIG 图块（2026-12-29）----
         # `FIG 标题 | 类型 | 数据 | 来源`
-        if m := RE_FIG.match(s):
-            _append_block({"type": "fig",
-                           "title": m.group(1).strip(),
-                           "kind": m.group(2).strip(),
-                           "data": m.group(3).strip(),
-                           "source": m.group(4).strip()})
-            continue
+        if s.upper().startswith("FIG "):
+            fig = _parse_fig(s)
+            if fig:
+                _append_block(fig)
+                continue
         # ---- 遗留的 `[图表：……]` 占位：绝不能当正文发出去 ----
         # 2026-12-29 事故：5 处占位被原样推到读者眼前。
         # 没有配图能力的稿件宁可丢掉占位，也不发空壳文字。
@@ -477,14 +502,16 @@ def _render_blocks(blocks: list[dict]) -> list[str]:
                 continue
             cap = b.get("title") or ""
             alt = _html.escape(cap, quote=True)
+            safe_src = _html.escape(src, quote=True)
+            # 写法对齐 dengling skill：section 包裹 + src/data-src 双份
             out.append(
-                '<figure class="fig" style="margin:22px 0;text-align:center">'
-                f'<img src="{_html.escape(src, quote=True)}" alt="{alt}" '
-                'style="width:100%;display:block">'
-                + (f'<figcaption style="font-size:12px;color:#8a8f99;'
-                   f'margin-top:6px;text-align:left">{_inline(cap)}</figcaption>'
+                '<section style="text-align:center;margin:22px 0;">'
+                f'<img src="{safe_src}" data-src="{safe_src}" alt="{alt}" '
+                'style="width:100%;display:block;">'
+                + (f'<p style="font-size:12px;color:#8a8f99;'
+                   f'margin-top:6px;text-align:left;">{_inline(cap)}</p>'
                    if cap else "")
-                + "</figure>")
+                + "</section>")
     return out
 
 
