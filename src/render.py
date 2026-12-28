@@ -92,7 +92,9 @@ RE_SUB = re.compile(r"^SUB\s*[:：]\s*(.+)$", re.I)
 RE_HOOK = re.compile(r"^HOOK\s*[:：]\s*(.+)$", re.I)
 RE_H2 = re.compile(r"^##\s+(\d{1,2})?\s*[.、:：]?\s*(.+)$")
 RE_H3 = re.compile(r"^###\s+(.+)$")
-RE_TABLE = re.compile(r"^TABLE\s*[:：]\s*(.*)$", re.I)
+# 2026-12-29：模型照 FIG 的写法把 TABLE 写成 `TABLE 表头 | 列 | ...`（无冒号），
+# 旧正则要求必须有冒号 → 解析失败 → 整张表被当普通段落。冒号改为可选。
+RE_TABLE = re.compile(r"^TABLE\s*[:：]?\s*(.*)$", re.I)
 RE_ENDTABLE = re.compile(r"^ENDTABLE\s*$", re.I)
 RE_BOX = re.compile(r"^BOX\s+([wgr])\s+(.+?)\s*[|｜]\s*(.+)$", re.I)
 RE_ENDCARD = re.compile(r"^ENDCARD\s+(.+?)\s*[|｜]\s*(.+)$", re.I)
@@ -352,13 +354,28 @@ def parse_content(text: str) -> dict:
         if in_table:
             if RE_ENDTABLE.match(s):
                 _flush_table()
+                continue
+            # 2026-12-29：模型漏写 ENDTABLE 时不能把整篇都当表格。
+            # 只要出现【结构标记行】就自动闭合当前表，并把这行交给后面的分支重解析。
+            # 判据：该行不是「纯数据行」（没有 | 分隔）且像标记（## / BOX / ENDCARD /
+            # CTA / FN / FIG / TABLE 开头）。
+            _is_marker = bool(
+                RE_H2.match(s) or RE_H3.match(s) or RE_BOX.match(s)
+                or RE_ENDCARD.match(s) or RE_CTA.match(s) or RE_FN.match(s)
+                or RE_TABLE.match(s)
+                or (s.upper().startswith("FIG ") and "|" not in s[:20])
+                or re.match(r"^(ENDCARD|ENDTABLE|TABLE|BOX|FN|KICKER|TITLE|"
+                            r"SUB|HOOK|CTA)\b\s*$", s, re.I))
+            if _is_marker:
+                _flush_table()
+                # 不 continue：让这一行走下面正常解析
             else:
                 row = _split_row(s)
                 if not table_head:
                     table_head = row
                 else:
                     table_rows.append(row)
-            continue
+                continue
 
         if m := RE_KICKER.match(s):
             doc["kicker"] = m.group(1).strip(); continue
