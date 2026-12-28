@@ -100,6 +100,30 @@ RE_ENDCARD = re.compile(r"^ENDCARD\s+(.+?)\s*[|｜]\s*(.+)$", re.I)
 RE_CTA = re.compile(r"^CTA\s+(.+?)\s*[|｜]\s*(.+)$", re.I)
 RE_FN = re.compile(r"^FN\s+(.+)$", re.I)
 
+# ---- 图块 + markdown 表格（2026-12-29）----
+# 事故：模型没按 `TABLE:` 标记写，直接输出 markdown 竖线表格，
+# 旧解析器把每行当普通段落 → 读者看到的是 <p>| 列1 | 列2 |</p>。
+# 另外正文里 5 处 `[图表：……]` 占位没人画图，原样流到读者眼前。
+RE_FIG = re.compile(
+    r"^FIG\s+(.+?)\s*[|｜]\s*(.+?)\s*[|｜]\s*(.+?)\s*[|｜]\s*(.+)$", re.I)
+RE_CHART_PLACEHOLDER = re.compile(
+    r"^[\[【]\s*(?:图表|图|配图|插图|图说)\s*[:：](.+?)[\]】]\s*$")
+RE_MD_TABLE_SEP = re.compile(r"^\s*\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)+\|?\s*$")
+RE_MD_ROW = re.compile(r"^\s*\|.*\|\s*$")
+
+
+def _is_md_table_row(s: str) -> bool:
+    return bool(RE_MD_ROW.match(s)) and s.count("|") >= 2
+
+
+def _md_cells(s: str) -> list[str]:
+    s = s.strip()
+    if s.startswith("|"):
+        s = s[1:]
+    if s.endswith("|"):
+        s = s[:-1]
+    return [c.strip() for c in s.split("|")]
+
 
 def _inline(text: str) -> str:
     """转义 HTML，再把 **加粗** 和 `代码` 转成标签。"""
@@ -261,10 +285,41 @@ def parse_content(text: str) -> dict:
 
     # ⚠️ 先缝合"标记单独成行、内容在下一行"的写法（见 _merge_split_markers 的说明）。
     #    不做这一步的话，模型换行写的 ENDCARD 会被判成裸标记 → 整篇作废。
-    for raw in _merge_split_markers(text).split("\n"):
-        line = raw.rstrip()
+    lines = _merge_split_markers(text).split("\n")
+    i = 0
+    while i < len(lines):
+        line = lines[i].rstrip()
         s = line.strip()
+        i += 1
         if not s:
+            continue
+
+        # ---- markdown 竖线表格：3 行起（表头 + 分隔行 + ≥1 数据行）----
+        # 2026-12-29：模型没按 TABLE: 写，整张表被当普通段落 →
+        # 读者看到 `<p>| 列1 | 列2 |</p>`。
+        if _is_md_table_row(s):
+            j = i
+            rows = [s]
+            while j < len(lines):
+                t = lines[j].strip()
+                if not t or not _is_md_table_row(t):
+                    break
+                rows.append(t)
+                j += 1
+            # 必须有分隔行（| --- | --- |）才认定是 markdown 表格
+            has_sep = any(RE_MD_TABLE_SEP.match(r) for r in rows[:2])
+            if has_sep:
+                head = _md_cells(rows[0])
+                body = [_md_cells(r) for r in rows[1:]
+                        if not RE_MD_TABLE_SEP.match(r)]
+                head = [c for c in head]
+                if head or body:
+                    _append_block({"type": "table",
+                                   "head": head, "rows": body})
+                i = j
+                continue
+            # 没有分隔行 → 不是 markdown 表格，退化为普通段落（逐行处理）
+            _append_block({"type": "p", "text": s})
             continue
 
         if in_table:
@@ -315,6 +370,21 @@ def parse_content(text: str) -> dict:
             continue
         if m := RE_FN.match(s):
             doc["footnotes"].append(m.group(1).strip()); continue
+
+        # ---- FIG 图块（2026-12-29）----
+        # `FIG 标题 | 类型 | 数据 | 来源`
+        if m := RE_FIG.match(s):
+            _append_block({"type": "fig",
+                           "title": m.group(1).strip(),
+                           "kind": m.group(2).strip(),
+                           "data": m.group(3).strip(),
+                           "source": m.group(4).strip()})
+            continue
+        # ---- 遗留的 `[图表：……]` 占位：绝不能当正文发出去 ----
+        # 2026-12-29 事故：5 处占位被原样推到读者眼前。
+        # 没有配图能力的稿件宁可丢掉占位，也不发空壳文字。
+        if RE_CHART_PLACEHOLDER.match(s):
+            continue
 
         if m := RE_H3.match(s):
             _append_block({"type": "h3", "text": m.group(1).strip()})
@@ -400,6 +470,21 @@ def _render_blocks(blocks: list[dict]) -> list[str]:
                              + "</tr>")
             parts.append("</tbody></table>")
             out.append("".join(parts))
+        elif t == "fig":
+            # FIG 块：画好的图挂在 img 上；没画出来就不输出（绝不发占位文字）
+            src = b.get("img") or ""
+            if not src:
+                continue
+            cap = b.get("title") or ""
+            alt = _html.escape(cap, quote=True)
+            out.append(
+                '<figure class="fig" style="margin:22px 0;text-align:center">'
+                f'<img src="{_html.escape(src, quote=True)}" alt="{alt}" '
+                'style="width:100%;display:block">'
+                + (f'<figcaption style="font-size:12px;color:#8a8f99;'
+                   f'margin-top:6px;text-align:left">{_inline(cap)}</figcaption>'
+                   if cap else "")
+                + "</figure>")
     return out
 
 

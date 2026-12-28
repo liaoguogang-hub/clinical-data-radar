@@ -25,8 +25,45 @@ from render import (parse_content, render_html, body_chars,
 from score import _client, _call_llm, _strip_think
 from factguard import check_facts, split_entity_tags, material_is_thin  # noqa: F401
 import claimcheck  # noqa: E402
+import charts  # noqa: E402   # 研报风格配图（2026-12-29）
 
 POSTS_DIR = ROOT / "posts"
+FIGS_DIR = POSTS_DIR / "figs"   # 配图落盘目录（随文章一起提交/上线）
+
+
+def _fig_src(path: Path) -> str:
+    """站点内相对路径：posts/YYYY/MM/DD/xx.html → ../../../../figs/xx.png"""
+    # 文章在 posts/Y/M/D/ 下，figs 在 posts/figs/ → 相对路径固定 4 层
+    return f"../../../../figs/{path.name}"
+
+
+def paint_figs(doc: dict, out_dir: Path | None = None) -> int:
+    """把 doc 里的 FIG 块画成图片，并把相对地址回填到块上。返回画成功的张数。
+
+    2026-12-29 事故：`[图表：……]` 占位从没被画成图，文字原样流到了读者眼前。
+    这里保证：写了 FIG 就一定有图；画不出来就整块删掉，不留空壳占位。
+    """
+    target_dir = Path(out_dir) if out_dir else FIGS_DIR
+
+    def _walk(blocks):
+        n = 0
+        for b in blocks or []:
+            if b.get("type") != "fig":
+                continue
+            if b.get("img"):
+                continue
+            path = charts.render_fig(b, target_dir)
+            if not path:
+                continue
+            b["img"] = _fig_src(Path(path))
+            n += 1
+        return n
+
+    n = 0
+    n += _walk(doc.get("loose") or [])
+    for sec in doc.get("sections") or []:
+        n += _walk(sec.get("blocks") or [])
+    return n
 
 
 # ============================================================
@@ -260,6 +297,18 @@ TABLE: 表头1 | 表头2
 单元格 | 单元格
 ENDTABLE
 
+FIG 图片标题 | 类型 | 数据 | 来源
+  （2026-12-29 新增：程序会把 FIG 画成研报风格配图。
+    类型只能是 timeline / compare / framework / card / bar 之一。
+    · timeline  数据写「日期 事件；日期 事件；…」
+    · compare   数据写「左列|右列；左1|右1；左2|右2」
+    · framework 数据写「层名：内容；层名：内容」
+    · card      数据写「键：值；键：值」
+    · bar       数据写「项目：数值；项目：数值」
+    来源写成「FDA公告｜2026-02」这种，会印在图上。）
+  ✅ `FIG FDA获批节点 | timeline | 2022-02 提交BLA；2024-04 FDA批准 | FDA公告`
+  每篇 2-3 张，放在相关小节后半段，不要堆在开头。
+
 BOX w 小标题 | 内容      （w=口径提示 g=正面 r=风险）
 ENDCARD 结语标题 | 结语内容
 CTA 一个具体可答的问题 | 一句给具体对象的转发理由
@@ -280,6 +329,27 @@ FN 1. 来源：xxx（机构｜日期）
   ✅ `ENDCARD 真正的看点 | 这不是一次普通的读出，而是赛道的分水岭。`
 
 - 正文里可用 `**加粗**` 强调关键数字
+
+# 写作风格（2026-12-29 起对齐瞪羚社 dengling-wechat-draft）
+
+## 版式（硬规则）
+- 结构固定：引题 3-4 段 → `## 01 句子式小标题`（9-33 字）→ `## 02 …` → `## 03 …`
+  → `ENDCARD 结语：…` → 风险提示。小节保持 3 个（与现有结构一致）。
+- **不要**写任何「关注」「星标」「点赞」「转发引导」式话术；**不要**出现「瞪羚社」署名。
+- 段落式叙述，**不用列表**（不要 `- ` / `1. ` 开头的正文行）。
+- 小标题颜色、正文字号、酒红主色由模板负责，你只管写标记文本。
+- 结尾风险提示不写进你这段（模板层统一加）。
+
+## 语言
+- 句长平均 ~55 字，**零感叹号**，几乎不用破折号（——）；
+  转折用「但/不过/同时/再」，**不用**「然而」「综上所述」「值得注意的是」。
+- 判断用「我们认为」「大概率」「可能」；原话引用用直引号 "…" 并紧跟解读。
+- 数据括注来源或口径（如「据 NMPA 公告」）。
+- 不确定的写「仍是假说」「以公告为准」，不要写成确定事实。
+
+## 图表规则（硬规则）
+- 表格必须用 `TABLE:` … `ENDTABLE` 标记，**禁止 markdown 竖线表格**（`| a | b |` 裸行）。
+- 配图只用 `FIG` 标记；**不要写 `[图表：……]` 这类方括号占位**（会被当作正文发出去）。
 
 # 内容规范
 
@@ -1142,6 +1212,13 @@ async def generate_one(client, eff: dict, plan_item: dict, material: str,
         if plan_item.get("below_threshold"):
             doc_ = dict(doc_)
             doc_["below_threshold"] = True
+        # 2026-12-29：落盘前把 FIG 块画成图片（画不出来就丢块，不发占位文字）
+        try:
+            n_fig = paint_figs(doc_)
+            if n_fig:
+                print(f"      配图：画了 {n_fig} 张")
+        except Exception as e:
+            print(f"      [figs] 画图异常（不影响成稿）: {type(e).__name__} {e}")
         html = render_html(doc_)
         idx = plan_item.get("_idx", 1)
         atype = plan_item.get("type", "event_report")
