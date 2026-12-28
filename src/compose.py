@@ -34,7 +34,7 @@ FIGS_DIR = POSTS_DIR / "figs"   # 配图落盘目录（随文章一起提交/上
 def _fig_src(path: Path) -> str:
     """站点内相对路径：posts/YYYY/MM/DD/xx.html → ../../../../figs/xx.png"""
     # 文章在 posts/Y/M/D/ 下，figs 在 posts/figs/ → 相对路径固定 4 层
-    return f"../../../../figs/{path.name}"
+    return f"../../../figs/{path.name}"
 
 
 def paint_figs(doc: dict, out_dir: Path | None = None) -> int:
