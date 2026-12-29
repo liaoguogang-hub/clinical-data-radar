@@ -1,0 +1,1005 @@
+{
+  "d06cade4f7181883": {
+    "id": "d06cade4f7181883",
+    "title": "吉利德Zendmya获FDA加速批准！新一代BCMA CAR-T落地R/R MM治疗",
+    "score": 7.0,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "positive_data",
+        "basis": "textual",
+        "confidence": 0.5,
+        "evidence": [
+          "疗效数据表述:客观缓解"
+        ],
+        "caveat": "标题只给出疗效数据，未明确表述是否达到主要终点；两者不可混为一谈"
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "positive_data",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "疗效数据表述:客观缓解"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：疗效数据积极（未明确是否达到终点）\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：疗效数据表述:客观缓解",
+    "registry": {
+      "best": {
+        "nct": "NCT06413498",
+        "title": "A Study Comparing Anitocabtagene Autoleucel to Standard of Care Therapy in Participants With Relapsed/ Refractory Multiple Myeloma",
+        "official_title": "A Phase 3, Randomized, Open-Label Study to Compare the Efficacy and Safety of Anitocabtagene Autoleucel Versus Standard of Care Therapy in Participants With Relapsed/Refractory Multiple Myeloma",
+        "acronym": "iMMagine-3",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Kite, A Gilead Company",
+        "conditions": [
+          "Multiple Myeloma"
+        ],
+        "interventions": [
+          "Anitocabtagene Autoleucel",
+          "Cyclophosphamide",
+          "Fludarabine",
+          "Pomalidomide",
+          "Bortezomib",
+          "Dexamethasone",
+          "Daratumumab",
+          "Carfilzomib"
+        ],
+        "primary_outcomes": [
+          "Progression-Free Survival (PFS)",
+          "Minimal Residual Disease (MRD) Complete Response (CR) Rate at 9 Months"
+        ],
+        "enrollment": 452,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2024-08-23",
+        "primary_completion": "2028-07",
+        "completion": "2031-07",
+        "last_update": "2026-07-29",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "United States",
+          "Australia",
+          "Austria",
+          "Belgium",
+          "Canada",
+          "Czechia",
+          "France",
+          "Germany",
+          "Italy",
+          "Japan",
+          "Netherlands",
+          "Poland"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT06413498",
+          "title": "A Study Comparing Anitocabtagene Autoleucel to Standard of Care Therapy in Participants With Relapsed/ Refractory Multiple Myeloma",
+          "official_title": "A Phase 3, Randomized, Open-Label Study to Compare the Efficacy and Safety of Anitocabtagene Autoleucel Versus Standard of Care Therapy in Participants With Relapsed/Refractory Multiple Myeloma",
+          "acronym": "iMMagine-3",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Kite, A Gilead Company",
+          "conditions": [
+            "Multiple Myeloma"
+          ],
+          "interventions": [
+            "Anitocabtagene Autoleucel",
+            "Cyclophosphamide",
+            "Fludarabine",
+            "Pomalidomide",
+            "Bortezomib",
+            "Dexamethasone",
+            "Daratumumab",
+            "Carfilzomib"
+          ],
+          "primary_outcomes": [
+            "Progression-Free Survival (PFS)",
+            "Minimal Residual Disease (MRD) Complete Response (CR) Rate at 9 Months"
+          ],
+          "enrollment": 452,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2024-08-23",
+          "primary_completion": "2028-07",
+          "completion": "2031-07",
+          "last_update": "2026-07-29",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Australia",
+            "Austria",
+            "Belgium",
+            "Canada",
+            "Czechia",
+            "France",
+            "Germany",
+            "Italy",
+            "Japan",
+            "Netherlands",
+            "Poland"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07903506",
+          "title": "To Evaluate Safety and Efficacy of Anitocabtagene Autoleucel Versus Autologous Stem Cell Transplant in Newly Diagnosed Multiple Myeloma",
+          "official_title": "A Phase 3, Randomized, Open-Label, Multicenter Trial to Evaluate the Safety and Efficacy of Anitocabtagene Autoleucel Versus Autologous Stem Cell Transplant Following Isatuximab, Lenalidomide, Bortezomib, and Dexamethasone Induction in Participants With Newly Diagnosed Multiple Myeloma",
+          "acronym": "iMMagine-6",
+          "status": "NOT_YET_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Kite, A Gilead Company",
+          "conditions": [
+            "Newly Diagnosed Multiple Myeloma"
+          ],
+          "interventions": [
+            "Anitocabtagene Autoleucel",
+            "Isatuximab",
+            "Bortezomib",
+            "Lenalidomide",
+            "Dexamethasone",
+            "Fludarabine",
+            "Cyclophosphamide",
+            "Melphalan"
+          ],
+          "primary_outcomes": [
+            "Minimal Residual Disease (MRD)-Negative Complete Response (CR) or Stringent CR (sCR) Rate at 12 Months",
+            "Progression-Free Survival (PFS)"
+          ],
+          "enrollment": 750,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2027-02",
+          "primary_completion": "2039-03",
+          "completion": "2042-03",
+          "last_update": "2026-11-16",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07887672",
+          "title": "A Trial to Evaluate Safety and Efficacy of Anitocabtagene Autoleucel Versus Standard of Care in Newly Diagnosed Multiple Myeloma",
+          "official_title": "A Phase 3, Randomized, Open-label, Multicenter Trial to Evaluate the Safety and Efficacy of Quadruplet Induction Followed by Anitocabtagene Autoleucel Versus Standard of Care Therapy in Participants With Newly Diagnosed Multiple Myeloma Who Are Not Eligible for Autologous Stem Cell Transplant",
+          "acronym": "iMMagine-4",
+          "status": "NOT_YET_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Kite, A Gilead Company",
+          "conditions": [
+            "Newly Diagnosed Multiple Myeloma"
+          ],
+          "interventions": [
+            "Anitocabtagene autoleucel",
+            "Daratumumab",
+            "Bortezomib",
+            "Lenalidomide",
+            "Dexamethasone",
+            "Fludarabine",
+            "Cyclophosphamide"
+          ],
+          "primary_outcomes": [
+            "Minimal Residual Disease (MRD)-Negative Complete Response (CR) or Stringent CR (sCR) Rate at 12 Months",
+            "Progression-Free Survival (PFS)"
+          ],
+          "enrollment": 600,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2027-01",
+          "primary_completion": "2042-02",
+          "completion": "2042-02",
+          "last_update": "2026-12-28",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "Australia"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "Anitocabtagene",
+          "autoleucel",
+          "Anito-cel",
+          "HCXT-2001"
+        ],
+        "sponsor": [
+          "摩熵医药",
+          "据摩熵医药",
+          "复星医药",
+          "翰森制药集团"
+        ],
+        "sponsor_en": [
+          "摩熵医药",
+          "据摩熵医药",
+          "Fosun",
+          "Hansoh"
+        ]
+      },
+      "note": ""
+    }
+  },
+  "244095bd5ab04982": {
+    "id": "244095bd5ab04982",
+    "title": "首个 mRNA 细胞内蛋白替代疗法注册研究顶线阳性",
+    "score": 6.8,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "9ff4cd5a0c150ee5": {
+    "id": "9ff4cd5a0c150ee5",
+    "title": "信达生物眼科新药IBI302上市申请获CDE受理，全球首个抗VEGF/补体双靶点药物剑指nAMD长期治疗",
+    "score": 8.2,
+    "channel": "china",
+    "verdict": {
+      "textual": {
+        "verdict": "met",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "达到表述:达到主要终点"
+        ]
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "met",
+      "basis": "textual",
+      "confidence": 0.75,
+      "evidence": [
+        "达到表述:达到主要终点"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.75\n证据：达到表述:达到主要终点",
+    "registry": {
+      "best": {
+        "nct": "NCT05972473",
+        "title": "A Study to Evaluate the Efficacy and Safety of IBI302 in Subjects With nAMD",
+        "official_title": "A Phase 3, Randomized, Double-masked, Active-Controlled Study to Evaluate the Efficacy and Safety of Intravitreal IBI302(Efdamrofusp Alfa) in Subjects With Neovascular Age-Related Macular Degeneration",
+        "acronym": "",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Innovent Biologics (Suzhou) Co. Ltd.",
+        "conditions": [
+          "Neovascular Age-related Macular Degeneration"
+        ],
+        "interventions": [
+          "Aflibercept Ophthalmic",
+          "IBI302"
+        ],
+        "primary_outcomes": [
+          "Mean change from baseline in Best corrected visual acuity ( BCVA ) in the study eye."
+        ],
+        "enrollment": 600,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2023-09-21",
+        "primary_completion": "2027-02-28",
+        "completion": "2027-04-30",
+        "last_update": "2025-03-13",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "China"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT05972473",
+          "title": "A Study to Evaluate the Efficacy and Safety of IBI302 in Subjects With nAMD",
+          "official_title": "A Phase 3, Randomized, Double-masked, Active-Controlled Study to Evaluate the Efficacy and Safety of Intravitreal IBI302(Efdamrofusp Alfa) in Subjects With Neovascular Age-Related Macular Degeneration",
+          "acronym": "",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Innovent Biologics (Suzhou) Co. Ltd.",
+          "conditions": [
+            "Neovascular Age-related Macular Degeneration"
+          ],
+          "interventions": [
+            "Aflibercept Ophthalmic",
+            "IBI302"
+          ],
+          "primary_outcomes": [
+            "Mean change from baseline in Best corrected visual acuity ( BCVA ) in the study eye."
+          ],
+          "enrollment": 600,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2023-09-21",
+          "primary_completion": "2027-02-28",
+          "completion": "2027-04-30",
+          "last_update": "2025-03-13",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT04820452",
+          "title": "A Study of IBI302 in Patients With nAMD",
+          "official_title": "A Multi-center, Randomized, Double-blind, Active-controlled Phase II Study to Evaluate the Efficacy and Safety of IBI302 in Subjects With Neovascular Age-related Macular Degeneration",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Innovent Biologics (Suzhou) Co. Ltd.",
+          "conditions": [
+            "Neovascular Age-related Macular Degeneration"
+          ],
+          "interventions": [
+            "Low dose IBI302",
+            "High dose IBI302",
+            "Aflibercept"
+          ],
+          "primary_outcomes": [
+            "The visual efficacy of IBI302"
+          ],
+          "enrollment": 231,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2021-04-28",
+          "primary_completion": "2023-01-13",
+          "completion": "2023-01-13",
+          "last_update": "2024-11-18",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT05403749",
+          "title": "A Study of Longer Interval of IVT IBI302 in Subjects With nAMD",
+          "official_title": "A Multi-center, Randomized, Double-masked, Active-controlled Study to Evaluate the Longer Interval of Intravitreal (IVT) Injection of IBI302 in Subjects With Neovascular Age-related Macular Degeneration (nAMD)",
+          "acronym": "",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Innovent Biologics (Suzhou) Co. Ltd.",
+          "conditions": [
+            "Neovascular Age-related Macular Degeneration"
+          ],
+          "interventions": [
+            "dose 1 IBI302",
+            "Aflibercept",
+            "dose 2 IBI302"
+          ],
+          "primary_outcomes": [
+            "Change of BCVA from baseline"
+          ],
+          "enrollment": 132,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2022-06-29",
+          "primary_completion": "2024-05-13",
+          "completion": "2024-05-13",
+          "last_update": "2024-06-28",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [
+          "NCT05972473"
+        ],
+        "drug": [
+          "IBI302",
+          "IBI354"
+        ],
+        "sponsor": [
+          "信达生物",
+          "药据摩熵医药",
+          "摩熵医药",
+          "是信达生物"
+        ],
+        "sponsor_en": [
+          "Innovent",
+          "药据摩熵医药",
+          "摩熵医药",
+          "Innovent"
+        ]
+      },
+      "note": ""
+    }
+  },
+  "fa7660266c8ca9e2": {
+    "id": "fa7660266c8ca9e2",
+    "title": "2026年代谢、血脂与肾病Ⅲ期盘点：体重降幅25.0%、Lp(a)降78%与eGFR斜率差值+4.5",
+    "score": 7.3,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "missed",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "未达到表述:无效"
+        ]
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "missed",
+      "basis": "textual",
+      "confidence": 0.75,
+      "evidence": [
+        "未达到表述:无效"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.75\n证据：未达到表述:无效",
+    "registry": {
+      "best": {
+        "nct": "NCT05931367",
+        "title": "A Study of Retatrutide (LY3437943) Once Weekly in Participants Who Have Obesity or Overweight and Osteoarthritis of the Knee",
+        "official_title": "A Phase 3 Study to Investigate the Efficacy and Safety of LY3437943 Once Weekly in Participants Who Have Obesity or Overweight and Osteoarthritis of the Knee: A Randomized, Double-Blind, Placebo-Controlled Trial",
+        "acronym": "TRIUMPH-4",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Eli Lilly and Company",
+        "conditions": [
+          "Obesity",
+          "Overweight",
+          "Osteo Arthritis Knee"
+        ],
+        "interventions": [
+          "Retatrutide",
+          "Placebo"
+        ],
+        "primary_outcomes": [
+          "Change From Baseline in the Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) Pain Subscale Score at Week 68",
+          "Percent Change From Baseline in Body Weight"
+        ],
+        "enrollment": 445,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2023-08-01",
+        "primary_completion": "2025-11-14",
+        "completion": "2025-11-14",
+        "last_update": "2026-12-09",
+        "results_first_post": "2026-12-09",
+        "has_results": true,
+        "countries": [
+          "United States",
+          "Australia",
+          "Canada",
+          "Mexico",
+          "Spain",
+          "United Kingdom"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT05931367",
+          "title": "A Study of Retatrutide (LY3437943) Once Weekly in Participants Who Have Obesity or Overweight and Osteoarthritis of the Knee",
+          "official_title": "A Phase 3 Study to Investigate the Efficacy and Safety of LY3437943 Once Weekly in Participants Who Have Obesity or Overweight and Osteoarthritis of the Knee: A Randomized, Double-Blind, Placebo-Controlled Trial",
+          "acronym": "TRIUMPH-4",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Eli Lilly and Company",
+          "conditions": [
+            "Obesity",
+            "Overweight",
+            "Osteo Arthritis Knee"
+          ],
+          "interventions": [
+            "Retatrutide",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Change From Baseline in the Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) Pain Subscale Score at Week 68",
+            "Percent Change From Baseline in Body Weight"
+          ],
+          "enrollment": 445,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2023-08-01",
+          "primary_completion": "2025-11-14",
+          "completion": "2025-11-14",
+          "last_update": "2026-12-09",
+          "results_first_post": "2026-12-09",
+          "has_results": true,
+          "countries": [
+            "United States",
+            "Australia",
+            "Canada",
+            "Mexico",
+            "Spain",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT05929066",
+          "title": "A Study of Retatrutide (LY3437943) in Participants Who Have Obesity or Overweight",
+          "official_title": "A Master Protocol to Investigate the Efficacy and Safety of LY3437943 Once Weekly in Participants Without Type 2 Diabetes Who Have Obesity or Overweight: A Randomized, Double-Blind, Placebo-Controlled Trial (TRIUMPH-1)",
+          "acronym": "TRIUMPH-1",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Eli Lilly and Company",
+          "conditions": [
+            "Obesity",
+            "Overweight",
+            "Osteoarthritis, Knee",
+            "Obstructive Sleep Apnea"
+          ],
+          "interventions": [
+            "Retatrutide",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Percent Change From Baseline in Body Weight",
+            "Change from Baseline in Apnea-Hypopnea Index (AHI) Events Per Hour for GSA1 Subset",
+            "Change from Baseline in the Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) Pain Subscale Score for GOA1 Subset",
+            "Percent Change from Baseline in Body Weight in Participants in Extension Subset"
+          ],
+          "enrollment": 2335,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2023-07-10",
+          "primary_completion": "2026-04-06",
+          "completion": "2026-04-30",
+          "last_update": "2026-08-21",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Australia",
+            "Brazil",
+            "Canada",
+            "Hungary",
+            "India",
+            "Mexico",
+            "Poland",
+            "Puerto Rico",
+            "Romania",
+            "Spain",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06859268",
+          "title": "A Study of Retatrutide (LY3437943) in the Maintenance of Weight Reduction in Individuals With Obesity",
+          "official_title": "A Phase 3b, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate Retatrutide Treatment in the Maintenance of Weight Reduction in Individuals With Obesity",
+          "acronym": "TRIUMPH-6",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Eli Lilly and Company",
+          "conditions": [
+            "Obesity"
+          ],
+          "interventions": [
+            "Retatrutide",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Percent Change from Baseline in Body Weight"
+          ],
+          "enrollment": 643,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2025-03-05",
+          "primary_completion": "2028-04",
+          "completion": "2028-04",
+          "last_update": "2026-03-03",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Canada",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [
+          "NCT04023552"
+        ],
+        "drug": [
+          "Retatrutide",
+          "Pelacarsen",
+          "Sibeprenlimab",
+          "Ravulizumab"
+        ],
+        "sponsor": [
+          "个试验的生物",
+          "州赫吉亚生物",
+          "大睿生物医药",
+          "上海舶望制药"
+        ],
+        "sponsor_en": [
+          "个试验的生物",
+          "州赫吉亚生物",
+          "大睿生物医药",
+          "上海舶望制药"
+        ]
+      },
+      "note": "注册库命中的试验适应症与新闻标题不一致（首选 NCT05931367），写入前需确认是否同一适应症"
+    }
+  },
+  "ce8606f68bef71fd": {
+    "id": "ce8606f68bef71fd",
+    "title": "2026年热门临床试验及相关进展：全球重磅研究的临床证据与开发启示",
+    "score": 7.4,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "missed",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "未达到表述:主要终点未达"
+        ]
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "missed",
+      "basis": "textual",
+      "confidence": 0.75,
+      "evidence": [
+        "未达到表述:主要终点未达"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.75\n证据：未达到表述:主要终点未达",
+    "registry": {
+      "best": {
+        "nct": "NCT05931367",
+        "title": "A Study of Retatrutide (LY3437943) Once Weekly in Participants Who Have Obesity or Overweight and Osteoarthritis of the Knee",
+        "official_title": "A Phase 3 Study to Investigate the Efficacy and Safety of LY3437943 Once Weekly in Participants Who Have Obesity or Overweight and Osteoarthritis of the Knee: A Randomized, Double-Blind, Placebo-Controlled Trial",
+        "acronym": "TRIUMPH-4",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Eli Lilly and Company",
+        "conditions": [
+          "Obesity",
+          "Overweight",
+          "Osteo Arthritis Knee"
+        ],
+        "interventions": [
+          "Retatrutide",
+          "Placebo"
+        ],
+        "primary_outcomes": [
+          "Change From Baseline in the Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) Pain Subscale Score at Week 68",
+          "Percent Change From Baseline in Body Weight"
+        ],
+        "enrollment": 445,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2023-08-01",
+        "primary_completion": "2025-11-14",
+        "completion": "2025-11-14",
+        "last_update": "2026-12-09",
+        "results_first_post": "2026-12-09",
+        "has_results": true,
+        "countries": [
+          "United States",
+          "Australia",
+          "Canada",
+          "Mexico",
+          "Spain",
+          "United Kingdom"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT05931367",
+          "title": "A Study of Retatrutide (LY3437943) Once Weekly in Participants Who Have Obesity or Overweight and Osteoarthritis of the Knee",
+          "official_title": "A Phase 3 Study to Investigate the Efficacy and Safety of LY3437943 Once Weekly in Participants Who Have Obesity or Overweight and Osteoarthritis of the Knee: A Randomized, Double-Blind, Placebo-Controlled Trial",
+          "acronym": "TRIUMPH-4",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Eli Lilly and Company",
+          "conditions": [
+            "Obesity",
+            "Overweight",
+            "Osteo Arthritis Knee"
+          ],
+          "interventions": [
+            "Retatrutide",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Change From Baseline in the Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) Pain Subscale Score at Week 68",
+            "Percent Change From Baseline in Body Weight"
+          ],
+          "enrollment": 445,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2023-08-01",
+          "primary_completion": "2025-11-14",
+          "completion": "2025-11-14",
+          "last_update": "2026-12-09",
+          "results_first_post": "2026-12-09",
+          "has_results": true,
+          "countries": [
+            "United States",
+            "Australia",
+            "Canada",
+            "Mexico",
+            "Spain",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT05929066",
+          "title": "A Study of Retatrutide (LY3437943) in Participants Who Have Obesity or Overweight",
+          "official_title": "A Master Protocol to Investigate the Efficacy and Safety of LY3437943 Once Weekly in Participants Without Type 2 Diabetes Who Have Obesity or Overweight: A Randomized, Double-Blind, Placebo-Controlled Trial (TRIUMPH-1)",
+          "acronym": "TRIUMPH-1",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Eli Lilly and Company",
+          "conditions": [
+            "Obesity",
+            "Overweight",
+            "Osteoarthritis, Knee",
+            "Obstructive Sleep Apnea"
+          ],
+          "interventions": [
+            "Retatrutide",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Percent Change From Baseline in Body Weight",
+            "Change from Baseline in Apnea-Hypopnea Index (AHI) Events Per Hour for GSA1 Subset",
+            "Change from Baseline in the Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) Pain Subscale Score for GOA1 Subset",
+            "Percent Change from Baseline in Body Weight in Participants in Extension Subset"
+          ],
+          "enrollment": 2335,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2023-07-10",
+          "primary_completion": "2026-04-06",
+          "completion": "2026-04-30",
+          "last_update": "2026-08-21",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Australia",
+            "Brazil",
+            "Canada",
+            "Hungary",
+            "India",
+            "Mexico",
+            "Poland",
+            "Puerto Rico",
+            "Romania",
+            "Spain",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06859268",
+          "title": "A Study of Retatrutide (LY3437943) in the Maintenance of Weight Reduction in Individuals With Obesity",
+          "official_title": "A Phase 3b, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate Retatrutide Treatment in the Maintenance of Weight Reduction in Individuals With Obesity",
+          "acronym": "TRIUMPH-6",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Eli Lilly and Company",
+          "conditions": [
+            "Obesity"
+          ],
+          "interventions": [
+            "Retatrutide",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Percent Change from Baseline in Body Weight"
+          ],
+          "enrollment": 643,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2025-03-05",
+          "primary_completion": "2028-04",
+          "completion": "2028-04",
+          "last_update": "2026-03-03",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Canada",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [
+          "NCT04023552",
+          "NCT07100080",
+          "NCT06382116",
+          "NCT07717411",
+          "NCT07169578"
+        ],
+        "drug": [
+          "Retatrutide",
+          "Pelacarsen",
+          "Sibeprenlimab",
+          "Ravulizumab"
+        ],
+        "sponsor": [
+          "康方生物",
+          "白影像及生物",
+          "科伦博泰生物",
+          "医药股份"
+        ],
+        "sponsor_en": [
+          "Akeso",
+          "白影像及生物",
+          "科伦博泰生物",
+          "医药股份"
+        ]
+      },
+      "note": ""
+    }
+  }
+}
