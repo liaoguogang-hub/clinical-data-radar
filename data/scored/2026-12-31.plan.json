@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-31",
+  "count": 3,
+  "plan": [
+    {
+      "type": "landscape",
+      "cluster_key": "target:glp-1r",
+      "lead_id": "fa7660266c8ca9e2",
+      "title": "2026年代谢、血脂与肾病Ⅲ期盘点：体重降幅25.0%、Lp(a)降78%与eGFR斜率差值+4.5",
+      "score": 6.1,
+      "channel": "global",
+      "member_ids": [
+        "fa7660266c8ca9e2"
+      ],
+      "members": [
+        {
+          "title": "2026年代谢、血脂与肾病Ⅲ期盘点：体重降幅25.0%、Lp(a)降78%与eGFR斜率差值+4.5",
+          "url": "https://www.pharnexcloud.com/zixun/sd_411892",
+          "score": 6.1,
+          "reasoning": "以十项 2026 年 Ⅲ 期读出为样本做横向盘点，含减重 Ⅲ 期的疗效数字、\"Lp(a) 降低但未改善主要心血管终点\"的中性/失败结论以及 IgA 肾病 eGFR 斜率差值，属有实质终点结论的横向综述（含一项未达主要终点），但大部分为疗效数字而非统计结论，且同一估计量口径不一致。"
+        }
+      ],
+      "reasoning": "以十项 2026 年 Ⅲ 期读出为样本做横向盘点，含减重 Ⅲ 期的疗效数字、\"Lp(a) 降低但未改善主要心血管终点\"的中性/失败结论以及 IgA 肾病 eGFR 斜率差值，属有实质终点结论的横向综述（含一项未达主要终点），但大部分为疗效数字而非统计结论，且同一估计量口径不一致。",
+      "verify_todo": [
+        "各读出的试验名称、登记号、终点定义与统计结论原文",
+        "Lp(a) 药物具体品种与是否正式宣布未达主要终点",
+        "Retatrutide 体重降幅不同估计量的口径差异",
+        "IgA 肾病两项试验的 eGFR 斜率是否为共同主要终点"
+      ],
+      "flags": [
+        "failed",
+        "surrogate"
+      ],
+      "endpoint_verdict": "partial",
+      "_idx": 1
+    },
+    {
+      "type": "readout",
+      "cluster_key": "drug:ivosidenib",
+      "lead_id": "317fce0806d08590",
+      "title": "NEJM：两年无事件生存率从35%升至74%！一款口服药有望改写IDH1突变白血病治疗格局",
+      "score": 7.8,
+      "channel": "global",
+      "member_ids": [
+        "317fce0806d08590"
+      ],
+      "members": [
+        {
+          "title": "NEJM：两年无事件生存率从35%升至74%！一款口服药有望改写IDH1突变白血病治疗格局",
+          "url": "http://news.bioon.com/article/b4119e0076d5.html",
+          "score": 7.8,
+          "reasoning": "NEJM发表的Ⅲ期双盲随机试验涉及487例患者，并明确报告无事件生存期和总生存期显著改善，属于高成熟度且可影响治疗路径的统计结论。依据是随机对照分析的统计结论及会议发表，而非单纯疗效数字；元数据发布日期未知，但正文标示为2026年12月30日。"
+        }
+      ],
+      "reasoning": "NEJM发表的Ⅲ期双盲随机试验涉及487例患者，并明确报告无事件生存期和总生存期显著改善，属于高成熟度且可影响治疗路径的统计结论。依据是随机对照分析的统计结论及会议发表，而非单纯疗效数字；元数据发布日期未知，但正文标示为2026年12月30日。",
+      "verify_todo": [
+        "核实主要终点分析的p值、置信区间、预设检验顺序及数据截止日期",
+        "核实总生存期结果是否达到预设统计阈值",
+        "核实亚组结果与安全性数据"
+      ],
+      "flags": [
+        "met"
+      ],
+      "endpoint_verdict": "met",
+      "_idx": 2
+    },
+    {
+      "type": "milestone",
+      "cluster_key": "drug:intismeran-autogene",
+      "lead_id": "6fcb485dace303d3",
+      "title": "Merck, Moderna could get first mRNA cancer vaccine approval next summer",
+      "score": 6.0,
+      "channel": "global",
+      "member_ids": [
+        "6fcb485dace303d3"
+      ],
+      "members": [
+        {
+          "title": "Merck, Moderna could get first mRNA cancer vaccine approval next summer",
+          "url": "https://endpoints.news/merck-moderna-could-get-first-mrna-cancer-vaccine-approval-next-summer/",
+          "score": 6.0,
+          "reasoning": "注册申报获优先审评属于关键监管节点，且若获批可能成为首个获批的mRNA癌症疫苗，值得追踪。依据是监管状态与公司/媒体披露，并非新的疗效统计结论；条目已超过7天，需降低时效性影响。"
+        }
+      ],
+      "reasoning": "注册申报获优先审评属于关键监管节点，且若获批可能成为首个获批的mRNA癌症疫苗，值得追踪。依据是监管状态与公司/媒体披露，并非新的疗效统计结论；条目已超过7天，需降低时效性影响。",
+      "verify_todo": [
+        "核实FDA是否已正式受理申请及优先审评公告原文",
+        "核实支持申请的关键Ⅲ期试验名称、主要终点和统计结果",
+        "核实PDUFA日期及适应证范围"
+      ],
+      "flags": [
+        "stale"
+      ],
+      "endpoint_verdict": "none",
+      "_idx": 3
+    }
+  ]
+}

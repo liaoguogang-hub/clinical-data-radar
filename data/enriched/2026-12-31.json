@@ -1,0 +1,556 @@
+{
+  "317fce0806d08590": {
+    "id": "317fce0806d08590",
+    "title": "NEJM：两年无事件生存率从35%升至74%！一款口服药有望改写IDH1突变白血病治疗格局",
+    "score": 7.8,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "met",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "达到表述:显著延长"
+        ]
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "met",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "达到表述:显著延长"
+      ],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：达到表述:显著延长",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [
+          "权均属于生物",
+          "户都在用生物"
+        ],
+        "sponsor_en": [
+          "权均属于生物",
+          "户都在用生物"
+        ]
+      },
+      "note": "注册库无法定位：抽到的检索词只有未映射的中文主体（权均属于生物、户都在用生物）。CT.gov 不收录中文公司名，需要补映射表或改用中国注册库。"
+    }
+  },
+  "6a64dfb451763c59": {
+    "id": "6a64dfb451763c59",
+    "title": "沙特FDA批准IASO Bio全球首款全人源BCMA靶向CAR-T疗法FUCASO【AI生成】",
+    "score": 6.0,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": "未能从标题抽出可检索的药名/公司名/NCT号"
+    }
+  },
+  "6fcb485dace303d3": {
+    "id": "6fcb485dace303d3",
+    "title": "Merck, Moderna could get first mRNA cancer vaccine approval next summer",
+    "score": 6.0,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {
+        "nct": "NCT03815058",
+        "title": "A Study to Evaluate the Efficacy and Safety of Autogene Cevumeran (RO7198457) in Combination With Pembrolizumab Versus Pembrolizumab Alone in Participants With Previously Untreated Advanced Melanoma.",
+        "official_title": "A Phase II, Open-Label, Multicenter, Randomized Study of the Efficacy and Safety of RO7198457 in Combination With Pembrolizumab Versus Pembrolizumab in Patients With Previously Untreated Advanced Melanoma",
+        "acronym": "IMCODE001",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE2",
+        "sponsor": "Genentech, Inc.",
+        "conditions": [
+          "Advanced Melanoma"
+        ],
+        "interventions": [
+          "Autogene cevumeran",
+          "Pembrolizumab"
+        ],
+        "primary_outcomes": [
+          "Progression-free Survival (PFS) According to Response Evaluation Criteria in Solid Tumors, Version 1.1 (RECIST v.1.1) After Randomization"
+        ],
+        "enrollment": 131,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2018-12-21",
+        "primary_completion": "2025-01-21",
+        "completion": "2025-01-21",
+        "last_update": "2026-01-30",
+        "results_first_post": "2026-01-30",
+        "has_results": true,
+        "countries": [
+          "United States",
+          "Australia",
+          "Belgium",
+          "Germany",
+          "Spain",
+          "United Kingdom"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT03815058",
+          "title": "A Study to Evaluate the Efficacy and Safety of Autogene Cevumeran (RO7198457) in Combination With Pembrolizumab Versus Pembrolizumab Alone in Participants With Previously Untreated Advanced Melanoma.",
+          "official_title": "A Phase II, Open-Label, Multicenter, Randomized Study of the Efficacy and Safety of RO7198457 in Combination With Pembrolizumab Versus Pembrolizumab in Patients With Previously Untreated Advanced Melanoma",
+          "acronym": "IMCODE001",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Genentech, Inc.",
+          "conditions": [
+            "Advanced Melanoma"
+          ],
+          "interventions": [
+            "Autogene cevumeran",
+            "Pembrolizumab"
+          ],
+          "primary_outcomes": [
+            "Progression-free Survival (PFS) According to Response Evaluation Criteria in Solid Tumors, Version 1.1 (RECIST v.1.1) After Randomization"
+          ],
+          "enrollment": 131,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2018-12-21",
+          "primary_completion": "2025-01-21",
+          "completion": "2025-01-21",
+          "last_update": "2026-01-30",
+          "results_first_post": "2026-01-30",
+          "has_results": true,
+          "countries": [
+            "United States",
+            "Australia",
+            "Belgium",
+            "Germany",
+            "Spain",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06077760",
+          "title": "A Study of Intismeran Autogene (V940) Plus Pembrolizumab (MK-3475) Versus Placebo Plus Pembrolizumab in Participants With Non-small Cell Lung Cancer (V940-002)",
+          "official_title": "A Phase 3, Randomized, Double-blind, Placebo- and Active-Comparator-Controlled Clinical Study of Adjuvant V940 (mRNA-4157) Plus Pembrolizumab Versus Adjuvant Placebo Plus Pembrolizumab in Participants With Resected Stage II, IIIA, IIIB (N2) Non-small Cell Lung Cancer (INTerpath-002)",
+          "acronym": "INTerpath-002",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Merck Sharp & Dohme LLC",
+          "conditions": [
+            "Non-small Cell Lung Cancer"
+          ],
+          "interventions": [
+            "Intismeran autogene",
+            "Pembrolizumab",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Disease- Free Survival (DFS)"
+          ],
+          "enrollment": 868,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2023-12-06",
+          "primary_completion": "2030-06-25",
+          "completion": "2035-12-21",
+          "last_update": "2026-11-17",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Argentina",
+            "Australia",
+            "Belgium",
+            "Brazil",
+            "Canada",
+            "Chile",
+            "Costa Rica",
+            "Czechia",
+            "Denmark",
+            "Estonia",
+            "Finland"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07513376",
+          "title": "A Clinical Trial of Adjuvant Intismeran (V940) With or Without Pembrolizumab Coformulated With Berahyaluronidase Alfa (MK-3475A) in High-Risk Stage I Non-Small Cell Lung Cancer (V940-014)",
+          "official_title": "A Phase 3, Randomized, Placebo-Controlled Study of Adjuvant Intismeran Autogene Plus Subcutaneous Pembrolizumab and Berahyaluronidase Alfa (MK-3475A) or Intismeran Autogene Monotherapy Versus Placebo in Participants With Completely Resected High-Risk Stage I Non-Small Cell Lung Cancer (INTerpath-014)",
+          "acronym": "INTerpath-014",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Merck Sharp & Dohme LLC",
+          "conditions": [
+            "Non-small Cell Lung Cancer"
+          ],
+          "interventions": [
+            "Intismeran",
+            "Pembrolizumab coformulated with berahyaluronidase alfa",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Disease-Free Survival (DFS) as Assessed by Blinded Independent Central Review (BICR) in Participants With Nonsquamous Non-Small Cell Lung Cancer (NSCLC) in Arm A and Arm C"
+          ],
+          "enrollment": 876,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2026-05-04",
+          "primary_completion": "2034-08-22",
+          "completion": "2038-05-11",
+          "last_update": "2026-12-17",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Australia",
+            "Brazil",
+            "Canada",
+            "Chile",
+            "Colombia",
+            "France",
+            "Germany",
+            "Greece",
+            "Hungary",
+            "Israel",
+            "Italy"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "autogene"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  },
+  "fa7660266c8ca9e2": {
+    "id": "fa7660266c8ca9e2",
+    "title": "2026年代谢、血脂与肾病Ⅲ期盘点：体重降幅25.0%、Lp(a)降78%与eGFR斜率差值+4.5",
+    "score": 6.1,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "missed",
+        "basis": "textual",
+        "confidence": 0.75,
+        "evidence": [
+          "未达到表述:无效"
+        ]
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "missed",
+      "basis": "textual",
+      "confidence": 0.75,
+      "evidence": [
+        "未达到表述:无效"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：未达到主要终点\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.75\n证据：未达到表述:无效",
+    "registry": {
+      "best": {
+        "nct": "NCT05931367",
+        "title": "A Study of Retatrutide (LY3437943) Once Weekly in Participants Who Have Obesity or Overweight and Osteoarthritis of the Knee",
+        "official_title": "A Phase 3 Study to Investigate the Efficacy and Safety of LY3437943 Once Weekly in Participants Who Have Obesity or Overweight and Osteoarthritis of the Knee: A Randomized, Double-Blind, Placebo-Controlled Trial",
+        "acronym": "TRIUMPH-4",
+        "status": "COMPLETED",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Eli Lilly and Company",
+        "conditions": [
+          "Obesity",
+          "Overweight",
+          "Osteo Arthritis Knee"
+        ],
+        "interventions": [
+          "Retatrutide",
+          "Placebo"
+        ],
+        "primary_outcomes": [
+          "Change From Baseline in the Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) Pain Subscale Score at Week 68",
+          "Percent Change From Baseline in Body Weight"
+        ],
+        "enrollment": 445,
+        "enrollment_type": "ACTUAL",
+        "start_date": "2023-08-01",
+        "primary_completion": "2025-11-14",
+        "completion": "2025-11-14",
+        "last_update": "2026-12-09",
+        "results_first_post": "2026-12-09",
+        "has_results": true,
+        "countries": [
+          "United States",
+          "Australia",
+          "Canada",
+          "Mexico",
+          "Spain",
+          "United Kingdom"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT05931367",
+          "title": "A Study of Retatrutide (LY3437943) Once Weekly in Participants Who Have Obesity or Overweight and Osteoarthritis of the Knee",
+          "official_title": "A Phase 3 Study to Investigate the Efficacy and Safety of LY3437943 Once Weekly in Participants Who Have Obesity or Overweight and Osteoarthritis of the Knee: A Randomized, Double-Blind, Placebo-Controlled Trial",
+          "acronym": "TRIUMPH-4",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Eli Lilly and Company",
+          "conditions": [
+            "Obesity",
+            "Overweight",
+            "Osteo Arthritis Knee"
+          ],
+          "interventions": [
+            "Retatrutide",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Change From Baseline in the Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) Pain Subscale Score at Week 68",
+            "Percent Change From Baseline in Body Weight"
+          ],
+          "enrollment": 445,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2023-08-01",
+          "primary_completion": "2025-11-14",
+          "completion": "2025-11-14",
+          "last_update": "2026-12-09",
+          "results_first_post": "2026-12-09",
+          "has_results": true,
+          "countries": [
+            "United States",
+            "Australia",
+            "Canada",
+            "Mexico",
+            "Spain",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT05929066",
+          "title": "A Study of Retatrutide (LY3437943) in Participants Who Have Obesity or Overweight",
+          "official_title": "A Master Protocol to Investigate the Efficacy and Safety of LY3437943 Once Weekly in Participants Without Type 2 Diabetes Who Have Obesity or Overweight: A Randomized, Double-Blind, Placebo-Controlled Trial (TRIUMPH-1)",
+          "acronym": "TRIUMPH-1",
+          "status": "COMPLETED",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Eli Lilly and Company",
+          "conditions": [
+            "Obesity",
+            "Overweight",
+            "Osteoarthritis, Knee",
+            "Obstructive Sleep Apnea"
+          ],
+          "interventions": [
+            "Retatrutide",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Percent Change From Baseline in Body Weight",
+            "Change from Baseline in Apnea-Hypopnea Index (AHI) Events Per Hour for GSA1 Subset",
+            "Change from Baseline in the Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) Pain Subscale Score for GOA1 Subset",
+            "Percent Change from Baseline in Body Weight in Participants in Extension Subset"
+          ],
+          "enrollment": 2335,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2023-07-10",
+          "primary_completion": "2026-04-06",
+          "completion": "2026-04-30",
+          "last_update": "2026-08-21",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Australia",
+            "Brazil",
+            "Canada",
+            "Hungary",
+            "India",
+            "Mexico",
+            "Poland",
+            "Puerto Rico",
+            "Romania",
+            "Spain",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT06859268",
+          "title": "A Study of Retatrutide (LY3437943) in the Maintenance of Weight Reduction in Individuals With Obesity",
+          "official_title": "A Phase 3b, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate Retatrutide Treatment in the Maintenance of Weight Reduction in Individuals With Obesity",
+          "acronym": "TRIUMPH-6",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Eli Lilly and Company",
+          "conditions": [
+            "Obesity"
+          ],
+          "interventions": [
+            "Retatrutide",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Percent Change from Baseline in Body Weight"
+          ],
+          "enrollment": 643,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2025-03-05",
+          "primary_completion": "2028-04",
+          "completion": "2028-04",
+          "last_update": "2026-03-03",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Canada",
+            "United Kingdom"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [
+          "NCT04023552"
+        ],
+        "drug": [
+          "Retatrutide",
+          "Pelacarsen",
+          "Sibeprenlimab",
+          "Ravulizumab"
+        ],
+        "sponsor": [
+          "个试验的生物",
+          "州赫吉亚生物",
+          "大睿生物医药",
+          "上海舶望制药"
+        ],
+        "sponsor_en": [
+          "个试验的生物",
+          "州赫吉亚生物",
+          "大睿生物医药",
+          "上海舶望制药"
+        ]
+      },
+      "note": "注册库命中的试验适应症与新闻标题不一致（首选 NCT05931367），写入前需确认是否同一适应症"
+    }
+  }
+}

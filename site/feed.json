@@ -1,59 +1,51 @@
 {
-  "date": "2026-12-30",
-  "count": 4,
+  "date": "2026-12-31",
+  "count": 3,
   "posts": [
     {
-      "rel": "2026/12/30/04-readout-244095bd.html",
-      "date": "2026-12-30",
-      "title": "24例mRNA蛋白替代顶线阳性，首个细胞内疗法",
-      "kicker": "临床数据",
-      "sub": "医药数据复核｜每周二、四更新。只写能查证的结论，每个数字都标出「已确认」与「待披露」。这篇把顶线结论、24例试验设计、统计信息与后续申报节点逐项拆开，读完可以判断这项结果到了哪一步。",
-      "hook": "2026年12月25日，mRNA细胞内蛋白替代疗法的注册研究以“顶线阳性”进入公众视野，样本只有24例。",
-      "chars": 2937,
-      "site_rel": "posts/2026/12/30/04-readout-244095bd.html",
-      "needs_review": false,
-      "problems": [],
+      "rel": "2026/12/31/03-milestone-6fcb485d.html",
+      "date": "2026-12-31",
+      "title": "mRNA癌症疫苗6月迎FDA审评节点",
+      "kicker": "监管进展",
+      "sub": "",
+      "hook": "",
+      "chars": 2916,
+      "site_rel": "posts/2026/12/31/03-milestone-6fcb485d.html",
+      "needs_review": true,
+      "problems": [
+        "HOOK 里的年份 [2027] 与素材发布日期 2026-12-22 不符。这是编造日期——必须用素材给出的发布日，查不到就写「未找到公开数据」。"
+      ],
       "below_threshold": false
     },
     {
-      "rel": "2026/12/30/03-readout-d06cade4.html",
-      "date": "2026-12-30",
-      "title": "多发性骨髓瘤新药获批，96%缓解率仍缺统计检验",
+      "rel": "2026/12/31/02-readout-317fce08.html",
+      "date": "2026-12-31",
+      "title": "IDH1 AML，74%两年无事件生存",
       "kicker": "临床数据",
-      "sub": "医药数据复核｜每周二、四更新。只写能查证的结论，每个数字都标出「已确认」与「待披露」。这篇复核区分吉利德公告、Ⅱ期疗效数据和随机Ⅲ期验证结果，说明Zendmya目前能确认什么、还不能确认什么。",
-      "hook": "2026年12月23日，PharnexCloud报道吉利德新一代BCMA CAR-T疗法Zendmya获得FDA加速批准。报道列出96%的客观缓解率，同时介绍117例患者的Ⅱ期研究读数。数字很亮眼，但Ⅱ期观察结果与随机Ⅲ期统计结论不能直接画上等号。",
-      "chars": 3201,
-      "site_rel": "posts/2026/12/30/03-readout-d06cade4.html",
-      "needs_review": false,
-      "problems": [],
+      "sub": "",
+      "hook": "",
+      "chars": 3210,
+      "site_rel": "posts/2026/12/31/02-readout-317fce08.html",
+      "needs_review": true,
+      "problems": [
+        "表格列数不一致：表头 5 列，有一行 1 列",
+        "表格列数不一致：表头 3 列，有一行 1 列"
+      ],
       "below_threshold": false
     },
     {
-      "rel": "2026/12/30/02-landscape-ce8606f6.html",
-      "date": "2026-12-30",
-      "title": "Ⅲ期试验盘点，Lp(a)降78%仍未改善结局",
-      "kicker": "临床数据｜赛道对比",
-      "sub": "医药数据复核｜每周二、四更新。只写能查证的结论，每个数字都标出「已确认」与「待披露」。这组读出说明，Ⅲ期数据必须放回目标人群、终点定义和统计口径，跨项目比较前先看证据层级。",
-      "hook": "2026年12月28日，一份覆盖十项大型Ⅲ期研究的盘点显示，Lp(a)降低约78%后，主要心血管终点风险比仍为1.02。",
-      "chars": 3330,
-      "site_rel": "posts/2026/12/30/02-landscape-ce8606f6.html",
-      "needs_review": false,
-      "problems": [],
-      "below_threshold": false
-    },
-    {
-      "rel": "2026/12/30/01-readout-9ff4cd5a.html",
-      "date": "2026-12-30",
-      "title": "nAMD新药72.8%患者每16周给药，申报获受理",
-      "kicker": "临床数据",
-      "sub": "医药数据复核｜每周二、四更新。只写能查证的结论，每个数字都标出「已确认」与「待披露」。STAR研究已给出视力和给药间隔信号，但统计边界尚未公开，注册审评仍是下一道门槛。",
-      "hook": "2026年12月29日，信达生物眼科新药依莫芙普-α注射液的新药上市申请获国家药品监督管理局药品审评中心受理的消息发布。公司12月28日公告显示，72.8%的患者可每16周接受一次治疗。",
-      "chars": 3146,
-      "site_rel": "posts/2026/12/30/01-readout-9ff4cd5a.html",
+      "rel": "2026/12/31/01-landscape-fa766026.html",
+      "date": "2026-12-31",
+      "title": "减重25.0%，Lp(a)降78%仍未改善心血管终点",
+      "kicker": "临床数据·赛道盘点",
+      "sub": "",
+      "hook": "",
+      "chars": 2668,
+      "site_rel": "posts/2026/12/31/01-landscape-fa766026.html",
       "needs_review": false,
       "problems": [],
       "below_threshold": false
     }
   ],
-  "all_count": 241
+  "all_count": 244
 }
