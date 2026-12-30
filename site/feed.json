@@ -9,12 +9,10 @@
       "kicker": "监管进展",
       "sub": "",
       "hook": "",
-      "chars": 2916,
+      "chars": 3202,
       "site_rel": "posts/2026/12/31/03-milestone-6fcb485d.html",
-      "needs_review": true,
-      "problems": [
-        "HOOK 里的年份 [2027] 与素材发布日期 2026-12-22 不符。这是编造日期——必须用素材给出的发布日，查不到就写「未找到公开数据」。"
-      ],
+      "needs_review": false,
+      "problems": [],
       "below_threshold": false
     },
     {
@@ -24,13 +22,10 @@
       "kicker": "临床数据",
       "sub": "",
       "hook": "",
-      "chars": 3210,
+      "chars": 3246,
       "site_rel": "posts/2026/12/31/02-readout-317fce08.html",
-      "needs_review": true,
-      "problems": [
-        "表格列数不一致：表头 5 列，有一行 1 列",
-        "表格列数不一致：表头 3 列，有一行 1 列"
-      ],
+      "needs_review": false,
+      "problems": [],
       "below_threshold": false
     },
     {
@@ -40,7 +35,7 @@
       "kicker": "临床数据·赛道盘点",
       "sub": "",
       "hook": "",
-      "chars": 2668,
+      "chars": 2958,
       "site_rel": "posts/2026/12/31/01-landscape-fa766026.html",
       "needs_review": false,
       "problems": [],
