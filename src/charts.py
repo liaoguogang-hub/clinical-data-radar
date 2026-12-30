@@ -5,11 +5,11 @@
 背景：草稿箱事故，正文里 5 处 `[图表：……]` 占位从没被画成图，
       文字原样流到了读者眼前。这里提供真正的画图能力。
 
-视觉规范（对齐 dengling-wechat-draft skill / 瞪羚社视觉风格）：
+视觉规范（对齐 dengling-wechat-draft skill 的版式要素；水印品牌用「图灵已死」）：
   - 宽 1080，白底
   - 青绿主色 TEAL (46,139,139)，浅青底 (224,237,237)
   - 左上标题 + 副标题、Insight 框、底部「数据来源」一行
-  - 右下角水印「瞪羚社」
+  - 右下角水印「图灵已死」（2026-12-30 用户指令：品牌放 "图灵已死"）
   - Noto CJK 字体；用 √ / × / △，不用 ✓ / ✗
 
 用法：
@@ -89,7 +89,7 @@ def _wrap(d, s: str, size: int, max_w: int) -> list[str]:
     return out or [""]
 
 
-def _watermark(img, brand: str = "瞪羚社"):
+def _watermark(img, brand: str = "图灵已死"):
     d = ImageDraw.Draw(img)
     _txt(d, (W - 40, img.height - 84), brand, 52, WATERMARK, anchor="ra")
 
@@ -127,7 +127,7 @@ def _parse_kv(data: str) -> list[tuple[str, str]]:
     return pairs
 
 
-def _fig_card(title: str, kind: str, data: str, source: str, out_dir: Path) -> str:
+def _fig_card(title: str, kind: str, data: str, source: str, out_dir: Path, brand: str = "图灵已死") -> str:
     """KEY: VALUE 信息卡（两列对齐）。"""
     pairs = _parse_kv(data)
     line_h = 54
@@ -145,10 +145,10 @@ def _fig_card(title: str, kind: str, data: str, source: str, out_dir: Path) -> s
         _txt(d, (300, y + 10), v, 25, DARK)
         y += line_h
     _source_line(d, y + 20, source)
-    return _save(img, out_dir, "card")
+    return _save(img, out_dir, "card", brand)
 
 
-def _fig_timeline(title: str, kind: str, data: str, source: str, out_dir: Path) -> str:
+def _fig_timeline(title: str, kind: str, data: str, source: str, out_dir: Path, brand: str = "图灵已死") -> str:
     items = _parse_items(data)
     nodes = []
     for it in items:
@@ -174,10 +174,10 @@ def _fig_timeline(title: str, kind: str, data: str, source: str, out_dir: Path) 
         for li, ln in enumerate(_wrap(d, desc, 20, 190)[:3]):
             _txt(d, (x, line_y + 30 + li * 26), ln, 20, DARK, anchor="ma")
     _source_line(d, h - 98, source)
-    return _save(img, out_dir, "timeline")
+    return _save(img, out_dir, "timeline", brand)
 
 
-def _fig_compare(title: str, kind: str, data: str, source: str, out_dir: Path) -> str:
+def _fig_compare(title: str, kind: str, data: str, source: str, out_dir: Path, brand: str = "图灵已死") -> str:
     """左右两列对照表。"""
     rows = [r for r in _parse_items(data)]
     cells = []
@@ -205,10 +205,10 @@ def _fig_compare(title: str, kind: str, data: str, source: str, out_dir: Path) -
                 _txt(d, (60 + ci * col_w + 12, y + 14), cell, 22, DARK)
         y += line_h
     _source_line(d, y + 24, source)
-    return _save(img, out_dir, "compare")
+    return _save(img, out_dir, "compare", brand)
 
 
-def _fig_framework(title: str, kind: str, data: str, source: str, out_dir: Path) -> str:
+def _fig_framework(title: str, kind: str, data: str, source: str, out_dir: Path, brand: str = "图灵已死") -> str:
     layers = _parse_kv(data)
     box_h = 86
     h = 180 + box_h * max(1, len(layers)) + 110
@@ -224,10 +224,10 @@ def _fig_framework(title: str, kind: str, data: str, source: str, out_dir: Path)
         _txt(d, (300, y + 18), v, 23, DARK)
         y += box_h
     _source_line(d, y + 20, source)
-    return _save(img, out_dir, "framework")
+    return _save(img, out_dir, "framework", brand)
 
 
-def _fig_bar(title: str, kind: str, data: str, source: str, out_dir: Path) -> str:
+def _fig_bar(title: str, kind: str, data: str, source: str, out_dir: Path, brand: str = "图灵已死") -> str:
     pairs = _parse_kv(data)
     nums = []
     for k, v in pairs:
@@ -249,11 +249,11 @@ def _fig_bar(title: str, kind: str, data: str, source: str, out_dir: Path) -> st
         _txt(d, (370 + max(4, bar_w), y + 8), raw, 22, DARK)
         y += row_h
     _source_line(d, y + 20, source)
-    return _save(img, out_dir, "bar")
+    return _save(img, out_dir, "bar", brand)
 
 
-def _save(img, out_dir: Path, stem: str) -> str:
-    _watermark(img)
+def _save(img, out_dir: Path, stem: str, brand: str = "图灵已死") -> str:
+    _watermark(img, brand)
     out_dir.mkdir(parents=True, exist_ok=True)
     # 找可用文件名
     for i in range(1, 100):
@@ -286,7 +286,7 @@ def _infer_kind(data: str, kind: str) -> str:
     return "card"
 
 
-def render_fig(block: dict, out_dir: str | Path, brand: str = "瞪羚社") -> str | None:
+def render_fig(block: dict, out_dir: str | Path, brand: str = "图灵已死") -> str | None:
     """把一个 FIG 块画成图片，返回路径；失败返回 None（调用方丢弃占位）。"""
     if Image is None:
         return None
@@ -303,7 +303,7 @@ def render_fig(block: dict, out_dir: str | Path, brand: str = "瞪羚社") -> st
         "bar": _fig_bar,
     }.get(kind, _fig_card)
     try:
-        return fn(title, kind, data, source, out)
+        return fn(title, kind, data, source, out, brand)
     except Exception as e:  # 画图失败不能拖垮整篇成稿
         print(f"      [charts] 画图失败 {title[:20]}: {type(e).__name__} {e}")
         return None
