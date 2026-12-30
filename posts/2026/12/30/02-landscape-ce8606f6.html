@@ -5,54 +5,53 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ⅲ期试验盘点，Lp(a)降78%仍未改善结局</title>
 <style>
-:root{--bg:#fff;--soft:#f7f7f5;--ink:#1a1a1a;--ink2:#4a4a4a;--faint:#8a8a8a;--rule:#e6e6e3;--bronze:#9c6b3c;--deep:#6b4a2a;--red:#a93226;--green:#4a7c4e;--amber:#f5ecd9;--rose:#f7e8e6;--mint:#e8f0e6;--serif:"Noto Serif SC",Georgia,"Songti SC",serif;--mono:"JetBrains Mono",Menlo,monospace}
+:root{--bg:#fff;--ink:#1a1a1a;--ink2:#4a4a4a;--faint:#8a8a8a;--rule:#e6e6e3;--wine:#ab1942;--serif:"Noto Serif SC",Georgia,"Songti SC",serif;--mono:"JetBrains Mono",Menlo,monospace}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:var(--serif);font-size:16px;line-height:1.9;color:var(--ink);background:var(--bg)}
-.wrap{max-width:780px;margin:0 auto;padding:60px 24px 90px}
+body{font-family:var(--serif);font-size:15px;line-height:1.9;color:var(--ink);background:var(--bg)}
+.wrap{max-width:780px;margin:0 auto;padding:48px 24px 80px}
 p{margin-bottom:18px;text-align:justify}
-.kicker{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze);margin-bottom:12px}
-h1{font-size:clamp(25px,3.6vw,34px);font-weight:700;color:var(--red);line-height:1.35;margin-bottom:14px}
-.sub{font-size:15px;color:var(--ink2);margin-bottom:34px;font-style:italic}
-h2{font-size:21px;font-weight:600;color:var(--deep);margin:44px 0 16px;padding-top:12px;border-top:1px solid var(--rule)}
-h2 .n{color:var(--red);font-family:var(--mono);font-size:15px;margin-right:9px}
-h3{font-size:17px;font-weight:600;margin:26px 0 10px}
-.hook{background:var(--red);color:#fff;padding:26px 30px;margin:22px 0 32px;font-size:18px;line-height:1.75}
-.hook strong{color:#ffd166}
-.box{background:var(--soft);border:1px solid var(--rule);padding:15px 19px;margin:20px 0;font-size:14px;color:var(--ink2)}
-.box b{color:var(--deep)}
-.box p{margin-bottom:8px;text-align:left}
-.w{background:var(--amber);border-left:3px solid #b88a3e}
-.g{background:var(--mint);border-left:3px solid var(--green)}
-.r{background:var(--rose);border-left:3px solid var(--red)}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--wine);margin-bottom:12px}
+h1{font-size:26px;font-weight:700;color:var(--wine);line-height:1.4;margin-bottom:24px}
+/* 引题/导语：dengling 不用红底卡片、不用斜体副标题 —— 当普通段落渲染 */
+.hook{font-size:15px;line-height:1.9;color:var(--ink);margin-bottom:18px}
+.lead{margin-bottom:18px}
+/* 01 / 02 / 03：数字单独一行，小标题另起一段 —— 颜色酒红，无分隔线 */
+.sec-n{font-size:22px;font-weight:700;color:var(--wine);line-height:1.4;margin:38px 0 6px}
+.sec-t{font-size:19px;font-weight:700;color:var(--wine);line-height:1.6;margin:0 0 18px}
+h3{font-size:16px;font-weight:700;margin:26px 0 10px}
+/* 结语：正文样式 + 酒红加粗，不用深色卡片 */
+.end{background:transparent;color:var(--ink);padding:0;margin:40px 0 18px;font-size:15px;line-height:1.9}
+.end strong{color:var(--wine)}
+/* 风险提示：灰字固定块 */
+.risk{font-size:13px;line-height:1.85;color:#9a9a9a;margin:10px 0 22px;text-align:left}
+/* 来源脚注：灰字小号 */
+.fn{font-size:13px;color:var(--faint);margin-top:26px;line-height:1.8;text-align:left}
+.box{background:#faf9f7;border-left:3px solid var(--wine);padding:14px 18px;margin:20px 0;font-size:14px;color:var(--ink2)}
+.box b{color:var(--ink)}
+.box p{margin-bottom:6px;text-align:left}
+.w{background:#faf9f7;border-left-color:var(--wine)}
+.g{background:#f3f7f3;border-left-color:#4a7c4e}
+.r{background:#fdf4f5;border-left-color:var(--wine)}
 table{width:100%;border-collapse:collapse;margin:20px 0;font-size:13px}
-th{background:var(--deep);color:#fff;text-align:left;padding:9px 11px;font-weight:600;font-size:12.5px}
+th{background:#f4f2ef;color:var(--ink);text-align:left;padding:9px 11px;font-weight:600;font-size:12.5px;border-bottom:1px solid var(--rule)}
 td{padding:9px 11px;border-bottom:1px solid var(--rule);vertical-align:top}
-tbody tr:nth-child(even){background:var(--soft)}
+tbody tr:nth-child(even){background:#fafaf8}
 .m{font-variant-numeric:tabular-nums;font-family:var(--mono);font-size:12.5px}
-.hl{color:var(--red);font-weight:700}
 .foot{font-size:12px;color:var(--faint);margin-top:7px}
 strong{font-weight:700}
-ul{margin:12px 0 18px 24px}
-li{margin-bottom:8px}
-.fn{font-size:12px;color:var(--faint);margin-top:38px;line-height:1.8;text-align:left}
-.end{background:var(--deep);color:#fff;padding:24px 28px;margin:40px 0 22px}
-.cta{margin:0 0 26px;padding:20px 24px;border-left:3px solid var(--red);background:var(--soft)}
-.cta p{margin:0;text-align:left}
-.cta .cta-q{font-size:17px;font-weight:600;color:var(--ink);margin-bottom:10px;line-height:1.7}
-.cta .cta-s{font-size:14px;color:var(--ink2);line-height:1.7}
-.end h4{font-size:18px;font-weight:600;margin-bottom:8px}
-@media(max-width:720px){.wrap{padding:30px 16px 60px}}
+@media(max-width:720px){.wrap{padding:26px 16px 56px}}
 </style>
 </head>
 <body>
 <article class="wrap">
 <div class="kicker">临床数据｜赛道对比</div>
 <h1>Ⅲ期试验盘点，Lp(a)降78%仍未改善结局</h1>
-<p class="sub">医药数据复核｜每周二、四更新。只写能查证的结论，每个数字都标出「已确认」与「待披露」。这组读出说明，Ⅲ期数据必须放回目标人群、终点定义和统计口径，跨项目比较前先看证据层级。</p>
-<div class="hook">2026年12月28日，一份覆盖十项大型Ⅲ期研究的盘点显示，Lp(a)降低约78%后，主要心血管终点风险比仍为1.02。</div>
+<p class="lead">这组读出说明，Ⅲ期数据必须放回目标人群、终点定义和统计口径，跨项目比较前先看证据层级。</p>
+<p class="hook">2026年12月28日，一份覆盖十项大型Ⅲ期研究的盘点显示，Lp(a)降低约78%后，主要心血管终点风险比仍为1.02。</p>
 <p>同批研究里，体重下降25.0%、eGFR斜率组间差值+5.0、肿瘤无进展生存期延长5.49个月，也都出现在Ⅲ期数据中。数字能否互相比较，取决于终点、分母、随访时间和分析集。</p>
 <p>这份截至2026年11月17日的全球Ⅲ期研究盘点涉及代谢、血脂、肾病、肿瘤、筛查、精准治疗与预防，来源包括摩熵咨询报告及其列出的期刊、会议、公司公告和监管文件。</p>
-<h2><span class="n">01</span>代谢与肾病先看终点口径</h2>
+<div class="sec-n">01</div>
+<div class="sec-t">代谢与肾病先看终点口径</div>
 <table><thead><tr><th>研究</th><th>人群与规模</th><th>主要读出</th><th>解读边界</th></tr></thead><tbody><tr><td>TRIUMPH-1</td><td>肥胖或伴合并症的成人，2,339人</td><td>80周体重下降25.0%</td><td>同次披露另有28.3%，估计量不同</td></tr><tr><td>Lp(a) HORIZON</td><td>既往心血管病且Lp(a)升高，8,350人</td><td>主要终点HR 1.02，P=0.76</td><td>Lp(a)下降78%，临床终点未改善</td></tr><tr><td>VISIONARY</td><td>IgA肾病</td><td>24个月eGFR斜率差值+4.5</td><td>治疗组0.3，安慰剂组−4.2</td></tr><tr><td>ORIGIN 3</td><td>IgA肾病</td><td>104周eGFR斜率差值+5.0</td><td>治疗组−0.6，安慰剂组−5.6</td></tr><tr><td>RAINIER</td><td>IgA肾病</td><td>第36周UPCR较基线下降52.0%</td><td>中期蛋白尿终点</td></tr><tr><td>I CAN</td><td>IgA肾病</td><td>第34周UPCR较基线下降46.6%</td><td>对照组下降5.6%</td></tr><tr><td>IMAgINATION</td><td>IgA肾病</td><td>第37周UPCR相对安慰剂下降43.1%</td><td>申办方披露，分母不同</td></tr></tbody></table>
 <p>TRIUMPH-1随机纳入2,339名肥胖成人，或超重且伴体重相关合并症的成人，均不伴2型糖尿病。受试者每周接受retatrutide 4 mg、9 mg、12 mg或安慰剂。按治疗方案估计量和意向治疗人群估计，12 mg组第80周体重下降25.0%，9 mg组下降23.7%，4 mg组下降17.6%，安慰剂组下降3.9%。</p>
 <p>同一次披露中，申办方疗效估计量显示12 mg组体重下降28.3%，安慰剂组下降2.2%。25.0%与28.3%来自不同估计量，比较前需核对分析集、停药处理和缺失数据规则。</p>
@@ -63,7 +62,8 @@ li{margin-bottom:8px}
 <p>肾病领域同样需要区分早期信号与成熟终点。VISIONARY评估sibeprenlimab治疗24个月的年化eGFR斜率，治疗组为0.3 mL/min/1.73 m²/年，安慰剂组为−4.2，组间差值+4.5。ORIGIN 3评估atacicept治疗104周的同类终点，治疗组为−0.6，安慰剂组为−5.6，组间差值+5.0。两项均为研究内比较，但人群与背景治疗不同。</p>
 <p>另外三项Ⅲ期研究提供蛋白尿中期读出：RAINIER中，povetacicept组第36周UPCR较基线下降52.0%；I CAN中，ravulizumab组第34周UPCR较基线下降46.6%，对照组下降5.6%；IMAgINATION中，sefaxersen第37周UPCR相对安慰剂下降43.1%。三个数字分别采用较基线绝对变化、较基线变化并附对照值、相对安慰剂变化等口径，不能并置。</p>
 <section style="text-align:center;margin:22px 0;"><img src="../../../figs/fig-framework-14.png" data-src="../../../figs/fig-framework-14.png" alt="代谢读出的四层证据" style="width:100%;display:block;"><p style="font-size:12px;color:#8a8f99;margin-top:6px;text-align:left;">代谢读出的四层证据</p></section>
-<h2><span class="n">02</span>肿瘤项目看预设终点</h2>
+<div class="sec-n">02</div>
+<div class="sec-t">肿瘤项目看预设终点</div>
 <p>肿瘤章节覆盖PD-1×VEGF双抗、EGFR×HER3双抗ADC、围手术期免疫联合和个体化mRNA新抗原治疗，不同项目的人群、终点与统计层级并不相同。</p>
 <p>HARMONi-2纳入一线PD-L1阳性晚期非小细胞肺癌患者，比较依沃西单抗与帕博利珠单抗。WCLC 2026披露的预设总生存中期分析显示，HR 0.73，95%置信区间0.57至0.95，P=0.009。总生存在该研究中属于次要终点，因此该结果对应总生存中期分析达到统计学差异，不能替代主要终点结论。</p>
 <p>HARMONi覆盖三代EGFR酪氨酸激酶抑制剂治疗后的EGFR突变非鳞非小细胞肺癌。2026年11月15日，申办方向美国证券交易委员会披露收到完整回复函。无进展生存期达到主要终点，总生存主要分析未达到统计显著。延长随访的事后总生存分析给出HR 0.76，该分析与预设主要检验相互独立。PD-L1阳性与EGFR突变对应不同人群筛选定义，不能混成同一条开发路径。</p>
@@ -74,7 +74,8 @@ li{margin-bottom:8px}
 <p>INTerpath-001纳入已切除的IIB至IV期皮肤黑色素瘤患者，1,137人按2∶1随机。Intismeran autogene联合帕博利珠单抗组757例，安慰剂联合帕博利珠单抗组380例，中位随访24.6个月。24个月无复发生存率为82.2%，对照组为70.0%，绝对增加12.2个百分点；24个月无远处转移生存率为88.5%，对照组为80.2%，绝对增加8.3个百分点。相关绝对比率来自Kaplan–Meier估计，总生存仍需继续随访。</p>
 <p>该疗法的实施路径包括组织及血液采样、新抗原鉴定、mRNA设计生产、给药和站点交付，组织合格性、测序、生产能力与术后时间窗口需要相互匹配。</p>
 <section style="text-align:center;margin:22px 0;"><img src="../../../figs/fig-compare-5.png" data-src="../../../figs/fig-compare-5.png" alt="肿瘤Ⅲ期的终点层级" style="width:100%;display:block;"><p style="font-size:12px;color:#8a8f99;margin-top:6px;text-align:left;">肿瘤Ⅲ期的终点层级</p></section>
-<h2><span class="n">03</span>筛查预防要看临床获益</h2>
+<div class="sec-n">03</div>
+<div class="sec-t">筛查预防要看临床获益</div>
 <p>NHS-Galleri在英格兰纳入约143,000名受试者，随机接受多癌早检加常规照护或常规照护。筛查覆盖12种预设癌症类型，主要终点为Ⅲ/Ⅳ期癌症发生率。发生率比为1.03，95%置信区间0.92至1.14，P=0.63，主要终点未达成。</p>
 <p>ASCO 2026次要分析显示，Ⅳ期诊断为342例，对照组397例，约减少14%。这一结果尚不能确立死亡率获益。该阴性读出没有否定多癌早检的全部价值，而是把后续问题集中到持续分期迁移，以及Ⅲ/Ⅳ期发生率变化能否最终转化为死亡率改善。</p>
 <section style="text-align:center;margin:22px 0;"><img src="../../../figs/fig-timeline-6.png" data-src="../../../figs/fig-timeline-6.png" alt="2026年关键监管与披露节点" style="width:100%;display:block;"><p style="font-size:12px;color:#8a8f99;margin-top:6px;text-align:left;">2026年关键监管与披露节点</p></section>
@@ -82,20 +83,21 @@ li{margin-bottom:8px}
 <p>2026年11月16日，FDA批准该联合方案。标签限定成人ER阳性、HER2阴性局部晚期或转移性疾病，并规定ESR1突变及特定治疗史条件；FoundationOne Liquid CDx获授权用于患者筛选。项目实施还需处理ESR1检测、既往治疗史和联合耐受性，并跟踪口腔炎与肺炎。</p>
 <p>PrevenTRON研究trontinemab在认知未受损、标志物阳性且存在风险的临床前阿尔茨海默病人群中的疗效，注册号为NCT07717411，2026年开始招募。罗氏于2026年11月10日报告已经启动入组。TRONTIER 1覆盖轻度认知障碍与轻度痴呆的早期有症状人群，注册号为NCT07169578。</p>
 <p>Trontinemab属于脑穿梭抗体，利用血脑屏障转运提高脑内暴露，靶向淀粉样蛋白。已有早期药效学证据涉及脑暴露、淀粉样蛋白影像和生物标志物变化；临床进展、长期安全性、标志物筛查可行性与预防人群的实际获益仍需Ⅲ期结局回答。入组状态不代表疗效已经确立。</p>
-<h2><span class="n">04</span>十项研究的横向证据表</h2>
+<div class="sec-n">04</div>
+<div class="sec-t">十项研究的横向证据表</div>
 <table><thead><tr><th>领域</th><th>代表研究</th><th>关键结果</th><th>当前证据状态</th></tr></thead><tbody><tr><td>肿瘤</td><td>PANKU-Lung01</td><td>中位PFS 11.14个月对5.65个月</td><td>主要终点数据已披露，OS未成熟</td></tr><tr><td>肿瘤</td><td>VOLGA</td><td>24个月EFS 63.5%对45.1%</td><td>随机Ⅲ期及FDA批准已披露</td></tr><tr><td>肿瘤</td><td>INTerpath-001</td><td>24个月RFS 82.2%对70.0%</td><td>随机RFS获益，OS继续随访</td></tr><tr><td>精准治疗</td><td>evERA</td><td>ESR1突变人群PFS 10.0个月对5.5个月</td><td>FDA批准，标签限定人群</td></tr><tr><td>筛查</td><td>NHS-Galleri</td><td>Ⅲ/Ⅳ期发生率IRR 1.03</td><td>主要终点未达成</td></tr><tr><td>预防</td><td>PrevenTRON</td><td>2026年开始招募</td><td>尚无疗效结论</td></tr><tr><td>代谢</td><td>TRIUMPH-1</td><td>12 mg组体重下降25.0%</td><td>两种估计量并存</td></tr><tr><td>心血管</td><td>Lp(a) HORIZON</td><td>主要终点HR 1.02</td><td>Lp(a)下降78%，硬终点未改善</td></tr><tr><td>肾病</td><td>VISIONARY</td><td>24个月eGFR斜率差值+4.5</td><td>研究内结果明确</td></tr><tr><td>肾病</td><td>ORIGIN 3</td><td>104周eGFR斜率差值+5.0</td><td>研究内结果明确</td></tr></tbody></table>
 <p>横向表把研究设计、关键数字和证据状态放在一起。PANKU-Lung01、VOLGA、INTerpath-001与evERA已经提供明确的临床或监管结果。NHS-Galleri的主要终点未达成，PrevenTRON仍在入组。TRIUMPH-1存在两套估计量，Lp(a) HORIZON同时呈现明显的生物标志物效应与中性临床终点。</p>
 <p>VISIONARY和ORIGIN 3均支持肾小球滤过率斜率改善，但人群和背景治疗不同，不能据此排列产品优劣。HARMONi的事后总生存分析与主要检验相互独立，也不能替代预设主要分析。</p>
 <section style="text-align:center;margin:22px 0;"><img src="../../../figs/fig-compare-6.png" data-src="../../../figs/fig-compare-6.png" alt="十项研究读出的证据位置" style="width:100%;display:block;"><p style="font-size:12px;color:#8a8f99;margin-top:6px;text-align:left;">十项研究读出的证据位置</p></section>
 <p>BOX 风险提示｜本盘点引用的部分项目尚缺逐项原始统计量，跨试验比较时应回到注册库、原始论文、会议报告和监管文件核对。</p>
-<h2><span class="n">05</span>跨试验比较先看四个维度</h2>
+<div class="sec-n">05</div>
+<div class="sec-t">跨试验比较先看四个维度</div>
 <p>第一，核对终点定义。体重百分比、WOMAC评分、UPCR降幅、eGFR斜率、无进展生存期和总生存期回答不同问题。</p>
 <p>第二，核对分母和分析集。同一次减重披露可以同时出现25.0%与28.3%，三项蛋白尿结果也采用不同参照。</p>
 <p>第三，核对统计层级。预设中期分析、预设主要分析和事后分析需要分开阅读。HARMONi的事后总生存分析不能替代主要分析。</p>
 <p>第四，核对目标人群。EGFR突变、PD-L1阳性、ESR1突变和临床前阿尔茨海默病人群，不能放在同一风险比坐标中。生物标志物、替代终点、临床事件和监管结论各自承担不同任务，脱离对应人群与统计口径，结论就会失真。</p>
-<div class="end"><h4>Ⅲ期读出的关键在口径</h4><p>这批项目最大的反差出现在Lp(a)降幅与临床结局之间，也出现在同一研究的多个数字之间。先核对终点、分母和分析方法，才能判断一项结果能支持多远。</p></div>
-<div class="cta"><p class="cta-q">你会优先追踪成熟总生存、硬终点，还是早期生物标志物？</p><p class="cta-s">做临床开发、BD或药物警戒的同事可用这份核对框架复盘项目。</p></div>
-<p class="fn"><strong>来源与核查口径：</strong><br>
+<div class="end"><p><strong>结语：Ⅲ期读出的关键在口径</strong>这批项目最大的反差出现在Lp(a)降幅与临床结局之间，也出现在同一研究的多个数字之间。先核对终点、分母和分析方法，才能判断一项结果能支持多远。</p></div>
+<p class="fn"><strong>数据来源：</strong><br>
 1. 来源：摩熵咨询《2026年热门临床试验及相关进展：全球重磅研究的临床证据与开发启示》（报告｜2026-12-28）<br>
 2. 来源：Jastreboff等，NEJM（随机Ⅲ期原始论文｜2026年）<br>
 3. 来源：礼来TRIUMPH-1结果披露及TRIUMPH-2/3申报计划（公司公告｜2026-05-21、2026-07-23）<br>
@@ -105,6 +107,7 @@ li{margin-bottom:8px}
 7. 来源：FDA多癌早检分子与临床遗传学专家组顾问委员会会议（监管会议｜2026-09-23）<br>
 8. 来源：FDA关于VOLGA围手术期方案及evERA联合方案的批准信息（监管公告｜2026-11-13、2026-11-16）<br>
 9. 来源：罗氏PrevenTRON入组与CTAD研究设计公告（公司公告｜2026-11-10）</p>
+<div class="risk">风险提示： 本文仅基于公开信息讨论相关行业及公司经营情况，不构成任何投资建议，也不作为买卖决策的依据。股票投资需综合考虑公司基本面、估值水平、管理层能力及市场环境等多重因素。文中观点存在时效性与认知局限，请投资者独立判断、审慎决策并自行承担风险。</div>
 </article>
 </body>
 </html>

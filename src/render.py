@@ -44,43 +44,52 @@ import sys
 # ============================================================
 # 固定 CSS（2430 字符，与既有推文风格一致）
 # ============================================================
-CSS = """:root{--bg:#fff;--soft:#f7f7f5;--ink:#1a1a1a;--ink2:#4a4a4a;--faint:#8a8a8a;--rule:#e6e6e3;--bronze:#9c6b3c;--deep:#6b4a2a;--red:#a93226;--green:#4a7c4e;--amber:#f5ecd9;--rose:#f7e8e6;--mint:#e8f0e6;--serif:"Noto Serif SC",Georgia,"Songti SC",serif;--mono:"JetBrains Mono",Menlo,monospace}
+# 2026-12-30：版式改为「瞪羚社 dengling-wechat-draft」风格。
+# 依据 ~/.dsh/skills/dengling-wechat-draft/SKILL.md §1 版式硬规则：
+#   小标题颜色酒红 #ab1942，正文 15px 黑字白底，段落式叙述、不用列表、不用分隔线。
+#   结构：引题 3-4 段 → 01/02/03 → 结语：… → 风险提示（灰字，固定文案）。
+# 旧版(16px serif / 棕色 h2 / 红底 HOOK 卡 / 深色 ENDCARD 卡)停用。
+CSS = """:root{--bg:#fff;--ink:#1a1a1a;--ink2:#4a4a4a;--faint:#8a8a8a;--rule:#e6e6e3;--wine:#ab1942;--serif:"Noto Serif SC",Georgia,"Songti SC",serif;--mono:"JetBrains Mono",Menlo,monospace}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:var(--serif);font-size:16px;line-height:1.9;color:var(--ink);background:var(--bg)}
-.wrap{max-width:780px;margin:0 auto;padding:60px 24px 90px}
+body{font-family:var(--serif);font-size:15px;line-height:1.9;color:var(--ink);background:var(--bg)}
+.wrap{max-width:780px;margin:0 auto;padding:48px 24px 80px}
 p{margin-bottom:18px;text-align:justify}
-.kicker{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze);margin-bottom:12px}
-h1{font-size:clamp(25px,3.6vw,34px);font-weight:700;color:var(--red);line-height:1.35;margin-bottom:14px}
-.sub{font-size:15px;color:var(--ink2);margin-bottom:34px;font-style:italic}
-h2{font-size:21px;font-weight:600;color:var(--deep);margin:44px 0 16px;padding-top:12px;border-top:1px solid var(--rule)}
-h2 .n{color:var(--red);font-family:var(--mono);font-size:15px;margin-right:9px}
-h3{font-size:17px;font-weight:600;margin:26px 0 10px}
-.hook{background:var(--red);color:#fff;padding:26px 30px;margin:22px 0 32px;font-size:18px;line-height:1.75}
-.hook strong{color:#ffd166}
-.box{background:var(--soft);border:1px solid var(--rule);padding:15px 19px;margin:20px 0;font-size:14px;color:var(--ink2)}
-.box b{color:var(--deep)}
-.box p{margin-bottom:8px;text-align:left}
-.w{background:var(--amber);border-left:3px solid #b88a3e}
-.g{background:var(--mint);border-left:3px solid var(--green)}
-.r{background:var(--rose);border-left:3px solid var(--red)}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--wine);margin-bottom:12px}
+h1{font-size:26px;font-weight:700;color:var(--wine);line-height:1.4;margin-bottom:24px}
+/* 引题/导语：dengling 不用红底卡片、不用斜体副标题 —— 当普通段落渲染 */
+.hook{font-size:15px;line-height:1.9;color:var(--ink);margin-bottom:18px}
+.lead{margin-bottom:18px}
+/* 01 / 02 / 03：数字单独一行，小标题另起一段 —— 颜色酒红，无分隔线 */
+.sec-n{font-size:22px;font-weight:700;color:var(--wine);line-height:1.4;margin:38px 0 6px}
+.sec-t{font-size:19px;font-weight:700;color:var(--wine);line-height:1.6;margin:0 0 18px}
+h3{font-size:16px;font-weight:700;margin:26px 0 10px}
+/* 结语：正文样式 + 酒红加粗，不用深色卡片 */
+.end{background:transparent;color:var(--ink);padding:0;margin:40px 0 18px;font-size:15px;line-height:1.9}
+.end strong{color:var(--wine)}
+/* 风险提示：灰字固定块 */
+.risk{font-size:13px;line-height:1.85;color:#9a9a9a;margin:10px 0 22px;text-align:left}
+/* 来源脚注：灰字小号 */
+.fn{font-size:13px;color:var(--faint);margin-top:26px;line-height:1.8;text-align:left}
+.box{background:#faf9f7;border-left:3px solid var(--wine);padding:14px 18px;margin:20px 0;font-size:14px;color:var(--ink2)}
+.box b{color:var(--ink)}
+.box p{margin-bottom:6px;text-align:left}
+.w{background:#faf9f7;border-left-color:var(--wine)}
+.g{background:#f3f7f3;border-left-color:#4a7c4e}
+.r{background:#fdf4f5;border-left-color:var(--wine)}
 table{width:100%;border-collapse:collapse;margin:20px 0;font-size:13px}
-th{background:var(--deep);color:#fff;text-align:left;padding:9px 11px;font-weight:600;font-size:12.5px}
+th{background:#f4f2ef;color:var(--ink);text-align:left;padding:9px 11px;font-weight:600;font-size:12.5px;border-bottom:1px solid var(--rule)}
 td{padding:9px 11px;border-bottom:1px solid var(--rule);vertical-align:top}
-tbody tr:nth-child(even){background:var(--soft)}
+tbody tr:nth-child(even){background:#fafaf8}
 .m{font-variant-numeric:tabular-nums;font-family:var(--mono);font-size:12.5px}
-.hl{color:var(--red);font-weight:700}
 .foot{font-size:12px;color:var(--faint);margin-top:7px}
 strong{font-weight:700}
-ul{margin:12px 0 18px 24px}
-li{margin-bottom:8px}
-.fn{font-size:12px;color:var(--faint);margin-top:38px;line-height:1.8;text-align:left}
-.end{background:var(--deep);color:#fff;padding:24px 28px;margin:40px 0 22px}
-.cta{margin:0 0 26px;padding:20px 24px;border-left:3px solid var(--red);background:var(--soft)}
-.cta p{margin:0;text-align:left}
-.cta .cta-q{font-size:17px;font-weight:600;color:var(--ink);margin-bottom:10px;line-height:1.7}
-.cta .cta-s{font-size:14px;color:var(--ink2);line-height:1.7}
-.end h4{font-size:18px;font-weight:600;margin-bottom:8px}
-@media(max-width:720px){.wrap{padding:30px 16px 60px}}"""
+@media(max-width:720px){.wrap{padding:26px 16px 56px}}"""
+
+# dengling skill §1：风险提示固定文案（模板层统一加，模型不得自己写）
+RISK_TEXT = ("风险提示： 本文仅基于公开信息讨论相关行业及公司经营情况，"
+             "不构成任何投资建议，也不作为买卖决策的依据。股票投资需综合考虑"
+             "公司基本面、估值水平、管理层能力及市场环境等多重因素。文中观点"
+             "存在时效性与认知局限，请投资者独立判断、审慎决策并自行承担风险。")
 
 
 # ============================================================
@@ -384,7 +393,16 @@ def parse_content(text: str) -> dict:
         if m := RE_SUB.match(s):
             doc["sub"] = m.group(1).strip(); continue
         if m := RE_HOOK.match(s):
-            doc["hook"] = m.group(1).strip(); continue
+            # 2026-12-30 dengling 版式：HOOK 是多行引题，标记行的内容 + 之后
+            # 直到下一个标记/小节为止的普通段落，全部归入 hook（引题段落）。
+            doc["hook"] = m.group(1).strip()
+            continue
+
+        # 2026-12-30：雷达标签行泄漏（正文里出现裸 `FIG …` / `card` / `timeline`
+        # 等），一律丢弃，绝不当普通段落输出给读者。
+        if s.split()[0].lower() in ("card", "timeline", "compare", "framework", "bar") \
+                and len(s.split()) == 1:
+            continue
 
         if m := RE_TABLE.match(s):
             in_table = True
@@ -422,6 +440,8 @@ def parse_content(text: str) -> dict:
             if fig:
                 _append_block(fig)
                 continue
+            # 解析失败的 FIG 行也丢掉，绝不漏成正文段落
+            continue
         # ---- 遗留的 `[图表：……]` 占位：绝不能当正文发出去 ----
         # 2026-12-29 事故：5 处占位被原样推到读者眼前。
         # 没有配图能力的稿件宁可丢掉占位，也不发空壳文字。
@@ -545,44 +565,56 @@ def render_html(doc: dict, lang: str = "zh-CN") -> str:
             kicker = f"{kicker} · 评分不达标"
         body.append(f'<div class="kicker">{_inline(kicker)}</div>')
     body.append(f'<h1>{_inline(doc.get("title", ""))}</h1>')
+    # 2026-12-30 dengling 版式：SUB 里旧的「医药数据复核｜每周二、四更新。只写能
+    # 查证的结论…」模板头去掉，只留判断句（dengling 模板没有这句模板腔）。
     if doc.get("sub"):
-        body.append(f'<p class="sub">{_inline(doc["sub"])}</p>')
+        _sub = doc["sub"]
+        _sub = re.sub(r"^医药数据复核\s*[｜|]?\s*每周二、四更新\s*。\s*", "", _sub)
+        _sub = re.sub(r"^只写能查证的结论[^。]*。\s*", "", _sub)
+        _sub = re.sub(r"^医药数据复核[^。]*。\s*", "", _sub)
+        doc["sub"] = _sub.strip()
+    # 2026-12-30 dengling 版式：SUB 不再单独输出斜体副标题，并进引题第一段
+    # （dengling 模板是「引题 3-4 段」，没有斜体 SUB 一行）。
+    if doc.get("sub"):
+        body.append(f'<p class="lead">{_inline(doc["sub"])}</p>')
     if doc.get("hook"):
-        body.append(f'<div class="hook">{_inline(doc["hook"])}</div>')
+        body.append(f'<p class="hook">{_inline(doc["hook"])}</p>')
 
     body.extend(_render_blocks(doc.get("loose") or []))
 
     for sec in doc.get("sections") or []:
         n = sec.get("n") or ""
-        num = f'<span class="n">{n}</span>' if n else ""
-        body.append(f"<h2>{num}{_inline(sec.get('title',''))}</h2>")
+        # dengling 版式：`01` 单独一行，下一行句子式小标题（酒红）
+        if n:
+            body.append(f'<div class="sec-n">{_inline(n)}</div>')
+        body.append(f'<div class="sec-t">{_inline(sec.get("title", ""))}</div>')
         body.extend(_render_blocks(sec.get("blocks") or []))
 
     end = doc.get("end")
     if end:
+        # 2026-12-30 dengling 版式：结语是「结语：…」一句话式段落，酒红加粗，
+        # 不再是深色 ENDCARD 结语卡。ENDCARD 标记的 h4 保留为加粗眉题。
+        head = end.get("h4", "")
+        if head and not head.startswith("结语"):
+            head = f"结语：{head}"
         body.append('<div class="end">'
-                    f'<h4>{_inline(end.get("h4",""))}</h4>'
-                    f'<p>{_inline(end.get("text",""))}</p>'
+                    f'<p><strong>{_inline(head)}</strong>{_inline(end.get("text",""))}</p>'
                     "</div>")
 
-    # CTA（2026-12-11）—— 结尾三件套的后两件
-    #
-    # 为什么单独一个标记，而不是把问句塞进 ENDCARD：
-    #   ENDCARD 是"结论卡"（深色块），读者读到最后已经准备划走；
-    #   而问句要的是"现在回答我"，得单独成段、离结论很近但不被卡片吞掉。
-    #
-    # 后台实测点赞/在看/收藏/留言全为 0 —— 读者不会当第一个发言的人，
-    # 结尾必须替他把问题提出来。
+    # 2026-12-30 dengling 版式：**不要** CTA 关注引导/转发引导式话术。
+    # 旧 CTA 标记（2026-12-11 加）与 dengling skill 冲突（skill 明确「不要写任何
+    # 关注、星标、点赞、转发引导式话术」）。这里不再渲染 CTA。
     cta = doc.get("cta")
     if cta:
-        body.append('<div class="cta">'
-                    f'<p class="cta-q">{_inline(cta.get("q",""))}</p>'
-                    f'<p class="cta-s">{_inline(cta.get("share",""))}</p>'
-                    "</div>")
+        pass  # 丢弃 CTA 标记，不输出
 
+    # 2026-12-30 dengling 版式：风险提示（灰字固定文案）由模板层统一加，
+    # 来源脚注放其前（灰字小号），对齐 skill §1「结语 → 风险提示（灰字）」。
     if doc.get("footnotes"):
         items = "<br>\n".join(_inline(x) for x in doc["footnotes"])
-        body.append(f'<p class="fn"><strong>来源与核查口径：</strong><br>\n{items}</p>')
+        body.append(f'<p class="fn"><strong>数据来源：</strong><br>\n{items}</p>')
+
+    body.append(f'<div class="risk">{_html.escape(RISK_TEXT)}</div>')
 
     body.append("</article>")
 

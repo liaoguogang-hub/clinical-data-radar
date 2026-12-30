@@ -5,54 +5,53 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>24例mRNA蛋白替代顶线阳性，首个细胞内疗法</title>
 <style>
-:root{--bg:#fff;--soft:#f7f7f5;--ink:#1a1a1a;--ink2:#4a4a4a;--faint:#8a8a8a;--rule:#e6e6e3;--bronze:#9c6b3c;--deep:#6b4a2a;--red:#a93226;--green:#4a7c4e;--amber:#f5ecd9;--rose:#f7e8e6;--mint:#e8f0e6;--serif:"Noto Serif SC",Georgia,"Songti SC",serif;--mono:"JetBrains Mono",Menlo,monospace}
+:root{--bg:#fff;--ink:#1a1a1a;--ink2:#4a4a4a;--faint:#8a8a8a;--rule:#e6e6e3;--wine:#ab1942;--serif:"Noto Serif SC",Georgia,"Songti SC",serif;--mono:"JetBrains Mono",Menlo,monospace}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:var(--serif);font-size:16px;line-height:1.9;color:var(--ink);background:var(--bg)}
-.wrap{max-width:780px;margin:0 auto;padding:60px 24px 90px}
+body{font-family:var(--serif);font-size:15px;line-height:1.9;color:var(--ink);background:var(--bg)}
+.wrap{max-width:780px;margin:0 auto;padding:48px 24px 80px}
 p{margin-bottom:18px;text-align:justify}
-.kicker{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze);margin-bottom:12px}
-h1{font-size:clamp(25px,3.6vw,34px);font-weight:700;color:var(--red);line-height:1.35;margin-bottom:14px}
-.sub{font-size:15px;color:var(--ink2);margin-bottom:34px;font-style:italic}
-h2{font-size:21px;font-weight:600;color:var(--deep);margin:44px 0 16px;padding-top:12px;border-top:1px solid var(--rule)}
-h2 .n{color:var(--red);font-family:var(--mono);font-size:15px;margin-right:9px}
-h3{font-size:17px;font-weight:600;margin:26px 0 10px}
-.hook{background:var(--red);color:#fff;padding:26px 30px;margin:22px 0 32px;font-size:18px;line-height:1.75}
-.hook strong{color:#ffd166}
-.box{background:var(--soft);border:1px solid var(--rule);padding:15px 19px;margin:20px 0;font-size:14px;color:var(--ink2)}
-.box b{color:var(--deep)}
-.box p{margin-bottom:8px;text-align:left}
-.w{background:var(--amber);border-left:3px solid #b88a3e}
-.g{background:var(--mint);border-left:3px solid var(--green)}
-.r{background:var(--rose);border-left:3px solid var(--red)}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--wine);margin-bottom:12px}
+h1{font-size:26px;font-weight:700;color:var(--wine);line-height:1.4;margin-bottom:24px}
+/* 引题/导语：dengling 不用红底卡片、不用斜体副标题 —— 当普通段落渲染 */
+.hook{font-size:15px;line-height:1.9;color:var(--ink);margin-bottom:18px}
+.lead{margin-bottom:18px}
+/* 01 / 02 / 03：数字单独一行，小标题另起一段 —— 颜色酒红，无分隔线 */
+.sec-n{font-size:22px;font-weight:700;color:var(--wine);line-height:1.4;margin:38px 0 6px}
+.sec-t{font-size:19px;font-weight:700;color:var(--wine);line-height:1.6;margin:0 0 18px}
+h3{font-size:16px;font-weight:700;margin:26px 0 10px}
+/* 结语：正文样式 + 酒红加粗，不用深色卡片 */
+.end{background:transparent;color:var(--ink);padding:0;margin:40px 0 18px;font-size:15px;line-height:1.9}
+.end strong{color:var(--wine)}
+/* 风险提示：灰字固定块 */
+.risk{font-size:13px;line-height:1.85;color:#9a9a9a;margin:10px 0 22px;text-align:left}
+/* 来源脚注：灰字小号 */
+.fn{font-size:13px;color:var(--faint);margin-top:26px;line-height:1.8;text-align:left}
+.box{background:#faf9f7;border-left:3px solid var(--wine);padding:14px 18px;margin:20px 0;font-size:14px;color:var(--ink2)}
+.box b{color:var(--ink)}
+.box p{margin-bottom:6px;text-align:left}
+.w{background:#faf9f7;border-left-color:var(--wine)}
+.g{background:#f3f7f3;border-left-color:#4a7c4e}
+.r{background:#fdf4f5;border-left-color:var(--wine)}
 table{width:100%;border-collapse:collapse;margin:20px 0;font-size:13px}
-th{background:var(--deep);color:#fff;text-align:left;padding:9px 11px;font-weight:600;font-size:12.5px}
+th{background:#f4f2ef;color:var(--ink);text-align:left;padding:9px 11px;font-weight:600;font-size:12.5px;border-bottom:1px solid var(--rule)}
 td{padding:9px 11px;border-bottom:1px solid var(--rule);vertical-align:top}
-tbody tr:nth-child(even){background:var(--soft)}
+tbody tr:nth-child(even){background:#fafaf8}
 .m{font-variant-numeric:tabular-nums;font-family:var(--mono);font-size:12.5px}
-.hl{color:var(--red);font-weight:700}
 .foot{font-size:12px;color:var(--faint);margin-top:7px}
 strong{font-weight:700}
-ul{margin:12px 0 18px 24px}
-li{margin-bottom:8px}
-.fn{font-size:12px;color:var(--faint);margin-top:38px;line-height:1.8;text-align:left}
-.end{background:var(--deep);color:#fff;padding:24px 28px;margin:40px 0 22px}
-.cta{margin:0 0 26px;padding:20px 24px;border-left:3px solid var(--red);background:var(--soft)}
-.cta p{margin:0;text-align:left}
-.cta .cta-q{font-size:17px;font-weight:600;color:var(--ink);margin-bottom:10px;line-height:1.7}
-.cta .cta-s{font-size:14px;color:var(--ink2);line-height:1.7}
-.end h4{font-size:18px;font-weight:600;margin-bottom:8px}
-@media(max-width:720px){.wrap{padding:30px 16px 60px}}
+@media(max-width:720px){.wrap{padding:26px 16px 56px}}
 </style>
 </head>
 <body>
 <article class="wrap">
 <div class="kicker">临床数据</div>
 <h1>24例mRNA蛋白替代顶线阳性，首个细胞内疗法</h1>
-<p class="sub">医药数据复核｜每周二、四更新。只写能查证的结论，每个数字都标出「已确认」与「待披露」。这篇把顶线结论、24例试验设计、统计信息与后续申报节点逐项拆开，读完可以判断这项结果到了哪一步。</p>
-<div class="hook">2026年12月25日，mRNA细胞内蛋白替代疗法的注册研究以“顶线阳性”进入公众视野，样本只有24例。</div>
+<p class="lead">这篇把顶线结论、24例试验设计、统计信息与后续申报节点逐项拆开，读完可以判断这项结果到了哪一步。</p>
+<p class="hook">2026年12月25日，mRNA细胞内蛋白替代疗法的注册研究以“顶线阳性”进入公众视野，样本只有24例。</p>
 <p>公开材料确认了顶线标签、候选药物、试验设计及后续计划，但素材未提供p值、置信区间、完整终点定义和对照设计。</p>
 <p>这项研究由Moderna推进，候选药物为mRNA-3927。Paramount研究第2部分纳入年龄超过1岁的PA患者，每两周静脉输注一次，最多给药26次，治疗时间约12个月。</p>
-<h2><span class="n">01</span>顶线阳性标签需要分层解读</h2>
+<div class="sec-n">01</div>
+<div class="sec-t">顶线阳性标签需要分层解读</div>
 <p>2026年12月25日的公开标题直接使用了“顶线阳性”，并将项目描述为“首个mRNA细胞内蛋白替代疗法注册研究”。这些措辞构成了明确的事件信号，但从数据复核角度，标题标签与完整统计结论属于不同层级，前者不能替代后者。</p>
 <p>现有信息来自新闻标题和正文摘录。表格按照主要终点、试验组、对照组、分析集和统计结论拆分公开信息，把公开标题和摘录中出现的项目分开列出。这样的处理能够避免把“顶线阳性”直接扩写成具体疗效数字。</p>
 <table><thead><tr><th>信息项目</th><th>当前可确认内容</th><th>数值或定义</th><th>统计学指标</th><th>依据层级</th></tr></thead><tbody><tr><td>主要终点</td><td>公开材料未披露名称</td><td>未找到公开数据</td><td>未找到公开数据</td><td>新闻标题使用“顶线阳性”，未见统计结论</td></tr><tr><td>试验组</td><td>Paramount研究第2部分纳入24例PA患者</td><td>24例</td><td>未找到公开数据</td><td>新闻材料描述</td></tr><tr><td>对照组</td><td>是否设置对照组未找到公开数据</td><td>未找到公开数据</td><td>未找到公开数据</td><td>无公开依据</td></tr><tr><td>分析集</td><td>意向治疗集、全分析集或其他口径未披露</td><td>未找到公开数据</td><td>未找到公开数据</td><td>无公开依据</td></tr><tr><td>统计结论</td><td>未找到公开的达标或不达标结论</td><td>未找到公开数据</td><td>p值、置信区间均未找到</td><td>一手核查结果为依据层级“无”</td></tr></tbody></table>
@@ -62,7 +61,8 @@ li{margin-bottom:8px}
 <p>素材提到，mRNA药物此前的临床突破集中在疫苗与肝外靶点，疫苗的典型路径是表达抗原并激活免疫。mRNA-3927则被放在细胞内蛋白替代场景中：表达功能性酶蛋白，直接替代缺失的细胞内活性。素材将这一方向称为LNP-mRNA平台更难复制、长期最受关注的场景之一。</p>
 <p>两条开发路径对应不同的临床问题。疫苗型mRNA主要观察抗原表达与免疫反应，细胞内蛋白替代则关注功能性酶蛋白和细胞内活性。对mRNA-3927的功能定位，应以素材明确给出的这条路径为依据，不把疫苗领域的经验直接套用为细胞内蛋白替代的疗效结论。</p>
 <p>因此，“顶线阳性”目前可以作为一项公开事件信号继续跟踪。它的具体含义仍要回到后续材料列出的终点、统计结果与安全性信息，标题本身能够确认的是事件发生。</p>
-<h2><span class="n">02</span>24例研究能读出什么</h2>
+<div class="sec-n">02</div>
+<div class="sec-t">24例研究能读出什么</div>
 <p>Paramount研究第2部分共纳入24例年龄超过1岁的PA患者。公开摘录同时给出了给药频次、给药次数上限和计划治疗时长，因此这些内容可以明确记录为研究设计参数。</p>
 <section style="text-align:center;margin:22px 0;"><img src="../../../figs/fig-card-11.png" data-src="../../../figs/fig-card-11.png" alt="24例试验设计" style="width:100%;display:block;"><p style="font-size:12px;color:#8a8f99;margin-top:6px;text-align:left;">24例试验设计</p></section>
 <p>每两周一次、每次静脉输注，构成重复给药方案；最多26次给药，对应约12个月的方案治疗窗口。阅读这些参数时，可以把给药频次、次数上限和计划治疗时长分别记录，避免将方案设计直接写成每位患者实际完成的治疗过程。</p>
@@ -73,7 +73,8 @@ li{margin-bottom:8px}
 <p>在样本有限的条件下，基线差异也需要单独核对。年龄、疾病类型、代谢失代偿史、既往肝移植情况及既往治疗，都可能成为理解终点读数的背景。素材将项目置于罕见病领域，这些基线项目属于后续完整读出需要核对的内容。</p>
 <section style="text-align:center;margin:22px 0;"><img src="../../../figs/fig-timeline-14.png" data-src="../../../figs/fig-timeline-14.png" alt="顶线结论与证据边界" style="width:100%;display:block;"><p style="font-size:12px;color:#8a8f99;margin-top:6px;text-align:left;">顶线结论与证据边界</p></section>
 <p>从目前公开信息看，mRNA-3927已经进入公开事件节点，完整医学会议数据和监管沟通是公开安排的后续节点。对终点、统计结果及安全事件的理解，需要等待后续材料把相应项目展开。</p>
-<h2><span class="n">03</span>完整数据决定申报含金量</h2>
+<div class="sec-n">03</div>
+<div class="sec-t">完整数据决定申报含金量</div>
 <p>mRNA-3927的下一步是披露完整数据。公开信息给出的后续节点包括在医学会议公布完整研究数据，以及与监管机构就上市申请事宜展开沟通。后续跟踪应围绕这两个节点记录实际进展。</p>
 <p>核对完整数据时，可以建立四组阅读清单。主要终点的核对项包括名称、阈值和分析人群。功能获益的核对项包括组内数值、变化幅度和持续时间。安全性的核对项包括事件数量、严重程度与暴露背景。统计结果的核对项包括分析集、检验假设和对应方法。</p>
 <p>对照设计决定组间比较能否成立。如果完整材料列有对照，随机、分配隐藏、基线平衡和组间统计方法应当相互对应。如果采用单臂设计，则应核对基线状态、连续测量、预设分析规则和敏感性分析。对于24例研究，这一步决定了结果能够被解释到何种程度。</p>
@@ -86,11 +87,11 @@ li{margin-bottom:8px}
 <div class="box g"><p><b>积极信号</b>公开材料确认“顶线阳性”，并列出完整医学会议数据及与监管机构沟通上市申请两项后续计划。后续注册进展可围绕这两个节点继续跟踪。</p></div>
 <div class="box r"><p><b>风险边界</b>24例属于小样本；当前材料无法确认主要终点名称、对照设计、分析集、p值、置信区间、获益幅度与持续性。顶线标签不能替代这些结果。</p></div>
 <p>下一步最值得等待的是完整医学会议数据与监管沟通进展。后续判断应以读出中实际出现的信息为依据，而不是仅凭顶线标签延伸结论。</p>
-<div class="end"><h4>顶线信号之后的证据闸门</h4><p>完整数据需要把终点定义、组内结果、统计方法与安全性信息连起来。24例提供方向，正式审评则依赖可重复、可解释的结果。</p></div>
-<div class="cta"><p class="cta-q">对仅24例、关键统计信息尚未公开的研究，你会把“顶线阳性”判为可申报信号，还是继续视为探索性结果？</p><p class="cta-s">做临床研究、BD或药企注册的同事可能用得上，转给他</p></div>
-<p class="fn"><strong>来源与核查口径：</strong><br>
+<div class="end"><p><strong>结语：顶线信号之后的证据闸门</strong>完整数据需要把终点定义、组内结果、统计方法与安全性信息连起来。24例提供方向，正式审评则依赖可重复、可解释的结果。</p></div>
+<p class="fn"><strong>数据来源：</strong><br>
 1. 来源：PharnexCloud《首个mRNA细胞内蛋白替代疗法注册研究顶线阳性》（媒体｜2026-12-25）https://www.pharnexcloud.com/zixun/shiye/qy_411692<br>
 2. 来源：一手材料核查结果（内部核查｜2026-12-25）：终点判定为“未找到公开结论”，依据层级为“无”，置信度0.20；注册库未能获得可检索的试验编号。</p>
+<div class="risk">风险提示： 本文仅基于公开信息讨论相关行业及公司经营情况，不构成任何投资建议，也不作为买卖决策的依据。股票投资需综合考虑公司基本面、估值水平、管理层能力及市场环境等多重因素。文中观点存在时效性与认知局限，请投资者独立判断、审慎决策并自行承担风险。</div>
 </article>
 </body>
 </html>
