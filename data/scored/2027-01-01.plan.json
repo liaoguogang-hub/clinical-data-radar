@@ -1,0 +1,62 @@
+{
+  "date": "2027-01-01",
+  "count": 2,
+  "plan": [
+    {
+      "type": "milestone",
+      "cluster_key": "drug:gd-11",
+      "lead_id": "f149eee7c02073fd",
+      "title": "江苏万高药业首款1类新药依达拉苷获批上市瞄准急性缺血性卒中治疗，仿制药企业迈向创新商业化",
+      "score": 6.2,
+      "channel": "china",
+      "member_ids": [
+        "f149eee7c02073fd"
+      ],
+      "members": [
+        {
+          "title": "江苏万高药业首款1类新药依达拉苷获批上市瞄准急性缺血性卒中治疗，仿制药企业迈向创新商业化",
+          "url": "https://www.pharnexcloud.com/zixun/zcsp_411889",
+          "score": 6.2,
+          "reasoning": "完成III期开发后获得NMPA上市批准是值得深度报道的监管结果，但材料没有披露III期主要终点、样本量或统计检验，不能据此确认具体统计结论。"
+        }
+      ],
+      "reasoning": "完成III期开发后获得NMPA上市批准是值得深度报道的监管结果，但材料没有披露III期主要终点、样本量或统计检验，不能据此确认具体统计结论。",
+      "verify_todo": [
+        "核实批准日期、完整适应症和说明书",
+        "核实III期试验名称、主要终点、样本量及p值或置信区间",
+        "核实是否基于替代终点及是否附条件批准"
+      ],
+      "flags": [],
+      "endpoint_verdict": "unclear",
+      "_idx": 1
+    },
+    {
+      "type": "milestone",
+      "cluster_key": "drug:taletrectinib",
+      "lead_id": "52066f3d8b547adc",
+      "title": "EMA recommends granting a marketing authorisation for taletrectinib",
+      "score": 6.8,
+      "channel": "global",
+      "member_ids": [
+        "52066f3d8b547adc"
+      ],
+      "members": [
+        {
+          "title": "EMA recommends granting a marketing authorisation for taletrectinib",
+          "url": "https://www.esmo.org/insights-by-esmo/all-news/ema-recommends-granting-a-marketing-authorisation-for-taletrectinib",
+          "score": 6.8,
+          "reasoning": "CHMP给出积极意见并建议授予上市许可，属于明确且重要的监管进展；但材料未提供支持申请的关键试验统计结果，因此依据是监管结论而非直接报告的统计结论。"
+        }
+      ],
+      "reasoning": "CHMP给出积极意见并建议授予上市许可，属于明确且重要的监管进展；但材料未提供支持申请的关键试验统计结果，因此依据是监管结论而非直接报告的统计结论。",
+      "verify_todo": [
+        "核实CHMP积极意见原文及最终欧盟上市决定",
+        "核实关键试验名称、样本量、主要终点和统计结果",
+        "核实获批适应症、标签范围及任何附条件条件"
+      ],
+      "flags": [],
+      "endpoint_verdict": "unclear",
+      "_idx": 2
+    }
+  ]
+}

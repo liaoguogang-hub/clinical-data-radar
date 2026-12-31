@@ -1,46 +1,38 @@
 {
-  "date": "2026-12-31",
-  "count": 3,
+  "date": "2027-01-01",
+  "count": 2,
   "posts": [
     {
-      "rel": "2026/12/31/03-milestone-6fcb485d.html",
-      "date": "2026-12-31",
-      "title": "mRNA癌症疫苗6月迎FDA审评节点",
+      "rel": "2027/01/01/02-milestone-52066f3d.html",
+      "date": "2027-01-01",
+      "title": "ROS1肺癌新药获欧盟积极意见",
       "kicker": "监管进展",
       "sub": "",
       "hook": "",
-      "chars": 3202,
-      "site_rel": "posts/2026/12/31/03-milestone-6fcb485d.html",
-      "needs_review": false,
-      "problems": [],
+      "chars": 3629,
+      "site_rel": "posts/2027/01/01/02-milestone-52066f3d.html",
+      "needs_review": true,
+      "problems": [
+        "表格列数不一致：表头 3 列，有一行 5 列",
+        "表格列数不一致：表头 3 列，有一行 5 列"
+      ],
       "below_threshold": false
     },
     {
-      "rel": "2026/12/31/02-readout-317fce08.html",
-      "date": "2026-12-31",
-      "title": "IDH1 AML，74%两年无事件生存",
+      "rel": "2027/01/01/01-milestone-f149eee7.html",
+      "date": "2027-01-01",
+      "title": "首款1类新药获批，依达拉苷瞄准急性缺血性卒中",
       "kicker": "临床数据",
       "sub": "",
       "hook": "",
-      "chars": 3246,
-      "site_rel": "posts/2026/12/31/02-readout-317fce08.html",
-      "needs_review": false,
-      "problems": [],
-      "below_threshold": false
-    },
-    {
-      "rel": "2026/12/31/01-landscape-fa766026.html",
-      "date": "2026-12-31",
-      "title": "减重25.0%，Lp(a)降78%仍未改善心血管终点",
-      "kicker": "临床数据·赛道盘点",
-      "sub": "",
-      "hook": "",
-      "chars": 2958,
-      "site_rel": "posts/2026/12/31/01-landscape-fa766026.html",
-      "needs_review": false,
-      "problems": [],
+      "chars": 3157,
+      "site_rel": "posts/2027/01/01/01-milestone-f149eee7.html",
+      "needs_review": true,
+      "problems": [
+        "AI味句式 1 处（不是…而是）——必须改掉，不是换词而是拆句重写"
+      ],
       "below_threshold": false
     }
   ],
-  "all_count": 244
+  "all_count": 246
 }

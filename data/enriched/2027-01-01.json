@@ -1,0 +1,255 @@
+{
+  "f149eee7c02073fd": {
+    "id": "f149eee7c02073fd",
+    "title": "江苏万高药业首款1类新药依达拉苷获批上市瞄准急性缺血性卒中治疗，仿制药企业迈向创新商业化",
+    "score": 6.2,
+    "channel": "china",
+    "verdict": {
+      "textual": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.2,
+        "evidence": []
+      },
+      "statistical": null,
+      "numbers": null,
+      "verdict": "unknown",
+      "basis": "none",
+      "confidence": 0.2,
+      "evidence": [],
+      "conflict": false,
+      "halt_reason": "",
+      "note": "注册库未找到对应试验，结论仅来自新闻措辞"
+    },
+    "verdict_block": "终点判定：未找到公开结论\n依据层级：无\n置信度：0.20",
+    "registry": {
+      "best": {},
+      "trials": [],
+      "terms": {
+        "nct": [],
+        "drug": [],
+        "sponsor": [
+          "江苏万高药业",
+          "志着万高药业",
+          "是万高药业",
+          "摩熵医药"
+        ],
+        "sponsor_en": [
+          "江苏万高药业",
+          "志着万高药业",
+          "是万高药业",
+          "摩熵医药"
+        ]
+      },
+      "note": "注册库无法定位：抽到的检索词只有未映射的中文主体（江苏万高药业、志着万高药业、是万高药业、摩熵医药）。CT.gov 不收录中文公司名，需要补映射表或改用中国注册库。"
+    }
+  },
+  "52066f3d8b547adc": {
+    "id": "52066f3d8b547adc",
+    "title": "EMA recommends granting a marketing authorisation for taletrectinib",
+    "score": 6.8,
+    "channel": "global",
+    "verdict": {
+      "textual": {
+        "verdict": "positive_data",
+        "basis": "textual",
+        "confidence": 0.5,
+        "evidence": [
+          "疗效数据表述:objective response"
+        ],
+        "caveat": "标题只给出疗效数据，未明确表述是否达到主要终点；两者不可混为一谈"
+      },
+      "statistical": {
+        "verdict": "unknown",
+        "basis": "none",
+        "confidence": 0.0,
+        "evidence": []
+      },
+      "numbers": [],
+      "verdict": "positive_data",
+      "basis": "textual",
+      "confidence": 0.5,
+      "evidence": [
+        "疗效数据表述:objective response"
+      ],
+      "conflict": false,
+      "halt_reason": ""
+    },
+    "verdict_block": "终点判定：疗效数据积极（未明确是否达到终点）\n依据层级：新闻/公告措辞（需注意出处）\n置信度：0.50\n证据：疗效数据表述:objective response",
+    "registry": {
+      "best": {
+        "nct": "NCT06564324",
+        "title": "A Phase III Study Comparing Taletrectinib With Standard Therapy in ROS1 Positive Locally Advanced or Metastatic Non-small Cell Lung Cancer Patients",
+        "official_title": "A Phase 3 Multicenter Open-label Study of Taletrectinib Versus a Standard of Care ROS1-Tyrosine Kinase Inhibitor (Crizotinib) in TKI-Naïve Patients With ROS1-Positive Locally Advanced or Metastatic Non-Small Cell Lung Cancer (TRUST-III)",
+        "acronym": "",
+        "status": "RECRUITING",
+        "why_stopped": "",
+        "phase": "PHASE3",
+        "sponsor": "Nuvation Bio Inc.",
+        "conditions": [
+          "Non Small Cell Lung Cancer"
+        ],
+        "interventions": [
+          "Taletrectinib",
+          "Crizotinib"
+        ],
+        "primary_outcomes": [
+          "PFS (Assessed by BIRC)"
+        ],
+        "enrollment": 194,
+        "enrollment_type": "ESTIMATED",
+        "start_date": "2024-11-27",
+        "primary_completion": "2029-01",
+        "completion": "2030-09",
+        "last_update": "2026-04-13",
+        "results_first_post": "",
+        "has_results": false,
+        "countries": [
+          "China"
+        ],
+        "results": {
+          "primary": [],
+          "secondary": [],
+          "n_primary": 0,
+          "n_secondary": 0,
+          "has_analyses": false
+        }
+      },
+      "trials": [
+        {
+          "nct": "NCT06564324",
+          "title": "A Phase III Study Comparing Taletrectinib With Standard Therapy in ROS1 Positive Locally Advanced or Metastatic Non-small Cell Lung Cancer Patients",
+          "official_title": "A Phase 3 Multicenter Open-label Study of Taletrectinib Versus a Standard of Care ROS1-Tyrosine Kinase Inhibitor (Crizotinib) in TKI-Naïve Patients With ROS1-Positive Locally Advanced or Metastatic Non-Small Cell Lung Cancer (TRUST-III)",
+          "acronym": "",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Nuvation Bio Inc.",
+          "conditions": [
+            "Non Small Cell Lung Cancer"
+          ],
+          "interventions": [
+            "Taletrectinib",
+            "Crizotinib"
+          ],
+          "primary_outcomes": [
+            "PFS (Assessed by BIRC)"
+          ],
+          "enrollment": 194,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2024-11-27",
+          "primary_completion": "2029-01",
+          "completion": "2030-09",
+          "last_update": "2026-04-13",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT07154706",
+          "title": "Phase 3 Study of Taletrectinib vs Placebo as an Adjuvant Therapy in ROS1 Positive NSCLC (TRUST-IV)",
+          "official_title": "A Phase 3 Multicenter Double-blind Randomized Study of Taletrectinib Versus Placebo in Patients With ROS1-Fusion Positive Stage IB-IIIA Non-Small Cell Lung Cancer Who Have Undergone Complete Tumor Resection",
+          "acronym": "",
+          "status": "RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE3",
+          "sponsor": "Nuvation Bio Inc.",
+          "conditions": [
+            "Non-small Cell Lung Cancer (NSCLC)"
+          ],
+          "interventions": [
+            "Taletrectinib",
+            "Placebo"
+          ],
+          "primary_outcomes": [
+            "Primary Outcome Measure: To compare the efficacy of taletrectinib with that of placebo, as measured by disease-free survival (DFS) by investigator assessment."
+          ],
+          "enrollment": 180,
+          "enrollment_type": "ESTIMATED",
+          "start_date": "2025-08-21",
+          "primary_completion": "2030-08-30",
+          "completion": "2033-08-30",
+          "last_update": "2026-05-19",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Canada",
+            "China"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        },
+        {
+          "nct": "NCT04919811",
+          "title": "Taletrectinib Phase 2 Global Study in ROS1 Positive NSCLC",
+          "official_title": "A Single-Arm, Open-Label, Multicenter Phase 2 Study to Evaluate the Efficacy and Safety of Taletrectinib in Patients With Advanced or Metastatic ROS1 Positive NSCLC and Other Solid Tumors",
+          "acronym": "TRUST-II",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "why_stopped": "",
+          "phase": "PHASE2",
+          "sponsor": "Nuvation Bio Inc.",
+          "conditions": [
+            "Non Small Cell Lung Cancer"
+          ],
+          "interventions": [
+            "Taletrectinib"
+          ],
+          "primary_outcomes": [
+            "Objective response rate (ORR) by independent radiology review committee (IRC)"
+          ],
+          "enrollment": 217,
+          "enrollment_type": "ACTUAL",
+          "start_date": "2021-09-01",
+          "primary_completion": "2025-06-11",
+          "completion": "2027-12",
+          "last_update": "2026-01-07",
+          "results_first_post": "",
+          "has_results": false,
+          "countries": [
+            "United States",
+            "Canada",
+            "China",
+            "France",
+            "Italy",
+            "Japan",
+            "Poland",
+            "South Korea",
+            "Spain"
+          ],
+          "results": {
+            "primary": [],
+            "secondary": [],
+            "n_primary": 0,
+            "n_secondary": 0,
+            "has_analyses": false
+          }
+        }
+      ],
+      "terms": {
+        "nct": [],
+        "drug": [
+          "taletrectinib",
+          "Taletrectinib"
+        ],
+        "sponsor": [],
+        "sponsor_en": []
+      },
+      "note": ""
+    }
+  }
+}
