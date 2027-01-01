@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-02",
+  "count": 1,
+  "plan": [
+    {
+      "type": "milestone",
+      "cluster_key": "assay:galleri",
+      "lead_id": "d984fe3d08d1b8a2",
+      "title": "The Multi-Cancer Detection Blood Test's Long Path to Approval",
+      "score": 6.6,
+      "channel": "global",
+      "member_ids": [
+        "d984fe3d08d1b8a2"
+      ],
+      "members": [
+        {
+          "title": "The Multi-Cancer Detection Blood Test's Long Path to Approval",
+          "url": "https://www.medpagetoday.com/hematologyoncology/othercancers/124486",
+          "score": 6.6,
+          "reasoning": "条目明确以Galleri获得FDA批准这一监管结果为核心，属于重要注册进展；但素材未提供支撑批准的试验终点、样本量或统计结果，因此可信度主要来自媒体对监管结论的转述。"
+        }
+      ],
+      "reasoning": "条目明确以Galleri获得FDA批准这一监管结果为核心，属于重要注册进展；但素材未提供支撑批准的试验终点、样本量或统计结果，因此可信度主要来自媒体对监管结论的转述。",
+      "verify_todo": [
+        "核实FDA批准文件、批准日期及适用人群",
+        "核实监管审评所依据的关键试验、终点和统计结果",
+        "核实批准是否附带特定人群限制或后续上市后研究要求"
+      ],
+      "flags": [],
+      "endpoint_verdict": "met",
+      "_idx": 1
+    }
+  ]
+}
