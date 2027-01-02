@@ -20,7 +20,11 @@ secrets.yaml
 data/raw/
 data/debug/
 data/_tmp*
-data/compose_*.json
+# ⚠️ data/compose_*.json 不排除（2027-01-02）：
+# wechat-publisher/radar_wait.compose_outcome() 到远端读 compose_<date>.json
+# 判断「素材太薄被跳过」还是「输出丢失」。被 ignore → 远端 404 → 误判
+# output_lost → stage rc=2 → 心跳不写。2027-01-02 临床雷达即因此误报
+# （实际是字数不达标放弃成稿）。BD 雷达同样不排除该文件。
 
 # 编辑器 / 系统
 .vscode/
